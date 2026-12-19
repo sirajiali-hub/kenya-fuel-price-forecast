@@ -1,0 +1,4 @@
+FRED DCOILBRENTEU not downloaded ([WinError 10054] An existing connection was forcibly closed by the remote host); kept the existing copy
+FRED DDFUELUSGULF not downloaded (The read operation timed out); kept the existing copy
+FRED DGASUSGULF not downloaded ([WinError 10054] An existing connection was forcibly closed by the remote host); kept the existing copy
+FRED DJFUELUSGULF not downloaded ([WinError 10054] An existing connection was forcibly closed by the remote host); kept the existing copy

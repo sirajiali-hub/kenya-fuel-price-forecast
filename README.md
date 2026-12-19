@@ -2,6 +2,24 @@
 
 On the 14th of every month, the Energy and Petroleum Regulatory Authority (EPRA) announces new pump prices for diesel, petrol and kerosene. They apply from the 15th to the 14th of the next month.
 
+<!-- latest forecast start -->
+
+## Latest forecast: January 2027
+
+Made on 19 December 2026, before EPRA's announcement on 14 January 2027. Nairobi prices in KSh per litre:
+
+![Latest forecast](images/latest_forecast.png)
+
+| Fuel | December 2026 | January 2027 forecast | Likely range |
+|---|---|---|---|
+| Diesel | 224.76 | **214.00** | 206.43 to 225.23 |
+| Petrol | 223.96 | **216.08** | 210.18 to 223.40 |
+| Kerosene | 195.24 | **181.61** | 171.32 to 194.57 |
+
+This section is updated automatically every month.
+
+<!-- latest forecast end -->
+
 This project predicts those prices **before EPRA announces them**, for Nairobi and for all 47 counties, using only information that is already public.
 
 ![January 2027 fuel price forecast](images/fuel_forecast_jan2027.png)

@@ -1,4 +1,4 @@
-made_on,cycle,fuel,input,input_1m_ago_%,input_2m_ago_%,model_change_%,hold_threshold_%,december_price,january_forecast,range_low,range_high,epra_actual
+made_on,cycle,fuel,input,input_1m_ago_%,input_2m_ago_%,model_change_%,hold_threshold_%,last_price,forecast,range_low,range_high,epra_actual
 2026-12-19,2027-01,diesel,crude,-1.97,-22.7,-4.79,4.75,224.76,214.0,206.43,225.23,
 2026-12-19,2027-01,petrol,refined,-4.32,-23.45,-3.52,2.25,223.96,216.08,210.18,223.4,
 2026-12-19,2027-01,kerosene,refined,-21.79,-15.13,-6.98,5.25,195.24,181.61,171.32,194.57,
