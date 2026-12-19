@@ -1,0 +1,231 @@
+town,county,match
+Ahero,Kisumu,exact
+Alale,West Pokot,exact
+Archers Post,Samburu,exact
+Arror,Elgeyo Marakwet,added by hand
+Asembo,Siaya,exact
+Asilong,West Pokot,added by hand
+Awasi,Kisumu,exact
+Barwessa,Baringo,exact
+Bomet,Bomet,exact
+Bondo,Siaya,exact
+Bungoma,Bungoma,exact
+Burgich,West Pokot,exact
+Burnt Forest,Uasin Gishu,exact
+Busia,Busia,exact
+Bute,Wajir,exact
+Chebara,Elgeyo Marakwet,exact
+Chepareria,West Pokot,exact
+Chepkorniswo,Elgeyo Marakwet,added by hand
+Cheptulu,Vihiga,added by hand
+Chuka,Tharaka Nithi,exact
+Chwele,Bungoma,exact
+Dadaab,Garissa,exact
+Doldo,Laikipia,added by hand
+Eldama Ravine,Baringo,exact
+Eldas,Wajir,exact
+Eldoret,Uasin Gishu,exact
+Elwak,Mandera,exact
+Embu,Embu,exact
+Endebes,Trans Nzoia,close spelling
+Engineer,Nyandarua,exact
+Etago,Kisii,exact
+Funyula,Busia,exact
+Garissa,Garissa,exact
+Garsen,Tana River,exact
+Gilgil,Nakuru,exact
+Habaswein,Wajir,exact
+Hadado,Wajir,added by hand
+Harambee,Nairobi,checked by hand
+Hola,Tana River,exact
+Homabay,Homa Bay,exact
+Ikonge,Nyamira,exact
+Isebania,Migori,exact
+Isiolo,Isiolo,exact
+Iten,Elgeyo Marakwet,exact
+Kabarnet,Baringo,exact
+Kabartonjo,Baringo,exact
+Kabiyet,Nandi,exact
+Kacheliba,West Pokot,exact
+Kachibora,Trans Nzoia,added by hand
+Kaibichbich,West Pokot,close spelling
+Kaiboi,Nandi,exact
+Kainuk,Turkana,exact
+Kajiado,Kajiado,exact
+Kakamega,Kakamega,exact
+Kakuma,Turkana,exact
+Kalacha,Marsabit,exact
+Kalemngorok,Turkana,added by hand
+Kalokol,Turkana,exact
+Kaloleni,Kilifi,checked by hand
+Kapcherop,Elgeyo Marakwet,checked by hand
+Kapedo,Turkana,checked by hand
+Kapenguria,West Pokot,exact
+Kapese,Turkana,added by hand
+Kaplamai,Trans Nzoia,added by hand
+Kapsabet,Nandi,exact
+Kapsowar,Elgeyo Marakwet,exact
+Kaptarakwa,Elgeyo Marakwet,exact
+Kaspokwony,Bungoma,close spelling
+Kehancha,Migori,exact
+Kericho,Kericho,checked by hand
+Kerina,Kisii,added by hand
+Keringet,Nakuru,checked by hand
+Keroka,Nyamira,exact
+Kerugoya,Kirinyaga,exact
+Kesses,Uasin Gishu,exact
+Keumbu,Kisii,exact
+Kibish,Turkana,added by hand
+Kiganjo,Nyeri,checked by hand
+Kilgoris,Narok,exact
+Kilifi,Kilifi,exact
+Kimilili,Bungoma,exact
+Kiminini,Trans Nzoia,checked by hand
+Kimwarer,Elgeyo Marakwet,added by hand
+Kipipiri,Nyandarua,exact
+Kiplombe,Uasin Gishu,exact
+Kipsaraman,Baringo,close spelling
+Kisii,Kisii,exact
+Kisumu,Kisumu,exact
+Kitale,Trans Nzoia,checked by hand
+Kitui,Kitui,exact
+Kiwawa,West Pokot,added by hand
+Kobujoi,Nandi,exact
+Korr,Marsabit,exact
+Kunyao,West Pokot,exact
+Kwale,Kwale,exact
+Kwanza,Trans Nzoia,exact
+Laisamis,Marsabit,exact
+Lamu,Lamu,exact
+Lamuria,Laikipia,exact
+Liboi,Garissa,exact
+Likoni Mainland,Mombasa,close spelling
+Lodosoit,Samburu,exact
+Lodwar,Turkana,exact
+Loima,West Pokot,exact
+Lokichar,Turkana,exact
+Lokichogio,Turkana,exact
+Lokiriama,Turkana,exact
+Lokitaung,Turkana,exact
+Lokori,Turkana,exact
+Lomut,West Pokot,exact
+Londiani,Kericho,exact
+Loruk,Baringo,exact
+Loyangalani,Marsabit,close spelling
+Lugari,Kakamega,checked by hand
+Lungalunga,Kwale,exact
+Machakos,Machakos,exact
+Magenche,Kisii,exact
+Magumu,Nyandarua,checked by hand
+Mai Mahiu,Nakuru,close spelling
+Maikona,Marsabit,exact
+Makuyu,Murang'a,exact
+Malaba,Busia,exact
+Malava,Kakamega,exact
+Malindi,Kilifi,checked by hand
+Mandera,Mandera,exact
+Maralal,Samburu,exact
+Marani,Kisii,exact
+Marereni,Kilifi,exact
+Marich,West Pokot,added by hand
+Marigat,Baringo,exact
+Marimanti,Tharaka Nithi,exact
+Marsabit,Marsabit,exact
+Matunda,Uasin Gishu,exact
+Matuu,Machakos,exact
+Maua,Meru,exact
+Mbale,Vihiga,exact
+Mbita,Homa Bay,exact
+Merille,Marsabit,added by hand
+Merti,Isiolo,exact
+Meru,Meru,exact
+Migori,Migori,checked by hand
+Minjila,Tana River,exact
+Modogashe,Garissa,added by hand
+Mogotio,Baringo,exact
+Moi's Bridge,Uasin Gishu,exact
+Moiben,Uasin Gishu,checked by hand
+Molo,Nakuru,exact
+Mombasa,Mombasa,checked by hand
+Morpus,West Pokot,added by hand
+Moyale,Marsabit,exact
+Mpeketoni,Lamu,exact
+Mtito Andei,Makueni,exact
+Muhoroni,Kisumu,exact
+Muhuru Bay,Migori,close spelling
+Mumias,Kakamega,checked by hand
+Muranga,Murang'a,exact
+Mutuobare,Embu,added by hand
+Mwatate,Taita Taveta,exact
+Mwingi,Kitui,exact
+Naiberi,Uasin Gishu,added by hand
+Nairobi,Nairobi,exact
+Naivasha,Nakuru,exact
+Nakalale,Turkana,added by hand
+Nakuru,Nakuru,exact
+Namanga,Kajiado,added by hand
+Nambale,Busia,exact
+Nandi Hills,Nandi,exact
+Nanyuki,Laikipia,exact
+Narok,Narok,exact
+Ndaragwa,Nyandarua,exact
+Ndhiwa,Homa Bay,exact
+Njambini,Nyandarua,close spelling
+Nkubu,Meru,exact
+North Horr,Marsabit,exact
+Ntimaru,Migori,exact
+Nyahururu,Laikipia,exact
+Nyamira,Nyamira,checked by hand
+Nyangusu,Kisii,exact
+Nyansiongo,Nyamira,exact
+Nyeri,Nyeri,exact
+O'lessos,Nandi,close spelling
+Ogembo,Kisii,exact
+Oldonyiro,Isiolo,close spelling
+Olenguruone,Nakuru,exact
+Olkalou,Nyandarua,exact
+Orolwo,West Pokot,added by hand
+Ortum,West Pokot,exact
+Oyugis,Homa Bay,exact
+Port Bunyala,Busia,exact
+Rangwe,Homa Bay,exact
+Rodi Kopany,Homa Bay,added by hand
+Rongo,Migori,checked by hand
+Rumuruti,Laikipia,exact
+Saboti,Trans Nzoia,exact
+Sagana,Kirinyaga,exact
+Sambalat,Elgeyo Marakwet,added by hand
+Samburu,Kwale,exact
+Sebit,West Pokot,exact
+Sengera,Kisii,exact
+Serem,Vihiga,exact
+Siaya,Siaya,exact
+Sigor,West Pokot,checked by hand
+Sindo,Homa Bay,exact
+SioPort,Busia,exact
+Sipili,Laikipia,added by hand
+Sololo,Marsabit,added by hand
+Sondu,Kericho,exact
+Songor,Kisumu,checked by hand
+Sotik,Bomet,exact
+Soy,Uasin Gishu,exact
+Tambach,Elgeyo Marakwet,exact
+Tarbaj,Wajir,exact
+Taru,Kwale,exact
+Taveta,Taita Taveta,exact
+Tenges,Baringo,exact
+Thika,Kiambu,corrected by hand
+Timboroa,Uasin Gishu,added by hand
+Tindiret,Nandi,added by hand
+Tot,Elgeyo Marakwet,exact
+Turbi,Marsabit,added by hand
+Turbo,Uasin Gishu,exact
+Ugunja,Siaya,exact
+Usenge,Siaya,exact
+Voi,Taita Taveta,exact
+Wajir,Wajir,exact
+Wamba,Samburu,exact
+Webuye,Bungoma,exact
+Wundanji,Taita Taveta,close spelling
+Wundanyi,Taita Taveta,exact
+Ziwa,Uasin Gishu,added by hand

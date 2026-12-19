@@ -1,0 +1,3602 @@
+item,month,price,source
+beans,2013-03-01,91.09,report a year later (year ago column)
+beans,2013-08-01,96.71,report a year later (year ago column)
+beans,2014-02-01,97.98,next report (last month column)
+beans,2014-03-01,100.89,own report
+beans,2014-04-01,102.0,report a year later (year ago column)
+beans,2014-05-01,103.85,report a year later (year ago column)
+beans,2014-07-01,107.22,next report (last month column)
+beans,2014-08-01,106.16,own report
+beans,2014-09-01,105.67,report a year later (year ago column)
+beans,2014-11-01,105.1,report a year later (year ago column)
+beans,2015-03-01,108.22,next report (last month column)
+beans,2015-04-01,114.38,own report
+beans,2015-05-01,121.21,own report
+beans,2015-08-01,120.22,next report (last month column)
+beans,2015-09-01,119.46,own report
+beans,2015-10-01,118.8,next report (last month column)
+beans,2015-11-01,119.1,own report
+beans,2016-01-01,120.92,report a year later (year ago column)
+beans,2016-04-01,120.78,next report (last month column)
+beans,2016-05-01,123.68,own report
+beans,2016-08-01,126.49,next report (last month column)
+beans,2016-09-01,128.16,own report
+beans,2016-10-01,129.52,own report
+beans,2016-12-01,130.02,next report (last month column)
+beans,2017-01-01,132.76,own report
+beans,2017-03-01,142.23,next report (last month column)
+beans,2017-04-01,146.55,own report
+beans,2017-05-01,124.28,own report
+beans,2017-07-01,115.87,next report (last month column)
+beans,2017-08-01,114.79,own report
+beans,2017-09-01,115.59,next report (last month column)
+beans,2017-10-01,115.74,own report
+beans,2017-11-01,116.08,report a year later (year ago column)
+beans,2018-01-01,115.67,report a year later (year ago column)
+beans,2018-02-01,116.19,report a year later (year ago column)
+beans,2018-03-01,116.87,report a year later (year ago column)
+beans,2018-05-01,115.39,report a year later (year ago column)
+beans,2018-06-01,109.57,next report (last month column)
+beans,2018-07-01,107.66,own report
+beans,2018-08-01,106.94,own report
+beans,2018-09-01,107.2,own report
+beans,2018-10-01,106.99,next report (last month column)
+beans,2018-11-01,107.89,own report
+beans,2018-12-01,107.68,next report (last month column)
+beans,2019-01-01,108.64,own report
+beans,2019-02-01,109.82,own report
+beans,2019-03-01,111.31,own report
+beans,2019-04-01,114.19,next report (last month column)
+beans,2019-05-01,118.72,own report
+beans,2019-06-01,120.26,own report
+beans,2019-08-01,109.11,report a year later (year ago column)
+beans,2019-09-01,121.21,next report (last month column)
+beans,2019-10-01,124.03,own report
+beans,2019-11-01,123.08,own report
+beans,2019-12-01,124.95,own report
+beans,2020-01-01,125.55,next report (last month column)
+beans,2020-02-01,125.82,own report
+beans,2020-03-01,116.4,next report (last month column)
+beans,2020-04-01,119.89,own report
+beans,2020-05-01,122.28,own report
+beans,2020-07-01,121.6,next report (last month column)
+beans,2020-08-01,124.24,own report
+beans,2020-09-01,124.04,own report
+beans,2020-10-01,124.92,report a year later (year ago column)
+beans,2021-07-01,128.23,report a year later (year ago column)
+beans,2021-09-01,130.15,next report (last month column)
+beans,2021-10-01,129.56,own report
+beans,2021-11-01,129.09,report a year later (year ago column)
+beans,2022-05-01,135.63,report a year later (year ago column)
+beans,2022-06-01,136.61,next report (last month column)
+beans,2022-07-01,141.42,own report
+beans,2022-08-01,144.9,next report (last month column)
+beans,2022-09-01,149.91,own report
+beans,2022-10-01,161.13,own report
+beans,2022-11-01,163.98,own report
+beans,2023-02-01,170.76,report a year later (year ago column)
+beans,2023-04-01,182.33,next report (last month column)
+beans,2023-05-01,188.88,own report
+beans,2023-06-01,190.68,next report (last month column)
+beans,2023-07-01,187.67,own report
+beans,2023-09-01,184.67,report a year later (year ago column)
+beans,2023-12-01,186.89,report a year later (year ago column)
+beans,2024-01-01,185.96,next report (last month column)
+beans,2024-02-01,184.93,own report
+beans,2024-03-01,185.01,report a year later (year ago column)
+beans,2024-07-01,185.8,report a year later (year ago column)
+beans,2024-08-01,183.88,next report (last month column)
+beans,2024-09-01,185.07,own report
+beans,2024-10-01,183.97,report a year later (year ago column)
+beans,2024-11-01,183.24,next report (last month column)
+beans,2024-12-01,184.84,own report
+beans,2025-01-01,185.9,next report (last month column)
+beans,2025-02-01,185.03,own report
+beans,2025-03-01,183.65,own report
+beans,2025-05-01,184.81,report a year later (year ago column)
+beans,2025-06-01,184.94,next report (last month column)
+beans,2025-07-01,183.95,own report
+beans,2025-09-01,182.09,next report (last month column)
+beans,2025-10-01,180.99,own report
+beans,2025-11-01,180.69,own report
+beans,2026-04-01,182.63,next report (last month column)
+beans,2026-05-01,181.83,own report
+beans,2026-06-01,180.91,own report
+beans,2026-07-01,180.44,own report
+beans,2026-08-01,180.65,next report (last month column)
+beans,2026-09-01,182.76,own report
+beans,2026-10-01,185.75,own report
+beans,2026-11-01,190.45,own report
+beef,2012-02-01,319.31,report a year later (year ago column)
+beef,2012-03-01,320.55,report a year later (year ago column)
+beef,2012-04-01,321.37,report a year later (year ago column)
+beef,2012-07-01,322.73,report a year later (year ago column)
+beef,2012-08-01,320.96,report a year later (year ago column)
+beef,2012-11-01,328.14,report a year later (year ago column)
+beef,2012-12-01,328.87,report a year later (year ago column)
+beef,2013-01-01,331.49,next report (last month column)
+beef,2013-02-01,333.51,own report
+beef,2013-03-01,334.74,own report
+beef,2013-04-01,338.49,own report
+beef,2013-05-01,338.41,report a year later (year ago column)
+beef,2013-06-01,339.74,next report (last month column)
+beef,2013-07-01,342.87,own report
+beef,2013-08-01,346.61,own report
+beef,2013-10-01,349.24,next report (last month column)
+beef,2013-11-01,351.18,own report
+beef,2013-12-01,354.4,own report
+beef,2014-01-01,355.98,own report
+beef,2014-02-01,356.16,next report (last month column)
+beef,2014-03-01,359.05,own report
+beef,2014-04-01,359.9,next report (last month column)
+beef,2014-05-01,365.13,own report
+beef,2014-06-01,365.85,next report (last month column)
+beef,2014-07-01,368.29,own report
+beef,2014-08-01,373.67,report a year later (year ago column)
+beef,2014-09-01,375.98,next report (last month column)
+beef,2014-10-01,376.92,own report
+beef,2014-11-01,380.1,next report (last month column)
+beef,2014-12-01,386.66,own report
+beef,2015-01-01,387.96,own report
+beef,2015-04-01,388.67,next report (last month column)
+beef,2015-05-01,392.65,own report
+beef,2015-06-01,392.96,own report
+beef,2015-07-01,393.58,own report
+beef,2015-08-01,394.7,own report
+beef,2015-09-01,395.27,own report
+beef,2015-10-01,395.65,own report
+beef,2015-11-01,395.65,next report (last month column)
+beef,2015-12-01,397.09,own report
+beef,2016-02-01,398.2,report a year later (year ago column)
+beef,2016-08-01,400.48,report a year later (year ago column)
+beef,2016-09-01,400.48,report a year later (year ago column)
+beef,2016-10-01,399.1,next report (last month column)
+beef,2016-11-01,400.95,own report
+beef,2016-12-01,402.7,own report
+beef,2017-01-01,402.4,next report (last month column)
+beef,2017-02-01,400.9,own report
+beef,2017-04-01,401.97,report a year later (year ago column)
+beef,2017-07-01,406.72,next report (last month column)
+beef,2017-08-01,406.04,own report
+beef,2017-09-01,420.11,own report
+beef,2017-10-01,419.79,next report (last month column)
+beef,2017-11-01,424.2,own report
+beef,2017-12-01,428.15,own report
+beef,2018-01-01,431.24,own report
+beef,2018-02-01,432.89,own report
+beef,2018-03-01,433.71,next report (last month column)
+beef,2018-04-01,434.6,own report
+beef,2018-07-01,438.71,next report (last month column)
+beef,2018-08-01,442.95,own report
+beef,2018-09-01,443.21,own report
+beef,2018-10-01,444.38,next report (last month column)
+beef,2018-11-01,445.91,own report
+beef,2018-12-01,447.47,own report
+beef,2019-02-01,447.65,report a year later (year ago column)
+beef,2019-04-01,427.4,report a year later (year ago column)
+beef,2019-06-01,450.49,next report (last month column)
+beef,2019-07-01,451.53,own report
+beef,2019-08-01,454.7,own report
+beef,2019-09-01,426.45,report a year later (year ago column)
+beef,2019-10-01,427.79,report a year later (year ago column)
+beef,2019-11-01,456.3,next report (last month column)
+beef,2019-12-01,461.36,own report
+beef,2020-01-01,461.36,next report (last month column)
+beef,2020-02-01,461.7,own report
+beef,2020-03-01,434.47,next report (last month column)
+beef,2020-04-01,435.1,own report
+beef,2020-05-01,435.33,report a year later (year ago column)
+beef,2020-06-01,436.01,report a year later (year ago column)
+beef,2020-08-01,433.21,next report (last month column)
+beef,2020-09-01,435.92,own report
+beef,2020-10-01,438.02,own report
+beef,2020-11-01,443.0,own report
+beef,2021-01-01,455.44,next report (last month column)
+beef,2021-02-01,459.0,own report
+beef,2021-03-01,462.49,own report
+beef,2021-04-01,468.41,next report (last month column)
+beef,2021-05-01,470.22,own report
+beef,2021-06-01,472.74,own report
+beef,2021-07-01,476.21,next report (last month column)
+beef,2021-08-01,479.85,own report
+beef,2021-09-01,481.45,own report
+beef,2021-10-01,485.15,own report
+beef,2021-11-01,490.65,own report
+beef,2021-12-01,492.64,report a year later (year ago column)
+beef,2022-05-01,513.07,report a year later (year ago column)
+beef,2022-06-01,514.64,next report (last month column)
+beef,2022-07-01,520.8,own report
+beef,2022-08-01,519.47,next report (last month column)
+beef,2022-09-01,522.59,own report
+beef,2022-11-01,522.94,next report (last month column)
+beef,2022-12-01,527.63,own report
+beef,2023-01-01,531.8,report a year later (year ago column)
+beef,2023-02-01,533.16,report a year later (year ago column)
+beef,2023-03-01,535.68,report a year later (year ago column)
+beef,2023-04-01,542.28,next report (last month column)
+beef,2023-05-01,551.3,own report
+beef,2023-08-01,557.47,report a year later (year ago column)
+beef,2023-09-01,557.97,report a year later (year ago column)
+beef,2023-10-01,571.95,next report (last month column)
+beef,2023-11-01,582.63,own report
+beef,2023-12-01,603.51,own report
+beef,2024-01-01,612.91,own report
+beef,2024-02-01,621.22,own report
+beef,2024-03-01,624.68,own report
+beef,2024-04-01,625.84,report a year later (year ago column)
+beef,2024-05-01,628.5,report a year later (year ago column)
+beef,2024-06-01,631.54,report a year later (year ago column)
+beef,2024-07-01,631.45,next report (last month column)
+beef,2024-08-01,633.34,own report
+beef,2024-09-01,639.03,own report
+beef,2024-10-01,650.2,own report
+beef,2024-11-01,654.71,report a year later (year ago column)
+beef,2024-12-01,667.54,report a year later (year ago column)
+beef,2025-02-01,666.74,next report (last month column)
+beef,2025-03-01,672.52,own report
+beef,2025-04-01,674.8,own report
+beef,2025-05-01,685.67,own report
+beef,2025-06-01,690.15,own report
+beef,2025-07-01,693.85,own report
+beef,2025-08-01,693.59,report a year later (year ago column)
+beef,2025-09-01,698.5,next report (last month column)
+beef,2025-10-01,701.67,own report
+beef,2025-11-01,712.11,own report
+beef,2025-12-01,719.29,own report
+beef,2026-01-01,721.35,next report (last month column)
+beef,2026-02-01,724.4,own report
+beef,2026-03-01,737.3,own report
+beef,2026-04-01,749.65,own report
+beef,2026-05-01,761.2,own report
+beef,2026-06-01,760.75,own report
+beef,2026-07-01,768.34,own report
+beef,2026-08-01,777.36,own report
+beef,2026-09-01,782.68,own report
+beef,2026-10-01,789.29,own report
+beef,2026-11-01,791.94,own report
+cabbages,2012-03-01,59.32,report a year later (year ago column)
+cabbages,2012-06-01,48.23,report a year later (year ago column)
+cabbages,2012-07-01,43.96,report a year later (year ago column)
+cabbages,2012-09-01,42.06,report a year later (year ago column)
+cabbages,2012-10-01,41.42,report a year later (year ago column)
+cabbages,2013-02-01,47.99,next report (last month column)
+cabbages,2013-03-01,51.0,own report
+cabbages,2013-05-01,52.92,next report (last month column)
+cabbages,2013-06-01,58.25,own report
+cabbages,2013-07-01,61.39,own report
+cabbages,2013-08-01,46.21,next report (last month column)
+cabbages,2013-09-01,51.13,own report
+cabbages,2013-10-01,50.49,own report
+cabbages,2013-12-01,50.25,report a year later (year ago column)
+cabbages,2014-01-01,51.7,report a year later (year ago column)
+cabbages,2014-02-01,51.47,report a year later (year ago column)
+cabbages,2014-03-01,51.31,report a year later (year ago column)
+cabbages,2014-04-01,52.77,report a year later (year ago column)
+cabbages,2014-05-01,54.01,report a year later (year ago column)
+cabbages,2014-06-01,54.46,next report (last month column)
+cabbages,2014-07-01,55.48,own report
+cabbages,2014-08-01,31.27,next report (last month column)
+cabbages,2014-09-01,33.24,own report
+cabbages,2014-10-01,30.83,own report
+cabbages,2014-11-01,28.37,next report (last month column)
+cabbages,2014-12-01,29.14,own report
+cabbages,2015-01-01,32.56,own report
+cabbages,2015-02-01,37.29,own report
+cabbages,2015-03-01,44.38,own report
+cabbages,2015-04-01,49.26,own report
+cabbages,2015-05-01,47.39,own report
+cabbages,2015-06-01,44.32,own report
+cabbages,2015-07-01,41.96,own report
+cabbages,2015-08-01,42.89,report a year later (year ago column)
+cabbages,2015-11-01,43.39,report a year later (year ago column)
+cabbages,2015-12-01,43.31,next report (last month column)
+cabbages,2016-01-01,47.75,own report
+cabbages,2016-02-01,48.07,own report
+cabbages,2016-03-01,54.46,own report
+cabbages,2016-04-01,55.15,report a year later (year ago column)
+cabbages,2016-05-01,55.32,next report (last month column)
+cabbages,2016-06-01,59.84,own report
+cabbages,2016-07-01,64.63,own report
+cabbages,2016-08-01,66.91,own report
+cabbages,2016-09-01,66.92,report a year later (year ago column)
+cabbages,2016-10-01,60.63,next report (last month column)
+cabbages,2016-11-01,62.76,own report
+cabbages,2016-12-01,67.1,own report
+cabbages,2017-01-01,71.58,own report
+cabbages,2017-02-01,74.8,own report
+cabbages,2017-03-01,77.81,next report (last month column)
+cabbages,2017-04-01,85.39,own report
+cabbages,2017-05-01,64.0,own report
+cabbages,2017-06-01,59.07,own report
+cabbages,2017-07-01,54.54,own report
+cabbages,2017-08-01,53.54,next report (last month column)
+cabbages,2017-09-01,46.58,own report
+cabbages,2017-10-01,38.57,next report (last month column)
+cabbages,2017-11-01,35.79,own report
+cabbages,2017-12-01,34.72,next report (last month column)
+cabbages,2018-01-01,38.24,own report
+cabbages,2018-02-01,40.97,own report
+cabbages,2018-03-01,41.63,own report
+cabbages,2018-04-01,42.21,report a year later (year ago column)
+cabbages,2018-05-01,41.91,next report (last month column)
+cabbages,2018-06-01,39.34,own report
+cabbages,2018-07-01,40.53,next report (last month column)
+cabbages,2018-08-01,42.58,own report
+cabbages,2018-09-01,43.53,own report
+cabbages,2018-10-01,39.43,own report
+cabbages,2018-11-01,39.66,own report
+cabbages,2018-12-01,38.02,own report
+cabbages,2019-01-01,38.28,next report (last month column)
+cabbages,2019-02-01,39.59,own report
+cabbages,2019-03-01,41.68,own report
+cabbages,2019-04-01,46.59,own report
+cabbages,2019-05-01,48.22,own report
+cabbages,2019-06-01,47.73,own report
+cabbages,2019-07-01,46.4,own report
+cabbages,2019-08-01,43.26,own report
+cabbages,2019-09-01,40.52,own report
+cabbages,2019-10-01,38.33,own report
+cabbages,2019-12-01,37.98,next report (last month column)
+cabbages,2020-01-01,37.89,own report
+cabbages,2020-02-01,37.46,report a year later (year ago column)
+cabbages,2020-03-01,39.71,next report (last month column)
+cabbages,2020-04-01,41.41,own report
+cabbages,2020-05-01,41.7,next report (last month column)
+cabbages,2020-06-01,39.69,own report
+cabbages,2020-07-01,39.44,next report (last month column)
+cabbages,2020-08-01,36.54,own report
+cabbages,2020-09-01,37.17,own report
+cabbages,2020-10-01,36.57,own report
+cabbages,2020-11-01,36.83,next report (last month column)
+cabbages,2020-12-01,37.87,own report
+cabbages,2021-01-01,39.15,own report
+cabbages,2021-02-01,40.87,own report
+cabbages,2021-03-01,41.13,next report (last month column)
+cabbages,2021-04-01,43.47,own report
+cabbages,2021-05-01,44.85,own report
+cabbages,2021-06-01,44.79,next report (last month column)
+cabbages,2021-07-01,45.88,own report
+cabbages,2021-08-01,47.6,own report
+cabbages,2021-09-01,48.6,own report
+cabbages,2021-11-01,48.82,report a year later (year ago column)
+cabbages,2021-12-01,49.28,report a year later (year ago column)
+cabbages,2022-05-01,51.44,report a year later (year ago column)
+cabbages,2022-06-01,49.86,next report (last month column)
+cabbages,2022-07-01,50.4,own report
+cabbages,2022-10-01,51.49,next report (last month column)
+cabbages,2022-11-01,55.84,own report
+cabbages,2022-12-01,53.66,own report
+cabbages,2023-01-01,53.78,report a year later (year ago column)
+cabbages,2023-03-01,65.17,report a year later (year ago column)
+cabbages,2023-04-01,62.16,next report (last month column)
+cabbages,2023-05-01,58.59,own report
+cabbages,2023-06-01,58.4,own report
+cabbages,2023-07-01,53.67,own report
+cabbages,2023-08-01,52.28,report a year later (year ago column)
+cabbages,2023-09-01,56.16,report a year later (year ago column)
+cabbages,2023-10-01,55.53,next report (last month column)
+cabbages,2023-11-01,53.55,own report
+cabbages,2023-12-01,55.01,own report
+cabbages,2024-01-01,60.52,own report
+cabbages,2024-02-01,61.84,next report (last month column)
+cabbages,2024-03-01,62.97,own report
+cabbages,2024-04-01,63.29,report a year later (year ago column)
+cabbages,2024-05-01,63.18,next report (last month column)
+cabbages,2024-06-01,72.52,own report
+cabbages,2024-07-01,78.42,own report
+cabbages,2024-08-01,77.7,own report
+cabbages,2024-09-01,78.33,own report
+cabbages,2024-10-01,77.29,next report (last month column)
+cabbages,2024-11-01,75.29,own report
+cabbages,2024-12-01,73.18,own report
+cabbages,2025-01-01,76.87,own report
+cabbages,2025-02-01,75.52,own report
+cabbages,2025-03-01,77.9,next report (last month column)
+cabbages,2025-04-01,74.75,own report
+cabbages,2025-05-01,76.77,next report (last month column)
+cabbages,2025-06-01,85.1,own report
+cabbages,2025-07-01,83.98,own report
+cabbages,2025-08-01,89.25,next report (last month column)
+cabbages,2025-09-01,91.67,own report
+cabbages,2025-10-01,63.79,own report
+cabbages,2025-11-01,63.95,report a year later (year ago column)
+cabbages,2025-12-01,65.39,next report (last month column)
+cabbages,2026-01-01,71.47,own report
+cabbages,2026-02-01,74.33,own report
+cabbages,2026-03-01,71.52,own report
+cabbages,2026-04-01,69.15,own report
+cabbages,2026-05-01,72.61,own report
+cabbages,2026-06-01,73.19,own report
+cabbages,2026-07-01,73.14,next report (last month column)
+cabbages,2026-08-01,74.52,own report
+cabbages,2026-09-01,79.16,own report
+cabbages,2026-10-01,82.38,own report
+cabbages,2026-11-01,84.94,own report
+carrots,2012-06-01,71.42,report a year later (year ago column)
+carrots,2012-12-01,64.05,report a year later (year ago column)
+carrots,2013-05-01,73.94,next report (last month column)
+carrots,2013-06-01,82.82,own report
+carrots,2013-09-01,88.73,report a year later (year ago column)
+carrots,2013-10-01,91.01,report a year later (year ago column)
+carrots,2013-11-01,91.58,next report (last month column)
+carrots,2013-12-01,90.99,own report
+carrots,2014-02-01,89.36,report a year later (year ago column)
+carrots,2014-03-01,90.95,report a year later (year ago column)
+carrots,2014-06-01,89.47,report a year later (year ago column)
+carrots,2014-08-01,48.7,next report (last month column)
+carrots,2014-09-01,50.42,own report
+carrots,2014-10-01,50.88,own report
+carrots,2015-01-01,55.25,next report (last month column)
+carrots,2015-02-01,60.78,own report
+carrots,2015-03-01,66.26,own report
+carrots,2015-05-01,80.86,next report (last month column)
+carrots,2015-06-01,86.17,own report
+carrots,2015-07-01,85.0,next report (last month column)
+carrots,2015-08-01,81.01,own report
+carrots,2015-10-01,78.35,report a year later (year ago column)
+carrots,2016-01-01,89.07,next report (last month column)
+carrots,2016-02-01,89.66,own report
+carrots,2016-05-01,89.73,next report (last month column)
+carrots,2016-06-01,93.94,own report
+carrots,2016-08-01,66.21,report a year later (year ago column)
+carrots,2016-09-01,66.56,next report (last month column)
+carrots,2016-10-01,66.96,own report
+carrots,2016-11-01,67.37,report a year later (year ago column)
+carrots,2017-02-01,77.48,report a year later (year ago column)
+carrots,2017-03-01,78.18,report a year later (year ago column)
+carrots,2017-05-01,84.11,next report (last month column)
+carrots,2017-06-01,91.06,own report
+carrots,2017-07-01,94.87,next report (last month column)
+carrots,2017-08-01,99.16,own report
+carrots,2017-09-01,67.55,own report
+carrots,2017-10-01,60.09,own report
+carrots,2017-11-01,53.77,own report
+carrots,2017-12-01,53.14,report a year later (year ago column)
+carrots,2018-01-01,53.36,next report (last month column)
+carrots,2018-02-01,56.97,own report
+carrots,2018-03-01,58.91,own report
+carrots,2018-04-01,59.89,next report (last month column)
+carrots,2018-05-01,62.07,own report
+carrots,2018-07-01,63.04,next report (last month column)
+carrots,2018-08-01,61.19,own report
+carrots,2018-09-01,59.35,own report
+carrots,2018-10-01,57.7,own report
+carrots,2018-11-01,56.06,own report
+carrots,2018-12-01,61.03,own report
+carrots,2019-01-01,63.93,next report (last month column)
+carrots,2019-02-01,65.73,own report
+carrots,2019-03-01,69.02,own report
+carrots,2019-04-01,86.38,report a year later (year ago column)
+carrots,2019-05-01,93.46,report a year later (year ago column)
+carrots,2019-06-01,72.2,next report (last month column)
+carrots,2019-07-01,77.12,own report
+carrots,2019-08-01,72.49,own report
+carrots,2019-09-01,65.39,own report
+carrots,2019-10-01,75.04,report a year later (year ago column)
+carrots,2019-11-01,72.0,report a year later (year ago column)
+carrots,2019-12-01,59.16,next report (last month column)
+carrots,2020-01-01,61.07,own report
+carrots,2020-02-01,61.79,own report
+carrots,2020-03-01,67.67,next report (last month column)
+carrots,2020-04-01,70.09,own report
+carrots,2020-05-01,72.42,own report
+carrots,2020-08-01,69.48,next report (last month column)
+carrots,2020-09-01,70.55,own report
+carrots,2020-10-01,71.2,own report
+carrots,2020-11-01,71.0,own report
+carrots,2020-12-01,73.91,own report
+carrots,2021-07-01,74.65,next report (last month column)
+carrots,2021-08-01,76.31,own report
+carrots,2021-09-01,78.79,own report
+carrots,2021-10-01,79.17,next report (last month column)
+carrots,2021-11-01,78.41,own report
+carrots,2021-12-01,81.41,own report
+carrots,2022-05-01,88.98,report a year later (year ago column)
+carrots,2022-06-01,93.18,next report (last month column)
+carrots,2022-07-01,105.31,own report
+carrots,2022-08-01,98.59,own report
+carrots,2022-09-01,91.48,own report
+carrots,2022-10-01,89.28,own report
+carrots,2022-11-01,68.82,report a year later (year ago column)
+carrots,2022-12-01,68.16,report a year later (year ago column)
+carrots,2023-01-01,68.78,report a year later (year ago column)
+carrots,2023-02-01,76.55,report a year later (year ago column)
+carrots,2023-03-01,83.02,report a year later (year ago column)
+carrots,2023-04-01,104.7,next report (last month column)
+carrots,2023-05-01,111.28,own report
+carrots,2023-06-01,121.29,own report
+carrots,2023-07-01,113.87,own report
+carrots,2023-08-01,83.71,report a year later (year ago column)
+carrots,2023-10-01,85.58,next report (last month column)
+carrots,2023-11-01,87.89,own report
+carrots,2023-12-01,100.67,own report
+carrots,2024-01-01,108.14,own report
+carrots,2024-02-01,107.69,own report
+carrots,2024-03-01,104.67,own report
+carrots,2024-05-01,102.74,next report (last month column)
+carrots,2024-06-01,106.93,own report
+carrots,2024-07-01,108.87,own report
+carrots,2024-08-01,105.58,own report
+carrots,2024-09-01,105.02,next report (last month column)
+carrots,2024-10-01,111.05,own report
+carrots,2024-11-01,108.37,own report
+carrots,2025-05-01,116.05,next report (last month column)
+carrots,2025-06-01,128.97,own report
+carrots,2025-07-01,128.08,own report
+carrots,2025-08-01,131.21,report a year later (year ago column)
+carrots,2025-10-01,132.88,next report (last month column)
+carrots,2025-11-01,132.32,own report
+carrots,2026-06-01,145.29,next report (last month column)
+carrots,2026-07-01,140.11,own report
+carrots,2026-08-01,138.95,own report
+charcoal,2013-05-01,70.55,report a year later (year ago column)
+charcoal,2013-06-01,70.44,report a year later (year ago column)
+charcoal,2013-08-01,71.68,report a year later (year ago column)
+charcoal,2013-09-01,70.97,report a year later (year ago column)
+charcoal,2013-12-01,72.8,report a year later (year ago column)
+charcoal,2014-04-01,72.99,next report (last month column)
+charcoal,2014-05-01,73.27,own report
+charcoal,2014-06-01,73.34,own report
+charcoal,2014-07-01,73.11,next report (last month column)
+charcoal,2014-08-01,73.52,own report
+charcoal,2014-09-01,73.39,own report
+charcoal,2014-11-01,73.65,next report (last month column)
+charcoal,2014-12-01,73.59,own report
+charcoal,2015-01-01,73.25,report a year later (year ago column)
+charcoal,2015-03-01,73.39,next report (last month column)
+charcoal,2015-04-01,74.66,own report
+charcoal,2015-05-01,75.54,own report
+charcoal,2015-06-01,76.0,own report
+charcoal,2015-07-01,77.53,own report
+charcoal,2015-08-01,77.56,own report
+charcoal,2015-11-01,78.13,report a year later (year ago column)
+charcoal,2015-12-01,78.42,next report (last month column)
+charcoal,2016-01-01,78.82,own report
+charcoal,2016-02-01,78.64,next report (last month column)
+charcoal,2016-03-01,78.07,own report
+charcoal,2016-04-01,78.82,own report
+charcoal,2016-05-01,78.5,next report (last month column)
+charcoal,2016-06-01,78.71,own report
+charcoal,2016-07-01,78.71,report a year later (year ago column)
+charcoal,2016-09-01,79.39,report a year later (year ago column)
+charcoal,2016-10-01,79.17,next report (last month column)
+charcoal,2016-11-01,79.07,own report
+charcoal,2016-12-01,79.2,next report (last month column)
+charcoal,2017-01-01,79.64,own report
+charcoal,2017-02-01,79.78,report a year later (year ago column)
+charcoal,2017-03-01,79.81,report a year later (year ago column)
+charcoal,2017-04-01,80.8,report a year later (year ago column)
+charcoal,2017-05-01,81.37,next report (last month column)
+charcoal,2017-06-01,81.7,own report
+charcoal,2017-07-01,81.61,own report
+charcoal,2017-08-01,81.61,next report (last month column)
+charcoal,2017-09-01,81.86,own report
+charcoal,2017-10-01,81.82,own report
+charcoal,2017-11-01,81.91,own report
+charcoal,2017-12-01,83.04,report a year later (year ago column)
+charcoal,2018-01-01,83.47,next report (last month column)
+charcoal,2018-02-01,84.49,own report
+charcoal,2018-03-01,107.36,own report
+charcoal,2018-04-01,125.48,own report
+charcoal,2018-05-01,135.64,own report
+charcoal,2018-06-01,138.13,own report
+charcoal,2018-07-01,137.39,own report
+charcoal,2018-08-01,137.71,next report (last month column)
+charcoal,2018-09-01,141.24,own report
+charcoal,2018-10-01,140.93,report a year later (year ago column)
+charcoal,2018-11-01,141.12,next report (last month column)
+charcoal,2018-12-01,141.31,own report
+charcoal,2019-01-01,141.22,next report (last month column)
+charcoal,2019-02-01,141.04,own report
+charcoal,2019-03-01,50.59,report a year later (year ago column)
+charcoal,2019-08-01,53.29,report a year later (year ago column)
+charcoal,2019-09-01,144.74,next report (last month column)
+charcoal,2019-10-01,147.17,own report
+charcoal,2019-11-01,151.03,own report
+charcoal,2019-12-01,152.37,own report
+charcoal,2020-01-01,152.25,next report (last month column)
+charcoal,2020-02-01,154.7,own report
+charcoal,2020-03-01,56.83,own report
+charcoal,2020-04-01,57.87,report a year later (year ago column)
+charcoal,2020-05-01,57.41,report a year later (year ago column)
+charcoal,2020-07-01,57.37,next report (last month column)
+charcoal,2020-08-01,58.6,own report
+charcoal,2020-10-01,58.0,next report (last month column)
+charcoal,2020-11-01,58.0,own report
+charcoal,2021-03-01,58.76,next report (last month column)
+charcoal,2021-04-01,59.83,own report
+charcoal,2021-05-01,58.07,own report
+charcoal,2023-09-01,71.66,report a year later (year ago column)
+charcoal,2024-08-01,84.17,next report (last month column)
+charcoal,2024-09-01,85.32,own report
+charcoal,2025-09-01,92.87,report a year later (year ago column)
+charcoal,2026-08-01,97.96,next report (last month column)
+charcoal,2026-09-01,99.52,own report
+cooking_oil,2011-11-01,237.16,report a year later (year ago column)
+cooking_oil,2012-10-01,231.26,next report (last month column)
+cooking_oil,2012-11-01,230.87,own report
+cooking_oil,2015-05-01,219.29,report a year later (year ago column)
+cooking_oil,2016-04-01,229.15,next report (last month column)
+cooking_oil,2016-05-01,228.16,own report
+cooking_oil,2018-04-01,250.5,report a year later (year ago column)
+cooking_oil,2019-03-01,249.22,next report (last month column)
+cooking_oil,2019-04-01,248.94,own report
+cooking_oil,2020-01-01,197.53,report a year later (year ago column)
+cooking_oil,2020-02-01,200.74,next report (last month column)
+cooking_oil,2020-03-01,202.4,own report
+cooking_oil,2020-07-01,199.89,report a year later (year ago column)
+cooking_oil,2020-11-01,201.09,report a year later (year ago column)
+cooking_oil,2020-12-01,206.22,next report (last month column)
+cooking_oil,2021-01-01,227.66,own report
+cooking_oil,2021-02-01,236.45,own report
+cooking_oil,2021-06-01,255.83,next report (last month column)
+cooking_oil,2021-07-01,265.15,own report
+cooking_oil,2021-10-01,274.22,next report (last month column)
+cooking_oil,2021-11-01,289.95,own report
+cooking_oil,2021-12-01,303.34,own report
+cooking_oil,2022-09-01,379.84,next report (last month column)
+cooking_oil,2022-10-01,366.48,own report
+cooking_oil,2022-11-01,344.51,own report
+cooking_oil,2022-12-01,330.96,own report
+cooking_oil,2023-06-01,318.43,report a year later (year ago column)
+cooking_oil,2023-07-01,318.92,report a year later (year ago column)
+cooking_oil,2023-10-01,325.94,report a year later (year ago column)
+cooking_oil,2023-11-01,326.54,report a year later (year ago column)
+cooking_oil,2024-01-01,329.16,report a year later (year ago column)
+cooking_oil,2024-02-01,333.31,report a year later (year ago column)
+cooking_oil,2024-04-01,329.73,report a year later (year ago column)
+cooking_oil,2024-05-01,328.46,next report (last month column)
+cooking_oil,2024-06-01,326.36,own report
+cooking_oil,2024-07-01,328.73,own report
+cooking_oil,2024-09-01,329.16,next report (last month column)
+cooking_oil,2024-10-01,332.37,own report
+cooking_oil,2024-11-01,342.71,own report
+cooking_oil,2024-12-01,346.21,next report (last month column)
+cooking_oil,2025-01-01,344.68,own report
+cooking_oil,2025-02-01,350.1,own report
+cooking_oil,2025-03-01,353.01,next report (last month column)
+cooking_oil,2025-04-01,349.28,own report
+cooking_oil,2025-05-01,348.74,next report (last month column)
+cooking_oil,2025-06-01,347.17,own report
+cooking_oil,2025-07-01,345.03,own report
+cooking_oil,2025-08-01,343.6,report a year later (year ago column)
+cooking_oil,2025-09-01,342.99,report a year later (year ago column)
+cooking_oil,2025-10-01,343.44,next report (last month column)
+cooking_oil,2025-11-01,345.27,own report
+cooking_oil,2025-12-01,342.98,own report
+cooking_oil,2026-01-01,342.5,own report
+cooking_oil,2026-02-01,345.83,own report
+cooking_oil,2026-03-01,344.5,own report
+cooking_oil,2026-04-01,353.77,own report
+cooking_oil,2026-05-01,355.79,own report
+cooking_oil,2026-06-01,358.63,own report
+cooking_oil,2026-07-01,358.09,own report
+cooking_oil,2026-08-01,356.72,own report
+cooking_oil,2026-09-01,359.36,own report
+cooking_oil,2026-10-01,361.04,own report
+diesel,2011-11-01,112.1,report a year later (year ago column)
+diesel,2012-01-01,108.18,report a year later (year ago column)
+diesel,2012-02-01,106.55,report a year later (year ago column)
+diesel,2012-03-01,106.41,report a year later (year ago column)
+diesel,2012-04-01,108.67,report a year later (year ago column)
+diesel,2012-05-01,108.47,report a year later (year ago column)
+diesel,2012-06-01,106.66,report a year later (year ago column)
+diesel,2012-09-01,103.9,report a year later (year ago column)
+diesel,2012-10-01,107.03,next report (last month column)
+diesel,2012-11-01,106.86,own report
+diesel,2012-12-01,106.83,next report (last month column)
+diesel,2013-01-01,106.2,own report
+diesel,2013-02-01,107.58,own report
+diesel,2013-03-01,108.3,own report
+diesel,2013-04-01,107.29,own report
+diesel,2013-05-01,101.91,own report
+diesel,2013-06-01,100.76,own report
+diesel,2013-07-01,103.71,report a year later (year ago column)
+diesel,2013-08-01,105.29,next report (last month column)
+diesel,2013-09-01,106.47,own report
+diesel,2013-10-01,105.38,next report (last month column)
+diesel,2013-11-01,104.62,own report
+diesel,2013-12-01,105.39,own report
+diesel,2014-01-01,106.26,own report
+diesel,2014-02-01,106.92,own report
+diesel,2014-03-01,106.34,own report
+diesel,2014-04-01,105.69,own report
+diesel,2014-05-01,106.24,own report
+diesel,2014-06-01,106.31,own report
+diesel,2014-07-01,106.24,own report
+diesel,2014-08-01,105.45,own report
+diesel,2014-09-01,104.82,own report
+diesel,2014-10-01,101.59,own report
+diesel,2014-11-01,97.84,next report (last month column)
+diesel,2014-12-01,91.79,own report
+diesel,2015-01-01,84.3,own report
+diesel,2015-02-01,76.49,own report
+diesel,2015-03-01,77.16,own report
+diesel,2015-04-01,78.44,own report
+diesel,2015-05-01,80.3,own report
+diesel,2015-06-01,84.26,own report
+diesel,2015-07-01,85.51,own report
+diesel,2015-08-01,84.3,own report
+diesel,2015-09-01,80.94,own report
+diesel,2015-10-01,83.38,own report
+diesel,2015-11-01,80.61,own report
+diesel,2015-12-01,79.47,own report
+diesel,2016-01-01,77.66,own report
+diesel,2016-02-01,68.85,own report
+diesel,2016-03-01,66.68,own report
+diesel,2016-04-01,67.21,own report
+diesel,2016-05-01,71.34,own report
+diesel,2016-06-01,74.69,next report (last month column)
+diesel,2016-07-01,84.2,own report
+diesel,2016-08-01,85.47,own report
+diesel,2016-09-01,83.42,own report
+diesel,2016-10-01,83.08,own report
+diesel,2016-11-01,83.1,next report (last month column)
+diesel,2016-12-01,88.2,own report
+diesel,2017-01-01,85.2,own report
+diesel,2017-02-01,90.2,own report
+diesel,2017-03-01,91.39,own report
+diesel,2017-04-01,89.7,next report (last month column)
+diesel,2017-05-01,89.02,own report
+diesel,2017-06-01,87.95,own report
+diesel,2017-07-01,85.45,own report
+diesel,2017-08-01,86.84,own report
+diesel,2017-09-01,87.84,own report
+diesel,2017-10-01,89.68,own report
+diesel,2017-11-01,93.37,own report
+diesel,2017-12-01,92.44,own report
+diesel,2018-01-01,95.79,own report
+diesel,2018-02-01,97.92,next report (last month column)
+diesel,2018-03-01,98.82,own report
+diesel,2018-04-01,98.82,own report
+diesel,2018-05-01,99.6,own report
+diesel,2018-06-01,104.55,own report
+diesel,2018-07-01,104.21,own report
+diesel,2018-08-01,103.69,own report
+diesel,2018-09-01,108.97,own report
+diesel,2018-10-01,110.57,own report
+diesel,2018-11-01,108.97,own report
+diesel,2018-12-01,111.89,own report
+diesel,2019-01-01,103.1,own report
+diesel,2019-02-01,96.83,own report
+diesel,2019-03-01,97.47,own report
+diesel,2019-04-01,103.09,own report
+diesel,2019-05-01,105.23,own report
+diesel,2019-06-01,105.57,own report
+diesel,2019-07-01,104.74,own report
+diesel,2019-08-01,101.45,own report
+diesel,2019-09-01,103.9,own report
+diesel,2019-10-01,102.82,own report
+diesel,2019-11-01,105.1,own report
+diesel,2019-12-01,102.28,own report
+diesel,2020-01-01,102.81,own report
+diesel,2020-02-01,105.0,own report
+diesel,2020-03-01,102.93,next report (last month column)
+diesel,2020-04-01,98.51,own report
+diesel,2020-05-01,79.67,own report
+diesel,2020-06-01,75.88,own report
+diesel,2020-07-01,92.81,own report
+diesel,2020-08-01,95.57,own report
+diesel,2020-09-01,95.45,next report (last month column)
+diesel,2020-10-01,93.85,own report
+diesel,2020-11-01,91.65,next report (last month column)
+diesel,2020-12-01,92.75,own report
+diesel,2021-01-01,97.33,own report
+diesel,2021-02-01,102.84,own report
+diesel,2021-03-01,108.58,own report
+diesel,2021-04-01,108.58,own report
+diesel,2021-06-01,108.58,next report (last month column)
+diesel,2021-07-01,108.58,own report
+diesel,2021-08-01,108.58,own report
+diesel,2021-09-01,116.51,own report
+diesel,2021-10-01,111.51,own report
+diesel,2021-11-01,111.51,own report
+diesel,2021-12-01,111.51,own report
+diesel,2022-05-01,131.91,report a year later (year ago column)
+diesel,2022-06-01,140.91,report a year later (year ago column)
+diesel,2022-07-01,140.91,report a year later (year ago column)
+diesel,2022-08-01,140.91,next report (last month column)
+diesel,2022-09-01,165.91,own report
+diesel,2022-10-01,163.92,own report
+diesel,2022-11-01,162.91,own report
+diesel,2022-12-01,162.91,report a year later (year ago column)
+diesel,2023-01-01,162.91,report a year later (year ago column)
+diesel,2023-02-01,162.91,report a year later (year ago column)
+diesel,2023-03-01,162.91,report a year later (year ago column)
+diesel,2023-04-01,162.91,next report (last month column)
+diesel,2023-05-01,169.1,own report
+diesel,2023-06-01,167.98,own report
+diesel,2023-07-01,180.42,own report
+diesel,2023-08-01,180.42,report a year later (year ago column)
+diesel,2023-09-01,201.73,report a year later (year ago column)
+diesel,2023-10-01,206.21,next report (last month column)
+diesel,2023-11-01,204.21,own report
+diesel,2023-12-01,202.21,own report
+diesel,2024-01-01,197.21,own report
+diesel,2024-02-01,196.21,own report
+diesel,2024-03-01,191.11,own report
+diesel,2024-04-01,181.11,report a year later (year ago column)
+diesel,2024-05-01,179.91,next report (last month column)
+diesel,2024-06-01,173.83,own report
+diesel,2024-07-01,172.33,own report
+diesel,2024-08-01,172.33,own report
+diesel,2024-09-01,172.33,own report
+diesel,2024-10-01,168.82,own report
+diesel,2024-11-01,168.82,own report
+diesel,2024-12-01,165.82,own report
+diesel,2025-01-01,167.84,own report
+diesel,2025-02-01,167.84,own report
+diesel,2025-03-01,167.84,own report
+diesel,2025-04-01,165.64,own report
+diesel,2025-05-01,165.64,own report
+diesel,2025-06-01,163.89,own report
+diesel,2025-07-01,172.75,own report
+diesel,2025-08-01,172.75,report a year later (year ago column)
+diesel,2025-09-01,172.64,next report (last month column)
+diesel,2025-10-01,172.64,own report
+diesel,2025-11-01,172.64,own report
+diesel,2025-12-01,172.64,own report
+diesel,2026-01-01,171.64,own report
+diesel,2026-02-01,167.72,own report
+diesel,2026-03-01,167.72,own report
+diesel,2026-04-01,197.81,own report
+diesel,2026-05-01,232.86,own report
+diesel,2026-06-01,222.86,own report
+diesel,2026-07-01,224.04,own report
+diesel,2026-08-01,219.04,own report
+diesel,2026-09-01,219.04,own report
+diesel,2026-10-01,228.77,own report
+diesel,2026-11-01,228.77,own report
+electricity_200kwh,2011-11-01,4062.0,report a year later (year ago column)
+electricity_200kwh,2012-01-01,3730.0,report a year later (year ago column)
+electricity_200kwh,2012-02-01,3132.0,report a year later (year ago column)
+electricity_200kwh,2012-03-01,3114.0,report a year later (year ago column)
+electricity_200kwh,2012-04-01,3494.0,report a year later (year ago column)
+electricity_200kwh,2012-10-01,3416.0,next report (last month column)
+electricity_200kwh,2012-11-01,3124.0,own report
+electricity_200kwh,2012-12-01,3094.0,next report (last month column)
+electricity_200kwh,2013-01-01,3058.0,own report
+electricity_200kwh,2013-02-01,3042.0,own report
+electricity_200kwh,2013-03-01,3338.0,own report
+electricity_200kwh,2013-04-01,3288.0,own report
+electricity_200kwh,2013-07-01,566.5,report a year later (year ago column)
+electricity_200kwh,2013-08-01,3052.0,report a year later (year ago column)
+electricity_200kwh,2013-09-01,3143.2,report a year later (year ago column)
+electricity_200kwh,2014-01-01,3285.9,report a year later (year ago column)
+electricity_200kwh,2014-02-01,2791.2,report a year later (year ago column)
+electricity_200kwh,2014-03-01,2793.2,report a year later (year ago column)
+electricity_200kwh,2014-04-01,2783.2,report a year later (year ago column)
+electricity_200kwh,2014-05-01,3229.2,report a year later (year ago column)
+electricity_200kwh,2014-06-01,3541.0,next report (last month column)
+electricity_200kwh,2014-07-01,3919.0,own report
+electricity_200kwh,2014-08-01,3913.0,own report
+electricity_200kwh,2014-09-01,3589.0,own report
+electricity_200kwh,2014-10-01,3931.72,report a year later (year ago column)
+electricity_200kwh,2014-11-01,3641.72,report a year later (year ago column)
+electricity_200kwh,2014-12-01,3509.48,next report (last month column)
+electricity_200kwh,2015-01-01,3432.92,own report
+electricity_200kwh,2015-02-01,3456.12,own report
+electricity_200kwh,2015-03-01,3400.44,own report
+electricity_200kwh,2015-04-01,3395.8,own report
+electricity_200kwh,2015-05-01,3453.8,own report
+electricity_200kwh,2015-06-01,3453.8,own report
+electricity_200kwh,2015-07-01,3291.98,own report
+electricity_200kwh,2015-08-01,3684.06,own report
+electricity_200kwh,2015-09-01,3484.54,next report (last month column)
+electricity_200kwh,2015-10-01,3672.46,own report
+electricity_200kwh,2015-11-01,3445.1,own report
+electricity_200kwh,2015-12-01,3431.18,next report (last month column)
+electricity_200kwh,2016-01-01,3398.7,own report
+electricity_200kwh,2016-02-01,3398.7,own report
+electricity_200kwh,2016-03-01,3398.7,own report
+electricity_200kwh,2016-04-01,3398.7,own report
+electricity_200kwh,2016-05-01,3398.7,own report
+electricity_200kwh,2016-06-01,3398.7,next report (last month column)
+electricity_200kwh,2016-07-01,3361.58,own report
+electricity_200kwh,2016-08-01,3361.58,own report
+electricity_200kwh,2016-09-01,3361.58,own report
+electricity_200kwh,2016-10-01,3374.14,own report
+electricity_200kwh,2016-11-01,3374.14,own report
+electricity_200kwh,2016-12-01,3497.1,own report
+electricity_200kwh,2017-01-01,3575.14,own report
+electricity_200kwh,2017-02-01,3691.1,own report
+electricity_200kwh,2017-03-01,3616.82,next report (last month column)
+electricity_200kwh,2017-04-01,3700.34,own report
+electricity_200kwh,2017-05-01,3633.06,own report
+electricity_200kwh,2017-06-01,3644.66,next report (last month column)
+electricity_200kwh,2017-07-01,3642.66,own report
+electricity_200kwh,2017-08-01,2297.865,own report
+electricity_200kwh,2017-09-01,3665.54,own report
+electricity_200kwh,2017-10-01,3751.38,own report
+electricity_200kwh,2017-11-01,3937.3,own report
+electricity_200kwh,2017-12-01,3937.3,own report
+electricity_200kwh,2018-01-01,4069.22,own report
+electricity_200kwh,2018-02-01,4067.22,own report
+electricity_200kwh,2018-03-01,4262.1,own report
+electricity_200kwh,2018-04-01,4322.1,own report
+electricity_200kwh,2018-05-01,4178.26,own report
+electricity_200kwh,2018-06-01,4106.34,own report
+electricity_200kwh,2018-07-01,4122.26,own report
+electricity_200kwh,2018-08-01,4392.82,own report
+electricity_200kwh,2018-09-01,4394.8,own report
+electricity_200kwh,2018-10-01,4419.94,own report
+electricity_200kwh,2018-11-01,4434.48,own report
+electricity_200kwh,2018-12-01,4434.48,own report
+electricity_200kwh,2019-01-01,4485.52,own report
+electricity_200kwh,2019-02-01,4561.9,own report
+electricity_200kwh,2019-03-01,4515.51,own report
+electricity_200kwh,2019-04-01,4518.5,own report
+electricity_200kwh,2019-05-01,4762.74,own report
+electricity_200kwh,2019-06-01,4732.12,own report
+electricity_200kwh,2019-07-01,4752.91,own report
+electricity_200kwh,2019-08-01,4776.7,own report
+electricity_200kwh,2019-09-01,4740.54,own report
+electricity_200kwh,2019-10-01,4696.55,own report
+electricity_200kwh,2019-11-01,4620.08,own report
+electricity_200kwh,2019-12-01,4515.68,own report
+electricity_200kwh,2020-01-01,4480.86,own report
+electricity_200kwh,2020-02-01,4476.72,own report
+electricity_200kwh,2020-03-01,4453.26,next report (last month column)
+electricity_200kwh,2020-04-01,4533.54,own report
+electricity_200kwh,2020-05-01,4488.61,own report
+electricity_200kwh,2020-06-01,4529.45,own report
+electricity_200kwh,2020-07-01,4552.2,own report
+electricity_200kwh,2020-08-01,4576.1,own report
+electricity_200kwh,2020-09-01,4606.2,own report
+electricity_200kwh,2020-10-01,4751.22,own report
+electricity_200kwh,2020-11-01,4629.0,own report
+electricity_200kwh,2020-12-01,4664.41,own report
+electricity_200kwh,2021-01-01,4812.64,own report
+electricity_200kwh,2021-02-01,4678.08,own report
+electricity_200kwh,2021-03-01,4920.94,own report
+electricity_200kwh,2021-04-01,4836.99,own report
+electricity_200kwh,2021-05-01,4752.32,own report
+electricity_200kwh,2021-06-01,4940.05,own report
+electricity_200kwh,2021-07-01,4977.5,own report
+electricity_200kwh,2021-08-01,4976.44,own report
+electricity_200kwh,2021-09-01,5019.41,own report
+electricity_200kwh,2021-10-01,5103.91,own report
+electricity_200kwh,2021-11-01,5089.31,own report
+electricity_200kwh,2021-12-01,5185.96,own report
+electricity_200kwh,2022-05-01,4373.12,report a year later (year ago column)
+electricity_200kwh,2022-06-01,4373.12,report a year later (year ago column)
+electricity_200kwh,2022-07-01,4373.12,report a year later (year ago column)
+electricity_200kwh,2022-08-01,4373.12,next report (last month column)
+electricity_200kwh,2022-09-01,5040.7,own report
+electricity_200kwh,2022-10-01,5133.06,own report
+electricity_200kwh,2022-11-01,4948.74,own report
+electricity_200kwh,2022-12-01,5257.7,own report
+electricity_200kwh,2023-01-01,5278.44,report a year later (year ago column)
+electricity_200kwh,2023-02-01,5125.84,report a year later (year ago column)
+electricity_200kwh,2023-03-01,5584.72,report a year later (year ago column)
+electricity_200kwh,2023-04-01,6349.8,next report (last month column)
+electricity_200kwh,2023-05-01,6436.28,own report
+electricity_200kwh,2023-06-01,6707.02,own report
+electricity_200kwh,2023-07-01,6411.62,own report
+electricity_200kwh,2023-08-01,6505.94,report a year later (year ago column)
+electricity_200kwh,2023-09-01,6370.58,report a year later (year ago column)
+electricity_200kwh,2023-10-01,6686.0,next report (last month column)
+electricity_200kwh,2023-11-01,6620.68,own report
+electricity_200kwh,2023-12-01,6686.56,own report
+electricity_200kwh,2024-01-01,7447.0,own report
+electricity_200kwh,2024-02-01,6753.47,own report
+electricity_200kwh,2024-03-01,6730.2,own report
+electricity_200kwh,2024-04-01,6297.78,report a year later (year ago column)
+electricity_200kwh,2024-05-01,6076.76,next report (last month column)
+electricity_200kwh,2024-06-01,6250.9,own report
+electricity_200kwh,2024-07-01,5663.4,own report
+electricity_200kwh,2024-08-01,5754.48,own report
+electricity_200kwh,2024-09-01,5714.88,own report
+electricity_200kwh,2024-10-01,5728.4,own report
+electricity_200kwh,2024-11-01,5713.16,own report
+electricity_200kwh,2024-12-01,5743.1,own report
+electricity_200kwh,2025-01-01,5705.92,own report
+electricity_200kwh,2025-02-01,5634.92,own report
+electricity_200kwh,2025-03-01,5687.0,own report
+electricity_200kwh,2025-04-01,5877.92,own report
+electricity_200kwh,2025-05-01,5824.08,own report
+electricity_200kwh,2025-06-01,5738.52,own report
+electricity_200kwh,2025-07-01,5656.22,own report
+electricity_200kwh,2025-08-01,5539.54,own report
+electricity_200kwh,2025-09-01,5597.16,own report
+electricity_200kwh,2025-10-01,5764.15,own report
+electricity_200kwh,2025-11-01,5676.22,own report
+electricity_200kwh,2025-12-01,5530.12,own report
+electricity_200kwh,2026-01-01,5718.08,own report
+electricity_200kwh,2026-02-01,5564.78,own report
+electricity_200kwh,2026-03-01,5689.98,own report
+electricity_200kwh,2026-04-01,5656.88,own report
+electricity_200kwh,2026-05-01,5535.22,own report
+electricity_200kwh,2026-06-01,5476.34,own report
+electricity_200kwh,2026-07-01,5648.3,own report
+electricity_200kwh,2026-08-01,5658.8,own report
+electricity_200kwh,2026-09-01,5533.76,own report
+electricity_200kwh,2026-10-01,5529.66,own report
+electricity_200kwh,2026-11-01,5630.56,own report
+electricity_50kwh,2011-11-01,819.0,report a year later (year ago column)
+electricity_50kwh,2012-01-01,736.0,report a year later (year ago column)
+electricity_50kwh,2012-02-01,586.5,report a year later (year ago column)
+electricity_50kwh,2012-03-01,582.0,report a year later (year ago column)
+electricity_50kwh,2012-04-01,677.0,report a year later (year ago column)
+electricity_50kwh,2012-05-01,625.0,report a year later (year ago column)
+electricity_50kwh,2012-06-01,600.0,report a year later (year ago column)
+electricity_50kwh,2012-07-01,546.5,report a year later (year ago column)
+electricity_50kwh,2012-08-01,629.0,report a year later (year ago column)
+electricity_50kwh,2012-09-01,629.0,report a year later (year ago column)
+electricity_50kwh,2012-10-01,657.5,next report (last month column)
+electricity_50kwh,2012-11-01,584.5,own report
+electricity_50kwh,2012-12-01,577.0,next report (last month column)
+electricity_50kwh,2013-01-01,568.0,own report
+electricity_50kwh,2013-02-01,564.0,own report
+electricity_50kwh,2013-03-01,638.0,own report
+electricity_50kwh,2013-04-01,625.5,own report
+electricity_50kwh,2013-05-01,556.0,own report
+electricity_50kwh,2013-06-01,543.5,own report
+electricity_50kwh,2013-07-01,508.0,own report
+electricity_50kwh,2013-08-01,566.5,own report
+electricity_50kwh,2013-09-01,603.7,own report
+electricity_50kwh,2013-10-01,594.7,own report
+electricity_50kwh,2013-11-01,609.7,own report
+electricity_50kwh,2013-12-01,517.2,own report
+electricity_50kwh,2014-01-01,526.7,own report
+electricity_50kwh,2014-02-01,515.7,own report
+electricity_50kwh,2014-03-01,516.2,own report
+electricity_50kwh,2014-04-01,513.7,next report (last month column)
+electricity_50kwh,2014-05-01,625.2,own report
+electricity_50kwh,2014-06-01,647.7,next report (last month column)
+electricity_50kwh,2014-07-01,691.0,own report
+electricity_50kwh,2014-08-01,689.5,own report
+electricity_50kwh,2014-09-01,608.5,own report
+electricity_50kwh,2014-11-01,554.6,next report (last month column)
+electricity_50kwh,2014-12-01,521.54,own report
+electricity_50kwh,2015-01-01,502.4,own report
+electricity_50kwh,2015-02-01,508.2,own report
+electricity_50kwh,2015-03-01,494.28,own report
+electricity_50kwh,2015-04-01,493.12,own report
+electricity_50kwh,2015-05-01,507.62,own report
+electricity_50kwh,2015-06-01,507.62,own report
+electricity_50kwh,2015-07-01,507.62,own report
+electricity_50kwh,2015-08-01,605.64,own report
+electricity_50kwh,2015-09-01,555.76,own report
+electricity_50kwh,2015-10-01,602.74,next report (last month column)
+electricity_50kwh,2015-11-01,545.9,own report
+electricity_50kwh,2015-12-01,542.42,own report
+electricity_50kwh,2016-01-01,534.3,own report
+electricity_50kwh,2016-02-01,534.3,own report
+electricity_50kwh,2016-03-01,534.3,own report
+electricity_50kwh,2016-04-01,534.3,own report
+electricity_50kwh,2016-05-01,534.3,own report
+electricity_50kwh,2016-06-01,534.3,next report (last month column)
+electricity_50kwh,2016-07-01,525.02,own report
+electricity_50kwh,2016-08-01,525.02,own report
+electricity_50kwh,2016-09-01,525.02,own report
+electricity_50kwh,2016-10-01,528.16,own report
+electricity_50kwh,2016-11-01,528.16,own report
+electricity_50kwh,2016-12-01,558.9,own report
+electricity_50kwh,2017-01-01,559.19,own report
+electricity_50kwh,2017-02-01,588.2,own report
+electricity_50kwh,2017-03-01,569.61,own report
+electricity_50kwh,2017-04-01,590.49,own report
+electricity_50kwh,2017-05-01,573.67,own report
+electricity_50kwh,2017-06-01,576.57,next report (last month column)
+electricity_50kwh,2017-07-01,576.07,own report
+electricity_50kwh,2017-08-01,651.47,next report (last month column)
+electricity_50kwh,2017-09-01,581.79,own report
+electricity_50kwh,2017-10-01,603.25,own report
+electricity_50kwh,2017-11-01,649.73,own report
+electricity_50kwh,2017-12-01,649.73,own report
+electricity_50kwh,2018-01-01,682.71,own report
+electricity_50kwh,2018-02-01,682.21,own report
+electricity_50kwh,2018-03-01,730.93,own report
+electricity_50kwh,2018-04-01,745.93,own report
+electricity_50kwh,2018-05-01,709.97,own report
+electricity_50kwh,2018-06-01,691.99,own report
+electricity_50kwh,2018-07-01,695.97,own report
+electricity_50kwh,2018-08-01,1063.72,next report (last month column)
+electricity_50kwh,2018-09-01,1064.21,own report
+electricity_50kwh,2018-10-01,1104.99,own report
+electricity_50kwh,2018-11-01,757.72,own report
+electricity_50kwh,2018-12-01,757.72,own report
+electricity_50kwh,2019-01-01,770.48,own report
+electricity_50kwh,2019-02-01,789.57,own report
+electricity_50kwh,2019-03-01,777.98,own report
+electricity_50kwh,2019-04-01,778.73,own report
+electricity_50kwh,2019-05-01,839.79,own report
+electricity_50kwh,2019-06-01,832.13,own report
+electricity_50kwh,2019-07-01,837.33,own report
+electricity_50kwh,2019-08-01,843.27,own report
+electricity_50kwh,2019-09-01,834.23,own report
+electricity_50kwh,2019-10-01,823.24,own report
+electricity_50kwh,2019-11-01,804.12,own report
+electricity_50kwh,2019-12-01,778.02,own report
+electricity_50kwh,2020-01-01,769.32,own report
+electricity_50kwh,2020-02-01,768.28,own report
+electricity_50kwh,2020-03-01,762.42,next report (last month column)
+electricity_50kwh,2020-04-01,782.48,own report
+electricity_50kwh,2020-05-01,771.25,own report
+electricity_50kwh,2020-06-01,768.28,report a year later (year ago column)
+electricity_50kwh,2020-07-01,787.15,report a year later (year ago column)
+electricity_50kwh,2020-08-01,793.13,report a year later (year ago column)
+electricity_50kwh,2020-09-01,800.65,report a year later (year ago column)
+electricity_50kwh,2020-10-01,836.9,report a year later (year ago column)
+electricity_50kwh,2020-11-01,806.37,report a year later (year ago column)
+electricity_50kwh,2020-12-01,815.2,report a year later (year ago column)
+electricity_50kwh,2021-03-01,879.33,next report (last month column)
+electricity_50kwh,2021-04-01,858.35,own report
+electricity_50kwh,2021-05-01,837.18,own report
+electricity_50kwh,2021-06-01,884.11,own report
+electricity_50kwh,2021-07-01,893.48,own report
+electricity_50kwh,2021-08-01,893.21,own report
+electricity_50kwh,2021-09-01,903.95,own report
+electricity_50kwh,2021-10-01,925.08,own report
+electricity_50kwh,2021-11-01,921.43,own report
+electricity_50kwh,2021-12-01,945.59,own report
+electricity_50kwh,2022-05-01,796.83,report a year later (year ago column)
+electricity_50kwh,2022-07-01,796.83,report a year later (year ago column)
+electricity_50kwh,2022-08-01,796.83,next report (last month column)
+electricity_50kwh,2022-09-01,963.73,own report
+electricity_50kwh,2022-10-01,986.82,own report
+electricity_50kwh,2022-11-01,940.74,own report
+electricity_50kwh,2022-12-01,1017.98,own report
+electricity_50kwh,2023-01-01,1017.98,report a year later (year ago column)
+electricity_50kwh,2023-02-01,985.01,report a year later (year ago column)
+electricity_50kwh,2023-03-01,1099.73,report a year later (year ago column)
+electricity_50kwh,2023-04-01,1304.915,next report (last month column)
+electricity_50kwh,2023-05-01,1326.535,own report
+electricity_50kwh,2023-06-01,1394.22,next report (last month column)
+electricity_50kwh,2023-07-01,1320.5,own report
+electricity_50kwh,2023-08-01,1344.0,report a year later (year ago column)
+electricity_50kwh,2023-09-01,1310.0,report a year later (year ago column)
+electricity_50kwh,2023-10-01,1388.99,next report (last month column)
+electricity_50kwh,2023-11-01,1372.64,own report
+electricity_50kwh,2023-12-01,1389.0,own report
+electricity_50kwh,2024-01-01,1579.0,own report
+electricity_50kwh,2024-02-01,1406.0,own report
+electricity_50kwh,2024-03-01,1400.0,own report
+electricity_50kwh,2024-04-01,1311.5,report a year later (year ago column)
+electricity_50kwh,2024-05-01,1277.19,next report (last month column)
+electricity_50kwh,2024-06-01,1320.73,own report
+electricity_50kwh,2024-07-01,1262.18,own report
+electricity_50kwh,2024-08-01,1284.95,own report
+electricity_50kwh,2024-09-01,1275.05,own report
+electricity_50kwh,2024-10-01,1278.43,own report
+electricity_50kwh,2024-11-01,1274.62,own report
+electricity_50kwh,2024-12-01,1282.11,own report
+electricity_50kwh,2025-01-01,1272.81,own report
+electricity_50kwh,2025-02-01,1255.06,own report
+electricity_50kwh,2025-03-01,1268.08,own report
+electricity_50kwh,2025-04-01,1315.81,own report
+electricity_50kwh,2025-05-01,1302.35,own report
+electricity_50kwh,2025-06-01,1280.96,own report
+electricity_50kwh,2025-07-01,1288.82,own report
+electricity_50kwh,2025-08-01,1259.65,report a year later (year ago column)
+electricity_50kwh,2025-09-01,1274.06,next report (last month column)
+electricity_50kwh,2025-10-01,1315.8,own report
+electricity_50kwh,2025-11-01,1293.82,own report
+electricity_50kwh,2025-12-01,1257.3,own report
+electricity_50kwh,2026-01-01,1304.29,own report
+electricity_50kwh,2026-02-01,1265.96,own report
+electricity_50kwh,2026-03-01,1297.26,own report
+electricity_50kwh,2026-04-01,1288.99,own report
+electricity_50kwh,2026-05-01,1258.57,own report
+electricity_50kwh,2026-06-01,1243.85,own report
+electricity_50kwh,2026-07-01,1286.84,own report
+electricity_50kwh,2026-08-01,1289.47,own report
+electricity_50kwh,2026-09-01,1258.21,own report
+electricity_50kwh,2026-10-01,1257.18,own report
+electricity_50kwh,2026-11-01,1282.41,own report
+kale,2012-02-01,40.86,report a year later (year ago column)
+kale,2012-03-01,43.38,report a year later (year ago column)
+kale,2012-07-01,33.15,report a year later (year ago column)
+kale,2012-09-01,31.22,report a year later (year ago column)
+kale,2012-10-01,31.0,report a year later (year ago column)
+kale,2012-11-01,32.35,report a year later (year ago column)
+kale,2012-12-01,32.98,report a year later (year ago column)
+kale,2013-01-01,34.08,next report (last month column)
+kale,2013-02-01,37.14,own report
+kale,2013-03-01,39.32,own report
+kale,2013-05-01,40.13,report a year later (year ago column)
+kale,2013-06-01,44.06,next report (last month column)
+kale,2013-07-01,45.04,own report
+kale,2013-08-01,43.98,next report (last month column)
+kale,2013-09-01,45.31,own report
+kale,2013-10-01,44.74,own report
+kale,2013-11-01,44.3,own report
+kale,2013-12-01,43.83,own report
+kale,2014-01-01,45.01,own report
+kale,2014-02-01,44.11,own report
+kale,2014-03-01,45.32,report a year later (year ago column)
+kale,2014-04-01,46.97,next report (last month column)
+kale,2014-05-01,49.89,own report
+kale,2014-06-01,50.97,report a year later (year ago column)
+kale,2014-07-01,29.8,report a year later (year ago column)
+kale,2014-08-01,30.44,next report (last month column)
+kale,2014-09-01,30.27,own report
+kale,2014-10-01,30.25,own report
+kale,2014-11-01,30.97,report a year later (year ago column)
+kale,2014-12-01,31.23,next report (last month column)
+kale,2015-01-01,32.97,own report
+kale,2015-02-01,37.58,own report
+kale,2015-03-01,42.51,own report
+kale,2015-04-01,42.79,next report (last month column)
+kale,2015-05-01,39.65,own report
+kale,2015-06-01,38.71,own report
+kale,2015-07-01,37.74,own report
+kale,2015-08-01,37.13,own report
+kale,2015-09-01,37.93,own report
+kale,2015-10-01,38.84,own report
+kale,2015-11-01,37.47,own report
+kale,2015-12-01,37.07,own report
+kale,2016-01-01,36.75,own report
+kale,2016-02-01,36.81,own report
+kale,2016-03-01,38.22,own report
+kale,2016-04-01,38.27,own report
+kale,2016-05-01,40.34,next report (last month column)
+kale,2016-06-01,39.05,own report
+kale,2016-07-01,40.25,own report
+kale,2016-09-01,41.26,report a year later (year ago column)
+kale,2016-10-01,41.12,next report (last month column)
+kale,2016-11-01,43.15,own report
+kale,2016-12-01,45.7,own report
+kale,2017-01-01,48.74,own report
+kale,2017-02-01,54.1,own report
+kale,2017-03-01,58.09,next report (last month column)
+kale,2017-04-01,62.49,own report
+kale,2017-05-01,46.61,own report
+kale,2017-06-01,42.68,own report
+kale,2017-07-01,42.17,own report
+kale,2017-08-01,42.19,next report (last month column)
+kale,2017-09-01,41.48,own report
+kale,2017-10-01,41.83,own report
+kale,2017-11-01,39.39,own report
+kale,2017-12-01,43.67,own report
+kale,2018-01-01,48.61,own report
+kale,2018-02-01,53.06,own report
+kale,2018-03-01,56.1,own report
+kale,2018-04-01,55.12,next report (last month column)
+kale,2018-05-01,56.02,own report
+kale,2018-06-01,57.87,own report
+kale,2018-07-01,57.58,own report
+kale,2018-08-01,45.3,own report
+kale,2018-09-01,57.03,own report
+kale,2018-10-01,45.0,own report
+kale,2018-11-01,44.62,next report (last month column)
+kale,2018-12-01,43.24,own report
+kale,2019-01-01,44.32,next report (last month column)
+kale,2019-02-01,47.3,own report
+kale,2019-03-01,52.99,own report
+kale,2019-04-01,66.4,own report
+kale,2019-05-01,60.19,own report
+kale,2019-06-01,56.05,own report
+kale,2019-07-01,40.43,own report
+kale,2019-08-01,37.19,own report
+kale,2019-09-01,38.11,own report
+kale,2019-10-01,37.58,own report
+kale,2019-11-01,37.32,own report
+kale,2019-12-01,39.4,own report
+kale,2020-01-01,39.45,next report (last month column)
+kale,2020-02-01,40.0,own report
+kale,2020-03-01,47.77,next report (last month column)
+kale,2020-04-01,49.88,own report
+kale,2020-05-01,50.86,own report
+kale,2020-06-01,53.23,own report
+kale,2020-07-01,51.84,own report
+kale,2020-08-01,48.41,own report
+kale,2020-09-01,48.28,own report
+kale,2020-10-01,48.0,next report (last month column)
+kale,2020-11-01,48.0,own report
+kale,2020-12-01,50.77,own report
+kale,2021-01-01,50.71,next report (last month column)
+kale,2021-02-01,51.71,own report
+kale,2021-04-01,52.2,next report (last month column)
+kale,2021-05-01,53.98,own report
+kale,2021-06-01,55.83,own report
+kale,2021-07-01,56.17,own report
+kale,2021-08-01,56.46,own report
+kale,2021-09-01,56.46,own report
+kale,2021-10-01,56.64,next report (last month column)
+kale,2021-11-01,56.07,own report
+kale,2022-05-01,60.39,report a year later (year ago column)
+kale,2022-06-01,58.42,next report (last month column)
+kale,2022-07-01,60.3,own report
+kale,2022-08-01,59.8,next report (last month column)
+kale,2022-09-01,57.93,own report
+kale,2022-10-01,60.13,own report
+kale,2022-11-01,61.9,own report
+kale,2022-12-01,61.05,report a year later (year ago column)
+kale,2023-01-01,60.25,report a year later (year ago column)
+kale,2023-02-01,66.86,report a year later (year ago column)
+kale,2023-04-01,63.36,next report (last month column)
+kale,2023-05-01,58.66,own report
+kale,2023-06-01,57.07,own report
+kale,2023-08-01,58.19,report a year later (year ago column)
+kale,2023-10-01,62.11,next report (last month column)
+kale,2023-11-01,60.65,own report
+kale,2023-12-01,64.44,own report
+kale,2024-01-01,63.19,own report
+kale,2024-02-01,65.37,own report
+kale,2024-03-01,65.94,report a year later (year ago column)
+kale,2024-04-01,65.13,report a year later (year ago column)
+kale,2024-05-01,74.9,next report (last month column)
+kale,2024-06-01,82.94,own report
+kale,2024-07-01,83.7,next report (last month column)
+kale,2024-08-01,79.87,own report
+kale,2024-09-01,80.42,next report (last month column)
+kale,2024-10-01,79.37,own report
+kale,2024-11-01,79.33,next report (last month column)
+kale,2024-12-01,79.85,own report
+kale,2025-01-01,82.93,own report
+kale,2025-02-01,83.32,own report
+kale,2025-03-01,88.51,own report
+kale,2025-04-01,86.47,own report
+kale,2025-05-01,89.53,own report
+kale,2025-06-01,90.42,own report
+kale,2025-07-01,91.62,own report
+kale,2025-08-01,93.41,report a year later (year ago column)
+kale,2025-09-01,92.48,next report (last month column)
+kale,2025-10-01,91.56,own report
+kale,2025-11-01,94.07,own report
+kale,2025-12-01,98.51,own report
+kale,2026-01-01,102.45,own report
+kale,2026-02-01,104.9,own report
+kale,2026-03-01,104.34,own report
+kale,2026-04-01,106.86,own report
+kale,2026-05-01,110.07,own report
+kale,2026-06-01,114.44,own report
+kale,2026-07-01,116.22,own report
+kale,2026-08-01,121.21,own report
+kale,2026-09-01,122.49,own report
+kerosene,2011-11-01,95.66,report a year later (year ago column)
+kerosene,2012-01-01,87.93,report a year later (year ago column)
+kerosene,2012-02-01,84.59,report a year later (year ago column)
+kerosene,2012-03-01,83.7,report a year later (year ago column)
+kerosene,2012-04-01,85.95,report a year later (year ago column)
+kerosene,2012-05-01,86.6,report a year later (year ago column)
+kerosene,2012-06-01,82.9,report a year later (year ago column)
+kerosene,2012-08-01,73.91,report a year later (year ago column)
+kerosene,2012-09-01,79.41,report a year later (year ago column)
+kerosene,2012-10-01,85.59,next report (last month column)
+kerosene,2012-11-01,84.5,own report
+kerosene,2012-12-01,86.01,next report (last month column)
+kerosene,2013-01-01,83.49,own report
+kerosene,2013-02-01,85.5,own report
+kerosene,2013-03-01,88.01,own report
+kerosene,2013-04-01,84.69,own report
+kerosene,2013-05-01,79.21,own report
+kerosene,2013-06-01,81.25,own report
+kerosene,2013-07-01,80.36,next report (last month column)
+kerosene,2013-08-01,84.79,own report
+kerosene,2013-09-01,86.39,own report
+kerosene,2013-10-01,85.87,own report
+kerosene,2013-11-01,83.68,own report
+kerosene,2013-12-01,83.93,own report
+kerosene,2014-01-01,85.81,own report
+kerosene,2014-02-01,83.83,own report
+kerosene,2014-03-01,84.65,own report
+kerosene,2014-04-01,83.92,own report
+kerosene,2014-05-01,83.73,next report (last month column)
+kerosene,2014-06-01,84.04,own report
+kerosene,2014-07-01,84.99,own report
+kerosene,2014-08-01,83.97,next report (last month column)
+kerosene,2014-09-01,82.33,own report
+kerosene,2014-10-01,81.81,own report
+kerosene,2014-11-01,77.24,next report (last month column)
+kerosene,2014-12-01,72.3,own report
+kerosene,2015-01-01,66.53,own report
+kerosene,2015-02-01,53.37,own report
+kerosene,2015-03-01,56.71,own report
+kerosene,2015-04-01,58.17,own report
+kerosene,2015-05-01,60.2,own report
+kerosene,2015-06-01,62.73,own report
+kerosene,2015-07-01,63.69,own report
+kerosene,2015-08-01,58.94,own report
+kerosene,2015-09-01,53.52,own report
+kerosene,2015-10-01,57.0,own report
+kerosene,2015-11-01,55.77,own report
+kerosene,2015-12-01,54.23,own report
+kerosene,2016-01-01,47.11,own report
+kerosene,2016-02-01,40.6,own report
+kerosene,2016-03-01,43.13,own report
+kerosene,2016-04-01,44.94,own report
+kerosene,2016-05-01,47.96,own report
+kerosene,2016-06-01,59.1,next report (last month column)
+kerosene,2016-07-01,62.42,own report
+kerosene,2016-08-01,63.45,own report
+kerosene,2016-09-01,60.08,own report
+kerosene,2016-10-01,59.68,own report
+kerosene,2016-11-01,63.13,own report
+kerosene,2016-12-01,64.5,own report
+kerosene,2017-01-01,64.41,own report
+kerosene,2017-02-01,68.2,own report
+kerosene,2017-03-01,68.93,own report
+kerosene,2017-04-01,65.44,next report (last month column)
+kerosene,2017-05-01,66.26,own report
+kerosene,2017-06-01,66.04,own report
+kerosene,2017-07-01,63.55,own report
+kerosene,2017-08-01,64.41,own report
+kerosene,2017-09-01,65.34,own report
+kerosene,2017-10-01,67.15,own report
+kerosene,2017-11-01,72.2,own report
+kerosene,2017-12-01,71.42,own report
+kerosene,2018-01-01,75.74,own report
+kerosene,2018-02-01,77.71,next report (last month column)
+kerosene,2018-03-01,78.41,own report
+kerosene,2018-04-01,77.68,own report
+kerosene,2018-05-01,79.18,own report
+kerosene,2018-06-01,85.05,own report
+kerosene,2018-07-01,86.69,own report
+kerosene,2018-08-01,85.9,own report
+kerosene,2018-09-01,109.25,own report
+kerosene,2018-10-01,109.68,own report
+kerosene,2018-11-01,109.25,next report (last month column)
+kerosene,2018-12-01,106.15,own report
+kerosene,2019-01-01,102.56,next report (last month column)
+kerosene,2019-02-01,97.36,own report
+kerosene,2019-03-01,100.31,own report
+kerosene,2019-04-01,102.49,own report
+kerosene,2019-05-01,105.48,own report
+kerosene,2019-06-01,105.11,own report
+kerosene,2019-07-01,102.83,own report
+kerosene,2019-08-01,104.8,own report
+kerosene,2019-09-01,101.44,own report
+kerosene,2019-10-01,101.94,own report
+kerosene,2019-11-01,104.53,own report
+kerosene,2019-12-01,102.81,own report
+kerosene,2020-01-01,104.46,own report
+kerosene,2020-02-01,103.29,own report
+kerosene,2020-03-01,96.72162,next report (last month column)
+kerosene,2020-04-01,78.2488,own report
+kerosene,2020-05-01,81.08,own report
+kerosene,2020-06-01,63.79,own report
+kerosene,2020-07-01,66.41,own report
+kerosene,2020-08-01,84.6,own report
+kerosene,2020-09-01,84.09,own report
+kerosene,2020-10-01,84.67,own report
+kerosene,2020-11-01,83.0,own report
+kerosene,2020-12-01,84.5,own report
+kerosene,2021-01-01,88.07,own report
+kerosene,2021-02-01,93.37,own report
+kerosene,2021-03-01,98.78,own report
+kerosene,2021-04-01,98.78,own report
+kerosene,2021-06-01,98.78,next report (last month column)
+kerosene,2021-07-01,98.78,own report
+kerosene,2021-08-01,98.78,own report
+kerosene,2021-09-01,111.74,own report
+kerosene,2021-10-01,104.46,own report
+kerosene,2021-11-01,104.46,own report
+kerosene,2022-05-01,119.86,report a year later (year ago column)
+kerosene,2022-06-01,128.86,report a year later (year ago column)
+kerosene,2022-07-01,128.86,report a year later (year ago column)
+kerosene,2022-08-01,129.86,next report (last month column)
+kerosene,2022-09-01,148.86,own report
+kerosene,2022-10-01,147.87,own report
+kerosene,2022-11-01,146.86,own report
+kerosene,2022-12-01,146.86,report a year later (year ago column)
+kerosene,2023-01-01,146.86,report a year later (year ago column)
+kerosene,2023-02-01,146.86,report a year later (year ago column)
+kerosene,2023-03-01,146.86,report a year later (year ago column)
+kerosene,2023-04-01,146.86,next report (last month column)
+kerosene,2023-05-01,161.83,own report
+kerosene,2023-06-01,162.19,own report
+kerosene,2023-07-01,170.25,own report
+kerosene,2023-08-01,170.25,report a year later (year ago column)
+kerosene,2023-09-01,203.34,report a year later (year ago column)
+kerosene,2023-10-01,205.79,next report (last month column)
+kerosene,2023-11-01,203.79,own report
+kerosene,2023-12-01,199.78,own report
+kerosene,2024-01-01,194.96,own report
+kerosene,2024-02-01,193.96,own report
+kerosene,2024-03-01,189.48,own report
+kerosene,2024-04-01,171.18,report a year later (year ago column)
+kerosene,2024-05-01,169.52,next report (last month column)
+kerosene,2024-06-01,163.82,own report
+kerosene,2024-07-01,162.52,own report
+kerosene,2024-08-01,162.52,own report
+kerosene,2024-09-01,159.1,own report
+kerosene,2024-10-01,152.18,own report
+kerosene,2024-11-01,152.18,next report (last month column)
+kerosene,2024-12-01,149.18,own report
+kerosene,2025-01-01,152.18,own report
+kerosene,2025-02-01,152.18,own report
+kerosene,2025-03-01,152.18,next report (last month column)
+kerosene,2025-04-01,149.78,own report
+kerosene,2025-05-01,149.78,own report
+kerosene,2025-06-01,147.92,own report
+kerosene,2025-07-01,157.76,own report
+kerosene,2025-08-01,156.76,report a year later (year ago column)
+kerosene,2025-09-01,155.96,report a year later (year ago column)
+kerosene,2025-10-01,155.96,next report (last month column)
+kerosene,2025-11-01,155.96,own report
+kerosene,2025-12-01,155.96,own report
+kerosene,2026-01-01,154.96,own report
+kerosene,2026-02-01,153.96,own report
+kerosene,2026-03-01,153.96,next report (last month column)
+kerosene,2026-04-01,153.96,own report
+kerosene,2026-05-01,191.38,own report
+kerosene,2026-06-01,191.38,own report
+kerosene,2026-07-01,192.56,own report
+kerosene,2026-08-01,192.56,own report
+kerosene,2026-09-01,192.56,own report
+kerosene,2026-10-01,220.88,own report
+kerosene,2026-11-01,220.88,own report
+lpg,2011-11-01,2952.34,report a year later (year ago column)
+lpg,2012-01-01,3149.63,report a year later (year ago column)
+lpg,2012-09-01,2628.06,report a year later (year ago column)
+lpg,2012-10-01,2636.93,next report (last month column)
+lpg,2012-11-01,2617.02,own report
+lpg,2012-12-01,2604.55,next report (last month column)
+lpg,2013-01-01,2630.73,own report
+lpg,2013-02-01,2643.04,report a year later (year ago column)
+lpg,2013-03-01,2882.5,report a year later (year ago column)
+lpg,2013-04-01,2626.37,report a year later (year ago column)
+lpg,2013-07-01,2564.79,report a year later (year ago column)
+lpg,2013-08-01,2575.93,next report (last month column)
+lpg,2013-09-01,2836.67,own report
+lpg,2013-10-01,2835.2,own report
+lpg,2013-11-01,2846.06,own report
+lpg,2013-12-01,2876.0,own report
+lpg,2014-01-01,2995.22,own report
+lpg,2014-02-01,3027.03,own report
+lpg,2014-03-01,3094.16,own report
+lpg,2014-04-01,3098.25,own report
+lpg,2014-05-01,3075.06,report a year later (year ago column)
+lpg,2014-06-01,3074.57,next report (last month column)
+lpg,2014-07-01,3042.8,own report
+lpg,2014-08-01,3109.67,own report
+lpg,2014-09-01,3111.74,own report
+lpg,2014-10-01,3068.58,own report
+lpg,2014-11-01,3033.28,next report (last month column)
+lpg,2014-12-01,3018.45,own report
+lpg,2015-01-01,2954.36,own report
+lpg,2015-02-01,2846.53,own report
+lpg,2015-03-01,2739.35,own report
+lpg,2015-04-01,2529.56,next report (last month column)
+lpg,2015-05-01,2424.69,own report
+lpg,2015-06-01,2393.76,own report
+lpg,2015-07-01,2376.22,own report
+lpg,2015-08-01,2374.92,own report
+lpg,2015-09-01,2393.85,report a year later (year ago column)
+lpg,2015-10-01,2401.31,next report (last month column)
+lpg,2015-11-01,2386.66,own report
+lpg,2015-12-01,2369.46,own report
+lpg,2016-01-01,2343.86,own report
+lpg,2016-02-01,2318.03,own report
+lpg,2016-03-01,2277.48,own report
+lpg,2016-04-01,2268.37,own report
+lpg,2016-05-01,2252.86,own report
+lpg,2016-06-01,2229.5,next report (last month column)
+lpg,2016-07-01,2097.51,own report
+lpg,2016-08-01,2078.76,own report
+lpg,2016-09-01,2029.12,own report
+lpg,2016-10-01,1989.54,own report
+lpg,2016-11-01,1987.69,own report
+lpg,2016-12-01,1983.1,own report
+lpg,2017-01-01,1989.87,own report
+lpg,2017-02-01,1976.4,own report
+lpg,2017-03-01,1998.7,own report
+lpg,2017-04-01,2063.95,own report
+lpg,2017-05-01,2104.29,own report
+lpg,2017-06-01,2112.19,own report
+lpg,2017-07-01,2073.62,own report
+lpg,2017-08-01,2080.1,next report (last month column)
+lpg,2017-09-01,2094.22,own report
+lpg,2017-10-01,2140.47,own report
+lpg,2017-11-01,2122.07,own report
+lpg,2017-12-01,2141.46,own report
+lpg,2018-01-01,2140.37,own report
+lpg,2018-02-01,2150.2,own report
+lpg,2018-03-01,2169.19,own report
+lpg,2018-04-01,2172.82,own report
+lpg,2018-05-01,2164.43,own report
+lpg,2018-06-01,2170.92,next report (last month column)
+lpg,2018-07-01,2176.31,own report
+lpg,2018-08-01,2177.32,report a year later (year ago column)
+lpg,2018-09-01,2187.21,report a year later (year ago column)
+lpg,2018-10-01,2185.79,next report (last month column)
+lpg,2018-11-01,2193.42,own report
+lpg,2019-01-01,2193.13,report a year later (year ago column)
+lpg,2019-03-01,2191.84,next report (last month column)
+lpg,2019-04-01,2184.85,own report
+lpg,2019-06-01,2192.25,next report (last month column)
+lpg,2019-07-01,2171.47,own report
+lpg,2019-08-01,2150.27,own report
+lpg,2019-09-01,2141.31,own report
+lpg,2019-10-01,2124.79,own report
+lpg,2019-11-01,2100.88,own report
+lpg,2019-12-01,2101.16,next report (last month column)
+lpg,2020-01-01,2144.81,own report
+lpg,2020-03-01,2065.98,next report (last month column)
+lpg,2020-04-01,2077.88,own report
+lpg,2020-07-01,2075.0,report a year later (year ago column)
+lpg,2020-08-01,2060.15,next report (last month column)
+lpg,2020-09-01,2033.57,own report
+lpg,2020-10-01,2017.77,own report
+lpg,2020-11-01,2020.0,own report
+lpg,2021-02-01,2031.21,next report (last month column)
+lpg,2021-03-01,2074.23,own report
+lpg,2021-06-01,2074.23,next report (last month column)
+lpg,2021-07-01,2394.18,own report
+lpg,2021-08-01,2420.68,own report
+lpg,2021-09-01,2445.23,own report
+lpg,2021-10-01,2513.74,own report
+lpg,2021-11-01,2611.18,own report
+lpg,2022-05-01,3176.88,report a year later (year ago column)
+lpg,2022-06-01,3218.22,next report (last month column)
+lpg,2022-07-01,3100.67,own report
+lpg,2022-10-01,3083.99,next report (last month column)
+lpg,2022-11-01,3004.75,own report
+lpg,2023-02-01,3101.94,report a year later (year ago column)
+lpg,2023-03-01,3137.7,report a year later (year ago column)
+lpg,2023-04-01,3135.39,next report (last month column)
+lpg,2023-05-01,3125.4,own report
+lpg,2023-06-01,3069.01,own report
+lpg,2023-07-01,2787.83,own report
+lpg,2023-09-01,2795.69,report a year later (year ago column)
+lpg,2023-10-01,3000.04,next report (last month column)
+lpg,2023-11-01,3031.82,own report
+lpg,2024-01-01,3055.51,next report (last month column)
+lpg,2024-02-01,3187.1,own report
+lpg,2024-03-01,3231.84,own report
+lpg,2024-04-01,3242.11,report a year later (year ago column)
+lpg,2024-05-01,3221.29,next report (last month column)
+lpg,2024-06-01,3213.97,own report
+lpg,2024-07-01,3219.58,own report
+lpg,2024-08-01,3217.85,next report (last month column)
+lpg,2024-09-01,3196.04,own report
+lpg,2024-10-01,3183.29,own report
+lpg,2024-11-01,3147.66,own report
+lpg,2024-12-01,3143.85,next report (last month column)
+lpg,2025-01-01,3122.16,own report
+lpg,2025-02-01,3139.65,next report (last month column)
+lpg,2025-03-01,3146.03,own report
+lpg,2025-04-01,3156.19,own report
+lpg,2025-05-01,3141.3,own report
+lpg,2025-06-01,3134.91,own report
+lpg,2025-07-01,3146.58,own report
+lpg,2025-08-01,3158.35,report a year later (year ago column)
+lpg,2025-09-01,3151.65,next report (last month column)
+lpg,2025-10-01,3133.49,own report
+lpg,2025-11-01,3132.93,own report
+lpg,2025-12-01,3145.9,own report
+lpg,2026-01-01,3146.51,next report (last month column)
+lpg,2026-02-01,3134.75,own report
+lpg,2026-03-01,3132.34,own report
+lpg,2026-04-01,3361.56,own report
+lpg,2026-05-01,3471.58,own report
+lpg,2026-06-01,3470.82,next report (last month column)
+lpg,2026-07-01,3432.21,own report
+lpg,2026-08-01,3426.89,own report
+lpg,2026-09-01,3419.24,own report
+lpg,2026-10-01,3429.61,own report
+maize_flour_fortified,2019-09-01,124.86,report a year later (year ago column)
+maize_flour_fortified,2019-12-01,132.01,report a year later (year ago column)
+maize_flour_fortified,2020-01-01,131.71,report a year later (year ago column)
+maize_flour_fortified,2020-03-01,129.86,report a year later (year ago column)
+maize_flour_fortified,2020-08-01,123.64,next report (last month column)
+maize_flour_fortified,2020-09-01,122.32,own report
+maize_flour_fortified,2020-11-01,117.63,next report (last month column)
+maize_flour_fortified,2020-12-01,116.8,own report
+maize_flour_fortified,2021-01-01,119.49,own report
+maize_flour_fortified,2021-02-01,119.91,next report (last month column)
+maize_flour_fortified,2021-03-01,117.58,own report
+maize_flour_fortified,2021-11-01,134.46,report a year later (year ago column)
+maize_flour_fortified,2021-12-01,136.45,report a year later (year ago column)
+maize_flour_fortified,2022-06-01,177.34,report a year later (year ago column)
+maize_flour_fortified,2022-10-01,179.61,next report (last month column)
+maize_flour_fortified,2022-11-01,177.78,own report
+maize_flour_fortified,2022-12-01,184.65,own report
+maize_flour_fortified,2023-02-01,200.35,report a year later (year ago column)
+maize_flour_fortified,2023-03-01,208.19,report a year later (year ago column)
+maize_flour_fortified,2023-05-01,192.46,next report (last month column)
+maize_flour_fortified,2023-06-01,202.98,own report
+maize_flour_fortified,2023-07-01,227.07,report a year later (year ago column)
+maize_flour_fortified,2023-10-01,195.21,report a year later (year ago column)
+maize_flour_fortified,2023-11-01,182.66,next report (last month column)
+maize_flour_fortified,2023-12-01,175.89,own report
+maize_flour_fortified,2024-01-01,175.32,next report (last month column)
+maize_flour_fortified,2024-02-01,172.75,own report
+maize_flour_fortified,2024-03-01,163.94,own report
+maize_flour_fortified,2024-04-01,159.01,report a year later (year ago column)
+maize_flour_fortified,2024-05-01,155.42,next report (last month column)
+maize_flour_fortified,2024-06-01,152.38,own report
+maize_flour_fortified,2024-07-01,147.3,own report
+maize_flour_fortified,2024-09-01,147.16,next report (last month column)
+maize_flour_fortified,2024-10-01,144.64,own report
+maize_flour_fortified,2024-11-01,151.77,own report
+maize_flour_fortified,2024-12-01,160.58,own report
+maize_flour_fortified,2025-01-01,161.6,next report (last month column)
+maize_flour_fortified,2025-02-01,160.33,own report
+maize_flour_fortified,2025-03-01,165.05,own report
+maize_flour_fortified,2025-04-01,169.41,own report
+maize_flour_fortified,2025-07-01,179.35,report a year later (year ago column)
+maize_flour_fortified,2025-09-01,172.41,next report (last month column)
+maize_flour_fortified,2025-10-01,168.56,own report
+maize_flour_fortified,2025-11-01,162.11,own report
+maize_flour_fortified,2025-12-01,162.56,next report (last month column)
+maize_flour_fortified,2026-01-01,173.51,own report
+maize_flour_fortified,2026-02-01,175.79,own report
+maize_flour_fortified,2026-06-01,178.27,next report (last month column)
+maize_flour_fortified,2026-07-01,176.18,own report
+maize_flour_fortified,2026-10-01,171.75,next report (last month column)
+maize_flour_fortified,2026-11-01,173.25,own report
+maize_flour_loose,2013-09-01,57.11,report a year later (year ago column)
+maize_flour_loose,2013-12-01,56.91,report a year later (year ago column)
+maize_flour_loose,2014-01-01,56.9,report a year later (year ago column)
+maize_flour_loose,2014-08-01,50.15,next report (last month column)
+maize_flour_loose,2014-09-01,48.85,own report
+maize_flour_loose,2014-11-01,46.98,next report (last month column)
+maize_flour_loose,2014-12-01,45.77,own report
+maize_flour_loose,2015-01-01,44.59,own report
+maize_flour_loose,2015-10-01,47.78,report a year later (year ago column)
+maize_flour_loose,2016-02-01,45.8,report a year later (year ago column)
+maize_flour_loose,2016-03-01,45.79,report a year later (year ago column)
+maize_flour_loose,2016-04-01,45.18,report a year later (year ago column)
+maize_flour_loose,2016-09-01,48.18,next report (last month column)
+maize_flour_loose,2016-10-01,49.01,own report
+maize_flour_loose,2016-12-01,49.89,report a year later (year ago column)
+maize_flour_loose,2017-01-01,50.7,next report (last month column)
+maize_flour_loose,2017-02-01,54.4,own report
+maize_flour_loose,2017-03-01,56.78,own report
+maize_flour_loose,2017-04-01,61.16,own report
+maize_flour_loose,2017-05-01,67.95,report a year later (year ago column)
+maize_flour_loose,2017-08-01,61.71,next report (last month column)
+maize_flour_loose,2017-09-01,59.27,own report
+maize_flour_loose,2017-11-01,59.85,next report (last month column)
+maize_flour_loose,2017-12-01,59.02,own report
+maize_flour_loose,2018-01-01,62.18,report a year later (year ago column)
+maize_flour_loose,2018-03-01,62.78,report a year later (year ago column)
+maize_flour_loose,2018-04-01,62.74,next report (last month column)
+maize_flour_loose,2018-05-01,59.99,own report
+maize_flour_loose,2018-07-01,57.27,next report (last month column)
+maize_flour_loose,2018-08-01,45.32,own report
+maize_flour_loose,2018-09-01,43.59,own report
+maize_flour_loose,2018-10-01,41.54,next report (last month column)
+maize_flour_loose,2018-11-01,41.51,own report
+maize_flour_loose,2018-12-01,41.72,next report (last month column)
+maize_flour_loose,2019-01-01,41.92,own report
+maize_flour_loose,2019-02-01,42.07,next report (last month column)
+maize_flour_loose,2019-03-01,41.56,own report
+maize_flour_loose,2019-04-01,48.16,own report
+maize_flour_loose,2019-06-01,53.18,next report (last month column)
+maize_flour_loose,2019-07-01,53.89,own report
+maize_flour_loose,2019-08-01,53.39,next report (last month column)
+maize_flour_loose,2019-09-01,53.9,own report
+maize_flour_loose,2019-10-01,54.96,own report
+maize_flour_loose,2019-11-01,56.26,own report
+maize_flour_loose,2019-12-01,51.36,report a year later (year ago column)
+maize_flour_loose,2020-02-01,54.15,next report (last month column)
+maize_flour_loose,2020-03-01,53.36,own report
+maize_flour_loose,2020-04-01,53.73,own report
+maize_flour_loose,2020-09-01,50.96,next report (last month column)
+maize_flour_loose,2020-10-01,50.39,own report
+maize_flour_loose,2020-11-01,49.62,next report (last month column)
+maize_flour_loose,2020-12-01,48.99,own report
+maize_flour_loose,2021-08-01,56.86,report a year later (year ago column)
+maize_flour_loose,2021-09-01,57.15,report a year later (year ago column)
+maize_flour_loose,2022-07-01,74.84,next report (last month column)
+maize_flour_loose,2022-08-01,78.4,own report
+maize_flour_loose,2022-09-01,84.95,own report
+maize_flour_loose,2022-12-01,82.75,report a year later (year ago column)
+maize_flour_loose,2023-02-01,82.13,report a year later (year ago column)
+maize_flour_loose,2023-03-01,84.22,report a year later (year ago column)
+maize_flour_loose,2023-06-01,90.91,report a year later (year ago column)
+maize_flour_loose,2023-11-01,77.42,next report (last month column)
+maize_flour_loose,2023-12-01,76.11,own report
+maize_flour_loose,2024-01-01,75.31,next report (last month column)
+maize_flour_loose,2024-02-01,74.11,own report
+maize_flour_loose,2024-03-01,67.02,own report
+maize_flour_loose,2024-05-01,64.86,next report (last month column)
+maize_flour_loose,2024-06-01,63.76,own report
+maize_flour_loose,2024-07-01,64.57,report a year later (year ago column)
+maize_flour_loose,2024-10-01,66.28,next report (last month column)
+maize_flour_loose,2024-11-01,67.58,own report
+maize_flour_loose,2024-12-01,68.82,own report
+maize_flour_loose,2025-06-01,74.68,next report (last month column)
+maize_flour_loose,2025-07-01,75.88,own report
+maize_flour_loose,2025-10-01,74.64,next report (last month column)
+maize_flour_loose,2025-11-01,74.14,own report
+maize_flour_loose,2025-12-01,77.9,own report
+maize_flour_loose,2026-10-01,79.54,next report (last month column)
+maize_flour_loose,2026-11-01,81.74,own report
+maize_flour_sifted,2011-11-01,117.33,report a year later (year ago column)
+maize_flour_sifted,2012-01-01,111.74,report a year later (year ago column)
+maize_flour_sifted,2012-05-01,121.22,report a year later (year ago column)
+maize_flour_sifted,2012-07-01,117.56,report a year later (year ago column)
+maize_flour_sifted,2012-08-01,114.79,report a year later (year ago column)
+maize_flour_sifted,2012-09-01,115.07,report a year later (year ago column)
+maize_flour_sifted,2012-10-01,113.62,next report (last month column)
+maize_flour_sifted,2012-11-01,114.52,own report
+maize_flour_sifted,2012-12-01,112.36,next report (last month column)
+maize_flour_sifted,2013-01-01,112.14,own report
+maize_flour_sifted,2013-03-01,102.6,report a year later (year ago column)
+maize_flour_sifted,2013-04-01,109.66,next report (last month column)
+maize_flour_sifted,2013-05-01,111.33,own report
+maize_flour_sifted,2013-06-01,110.14,next report (last month column)
+maize_flour_sifted,2013-07-01,108.09,own report
+maize_flour_sifted,2013-08-01,106.33,own report
+maize_flour_sifted,2013-09-01,110.12,own report
+maize_flour_sifted,2013-10-01,111.44,report a year later (year ago column)
+maize_flour_sifted,2014-01-01,112.21,report a year later (year ago column)
+maize_flour_sifted,2014-02-01,113.22,next report (last month column)
+maize_flour_sifted,2014-03-01,113.55,own report
+maize_flour_sifted,2014-04-01,114.47,next report (last month column)
+maize_flour_sifted,2014-05-01,119.83,own report
+maize_flour_sifted,2014-06-01,121.98,own report
+maize_flour_sifted,2014-07-01,123.49,own report
+maize_flour_sifted,2014-08-01,116.94,own report
+maize_flour_sifted,2014-09-01,115.79,next report (last month column)
+maize_flour_sifted,2014-10-01,110.57,own report
+maize_flour_sifted,2014-12-01,103.93,next report (last month column)
+maize_flour_sifted,2015-01-01,100.93,own report
+maize_flour_sifted,2015-02-01,98.83,own report
+maize_flour_sifted,2015-03-01,94.38,own report
+maize_flour_sifted,2015-04-01,106.9,own report
+maize_flour_sifted,2015-05-01,110.48,own report
+maize_flour_sifted,2015-06-01,112.38,own report
+maize_flour_sifted,2015-07-01,113.0,own report
+maize_flour_sifted,2015-08-01,115.13,own report
+maize_flour_sifted,2015-10-01,112.8,report a year later (year ago column)
+maize_flour_sifted,2016-01-01,106.15,report a year later (year ago column)
+maize_flour_sifted,2016-02-01,105.5,report a year later (year ago column)
+maize_flour_sifted,2016-03-01,103.65,report a year later (year ago column)
+maize_flour_sifted,2016-04-01,103.52,next report (last month column)
+maize_flour_sifted,2016-05-01,108.1,own report
+maize_flour_sifted,2016-06-01,110.57,next report (last month column)
+maize_flour_sifted,2016-07-01,113.07,own report
+maize_flour_sifted,2016-08-01,113.85,report a year later (year ago column)
+maize_flour_sifted,2016-09-01,113.79,next report (last month column)
+maize_flour_sifted,2016-10-01,114.4,own report
+maize_flour_sifted,2016-11-01,114.19,report a year later (year ago column)
+maize_flour_sifted,2016-12-01,115.18,next report (last month column)
+maize_flour_sifted,2017-01-01,119.64,own report
+maize_flour_sifted,2017-02-01,126.8,own report
+maize_flour_sifted,2017-03-01,132.36,own report
+maize_flour_sifted,2017-04-01,135.87,own report
+maize_flour_sifted,2017-05-01,129.64,own report
+maize_flour_sifted,2017-06-01,119.08,own report
+maize_flour_sifted,2017-07-01,116.56,own report
+maize_flour_sifted,2017-08-01,115.67,own report
+maize_flour_sifted,2017-10-01,118.68,next report (last month column)
+maize_flour_sifted,2017-11-01,117.87,own report
+maize_flour_sifted,2017-12-01,101.97,report a year later (year ago column)
+maize_flour_sifted,2018-01-01,122.88,next report (last month column)
+maize_flour_sifted,2018-02-01,125.03,own report
+maize_flour_sifted,2018-03-01,124.51,own report
+maize_flour_sifted,2018-04-01,124.01,own report
+maize_flour_sifted,2018-05-01,121.81,report a year later (year ago column)
+maize_flour_sifted,2018-06-01,117.56,next report (last month column)
+maize_flour_sifted,2018-07-01,116.29,own report
+maize_flour_sifted,2018-08-01,99.35,report a year later (year ago column)
+maize_flour_sifted,2018-09-01,97.88,next report (last month column)
+maize_flour_sifted,2018-10-01,83.83,own report
+maize_flour_sifted,2018-11-01,84.32,next report (last month column)
+maize_flour_sifted,2018-12-01,86.55,own report
+maize_flour_sifted,2019-01-01,87.2,own report
+maize_flour_sifted,2019-02-01,86.67,own report
+maize_flour_sifted,2019-03-01,86.47,own report
+maize_flour_sifted,2019-04-01,112.26,own report
+maize_flour_sifted,2019-05-01,118.63,own report
+maize_flour_sifted,2019-06-01,119.61,own report
+maize_flour_sifted,2019-07-01,119.89,own report
+maize_flour_sifted,2019-08-01,119.8,own report
+maize_flour_sifted,2019-09-01,119.91,next report (last month column)
+maize_flour_sifted,2019-10-01,125.4,own report
+maize_flour_sifted,2019-11-01,130.77,own report
+maize_flour_sifted,2019-12-01,131.77,own report
+maize_flour_sifted,2020-01-01,131.9,own report
+maize_flour_sifted,2020-07-01,123.68,next report (last month column)
+maize_flour_sifted,2020-08-01,119.65,own report
+maize_flour_sifted,2020-09-01,118.86,report a year later (year ago column)
+maize_flour_sifted,2020-10-01,117.0,next report (last month column)
+maize_flour_sifted,2020-11-01,115.0,own report
+maize_flour_sifted,2021-08-01,117.07,next report (last month column)
+maize_flour_sifted,2021-09-01,115.91,own report
+maize_flour_sifted,2021-10-01,117.52,own report
+maize_flour_sifted,2022-09-01,180.8,next report (last month column)
+maize_flour_sifted,2022-10-01,177.66,own report
+maize_flour_sifted,2022-11-01,174.02,report a year later (year ago column)
+maize_flour_sifted,2022-12-01,182.14,report a year later (year ago column)
+maize_flour_sifted,2023-02-01,176.08,report a year later (year ago column)
+maize_flour_sifted,2023-03-01,183.97,report a year later (year ago column)
+maize_flour_sifted,2023-06-01,201.97,report a year later (year ago column)
+maize_flour_sifted,2023-07-01,202.93,report a year later (year ago column)
+maize_flour_sifted,2023-10-01,172.5,next report (last month column)
+maize_flour_sifted,2023-11-01,161.23,own report
+maize_flour_sifted,2023-12-01,155.07,own report
+maize_flour_sifted,2024-01-01,156.11,next report (last month column)
+maize_flour_sifted,2024-02-01,154.54,own report
+maize_flour_sifted,2024-03-01,145.57,own report
+maize_flour_sifted,2024-05-01,137.7,next report (last month column)
+maize_flour_sifted,2024-06-01,134.89,own report
+maize_flour_sifted,2024-07-01,130.38,own report
+maize_flour_sifted,2024-09-01,130.18,next report (last month column)
+maize_flour_sifted,2024-10-01,127.87,own report
+maize_flour_sifted,2024-11-01,134.37,own report
+maize_flour_sifted,2024-12-01,143.74,own report
+maize_flour_sifted,2025-01-01,143.79,next report (last month column)
+maize_flour_sifted,2025-02-01,143.1,own report
+maize_flour_sifted,2025-04-01,151.02,next report (last month column)
+maize_flour_sifted,2025-05-01,156.92,own report
+maize_flour_sifted,2025-06-01,160.22,own report
+maize_flour_sifted,2025-07-01,159.4,report a year later (year ago column)
+maize_flour_sifted,2025-08-01,156.99,next report (last month column)
+maize_flour_sifted,2025-09-01,152.28,own report
+maize_flour_sifted,2025-10-01,148.79,own report
+maize_flour_sifted,2025-11-01,143.96,own report
+maize_flour_sifted,2025-12-01,145.12,next report (last month column)
+maize_flour_sifted,2026-01-01,154.0,own report
+maize_flour_sifted,2026-03-01,155.76,next report (last month column)
+maize_flour_sifted,2026-04-01,158.06,own report
+maize_flour_sifted,2026-05-01,159.12,own report
+maize_flour_sifted,2026-06-01,159.78,own report
+maize_flour_sifted,2026-07-01,157.15,own report
+maize_flour_sifted,2026-08-01,152.89,own report
+maize_flour_sifted,2026-09-01,152.0,own report
+maize_grain,2011-11-01,43.17,report a year later (year ago column)
+maize_grain,2012-10-01,41.86,next report (last month column)
+maize_grain,2012-11-01,41.92,own report
+maize_grain,2013-06-01,42.76,report a year later (year ago column)
+maize_grain,2013-08-01,41.86,report a year later (year ago column)
+maize_grain,2013-09-01,43.06,report a year later (year ago column)
+maize_grain,2013-10-01,43.35,report a year later (year ago column)
+maize_grain,2013-12-01,43.58,report a year later (year ago column)
+maize_grain,2014-01-01,43.84,report a year later (year ago column)
+maize_grain,2014-02-01,44.46,report a year later (year ago column)
+maize_grain,2014-04-01,45.38,report a year later (year ago column)
+maize_grain,2014-05-01,46.54,next report (last month column)
+maize_grain,2014-06-01,48.97,own report
+maize_grain,2014-07-01,46.52,next report (last month column)
+maize_grain,2014-08-01,46.61,own report
+maize_grain,2014-09-01,44.71,own report
+maize_grain,2014-10-01,44.46,own report
+maize_grain,2014-11-01,43.09,next report (last month column)
+maize_grain,2014-12-01,42.57,own report
+maize_grain,2015-01-01,42.18,own report
+maize_grain,2015-02-01,40.43,own report
+maize_grain,2015-03-01,39.93,next report (last month column)
+maize_grain,2015-04-01,43.6,own report
+maize_grain,2015-06-01,45.4,next report (last month column)
+maize_grain,2015-07-01,45.18,own report
+maize_grain,2015-08-01,44.85,own report
+maize_grain,2015-09-01,43.57,own report
+maize_grain,2015-10-01,42.78,own report
+maize_grain,2016-01-01,41.08,report a year later (year ago column)
+maize_grain,2016-02-01,41.1,report a year later (year ago column)
+maize_grain,2016-03-01,41.29,report a year later (year ago column)
+maize_grain,2016-04-01,41.15,report a year later (year ago column)
+maize_grain,2016-05-01,41.7,report a year later (year ago column)
+maize_grain,2016-06-01,42.47,next report (last month column)
+maize_grain,2016-07-01,43.09,own report
+maize_grain,2016-08-01,43.06,own report
+maize_grain,2016-09-01,43.81,own report
+maize_grain,2016-10-01,43.98,own report
+maize_grain,2016-12-01,45.78,next report (last month column)
+maize_grain,2017-01-01,46.41,own report
+maize_grain,2017-02-01,49.5,own report
+maize_grain,2017-03-01,51.78,own report
+maize_grain,2017-04-01,56.18,own report
+maize_grain,2017-05-01,64.35,own report
+maize_grain,2017-06-01,65.27,own report
+maize_grain,2017-07-01,63.9,own report
+maize_grain,2017-08-01,58.95,own report
+maize_grain,2017-09-01,57.84,own report
+maize_grain,2017-10-01,56.8,own report
+maize_grain,2017-11-01,57.06,report a year later (year ago column)
+maize_grain,2017-12-01,57.29,report a year later (year ago column)
+maize_grain,2018-01-01,59.3,report a year later (year ago column)
+maize_grain,2018-02-01,61.75,next report (last month column)
+maize_grain,2018-03-01,61.51,own report
+maize_grain,2018-04-01,61.15,report a year later (year ago column)
+maize_grain,2018-05-01,58.1,next report (last month column)
+maize_grain,2018-06-01,53.09,own report
+maize_grain,2018-07-01,51.47,own report
+maize_grain,2018-08-01,42.39,own report
+maize_grain,2018-09-01,40.55,own report
+maize_grain,2018-10-01,34.53,own report
+maize_grain,2018-11-01,34.25,own report
+maize_grain,2018-12-01,35.05,own report
+maize_grain,2019-01-01,35.23,own report
+maize_grain,2019-02-01,35.63,own report
+maize_grain,2019-03-01,35.74,next report (last month column)
+maize_grain,2019-04-01,45.08,own report
+maize_grain,2019-05-01,48.45,own report
+maize_grain,2019-06-01,48.7,own report
+maize_grain,2019-07-01,48.96,own report
+maize_grain,2019-08-01,47.58,own report
+maize_grain,2019-09-01,48.02,own report
+maize_grain,2019-10-01,50.82,own report
+maize_grain,2019-12-01,51.42,next report (last month column)
+maize_grain,2020-01-01,51.53,own report
+maize_grain,2020-02-01,50.86,own report
+maize_grain,2020-03-01,49.23,next report (last month column)
+maize_grain,2020-04-01,51.2,own report
+maize_grain,2020-07-01,51.53,next report (last month column)
+maize_grain,2020-08-01,48.96,own report
+maize_grain,2020-09-01,48.2,own report
+maize_grain,2021-01-01,48.14,next report (last month column)
+maize_grain,2021-02-01,48.06,own report
+maize_grain,2021-03-01,47.12,own report
+maize_grain,2021-04-01,48.36,own report
+maize_grain,2021-06-01,48.45,next report (last month column)
+maize_grain,2021-07-01,47.87,own report
+maize_grain,2021-08-01,54.64,report a year later (year ago column)
+maize_grain,2021-12-01,56.26,report a year later (year ago column)
+maize_grain,2022-05-01,62.45,report a year later (year ago column)
+maize_grain,2022-06-01,65.89,next report (last month column)
+maize_grain,2022-07-01,72.32,own report
+maize_grain,2022-08-01,74.19,own report
+maize_grain,2022-11-01,76.74,next report (last month column)
+maize_grain,2022-12-01,77.47,own report
+maize_grain,2023-02-01,76.07,report a year later (year ago column)
+maize_grain,2023-03-01,77.63,report a year later (year ago column)
+maize_grain,2023-04-01,78.87,next report (last month column)
+maize_grain,2023-05-01,81.61,own report
+maize_grain,2023-06-01,86.13,own report
+maize_grain,2023-07-01,85.64,report a year later (year ago column)
+maize_grain,2023-09-01,74.41,report a year later (year ago column)
+maize_grain,2023-10-01,74.45,next report (last month column)
+maize_grain,2023-11-01,71.98,own report
+maize_grain,2023-12-01,70.43,own report
+maize_grain,2024-01-01,71.1,next report (last month column)
+maize_grain,2024-02-01,68.67,own report
+maize_grain,2024-03-01,65.31,own report
+maize_grain,2024-04-01,62.98,report a year later (year ago column)
+maize_grain,2024-05-01,61.94,next report (last month column)
+maize_grain,2024-06-01,61.17,own report
+maize_grain,2024-07-01,60.16,own report
+maize_grain,2024-08-01,59.24,next report (last month column)
+maize_grain,2024-09-01,59.64,own report
+maize_grain,2024-10-01,59.84,next report (last month column)
+maize_grain,2024-11-01,60.71,own report
+maize_grain,2024-12-01,61.6,own report
+maize_grain,2025-01-01,62.22,own report
+maize_grain,2025-02-01,62.68,next report (last month column)
+maize_grain,2025-03-01,64.72,own report
+maize_grain,2025-04-01,66.6,own report
+maize_grain,2025-05-01,68.49,own report
+maize_grain,2025-06-01,70.4,own report
+maize_grain,2025-07-01,71.24,own report
+maize_grain,2025-08-01,70.93,report a year later (year ago column)
+maize_grain,2025-09-01,68.14,next report (last month column)
+maize_grain,2025-10-01,68.05,own report
+maize_grain,2025-11-01,68.08,next report (last month column)
+maize_grain,2025-12-01,69.39,own report
+maize_grain,2026-01-01,71.28,own report
+maize_grain,2026-02-01,72.19,own report
+maize_grain,2026-03-01,70.44,own report
+maize_grain,2026-04-01,71.3,own report
+maize_grain,2026-05-01,71.69,next report (last month column)
+maize_grain,2026-06-01,72.52,own report
+maize_grain,2026-07-01,72.45,next report (last month column)
+maize_grain,2026-08-01,72.23,own report
+maize_grain,2026-10-01,72.23,next report (last month column)
+maize_grain,2026-11-01,72.97,own report
+mangoes,2012-08-01,70.6,report a year later (year ago column)
+mangoes,2013-01-01,73.11,report a year later (year ago column)
+mangoes,2013-06-01,59.19,report a year later (year ago column)
+mangoes,2013-07-01,59.81,next report (last month column)
+mangoes,2013-08-01,61.54,own report
+mangoes,2013-12-01,63.57,next report (last month column)
+mangoes,2014-01-01,60.69,own report
+mangoes,2014-02-01,60.04,report a year later (year ago column)
+mangoes,2014-05-01,69.64,next report (last month column)
+mangoes,2014-06-01,71.01,own report
+mangoes,2014-07-01,64.49,next report (last month column)
+mangoes,2014-08-01,67.96,own report
+mangoes,2015-01-01,74.62,next report (last month column)
+mangoes,2015-02-01,71.77,own report
+mangoes,2015-04-01,75.61,report a year later (year ago column)
+mangoes,2015-05-01,78.15,next report (last month column)
+mangoes,2015-06-01,78.36,own report
+mangoes,2015-07-01,77.68,report a year later (year ago column)
+mangoes,2015-11-01,82.69,report a year later (year ago column)
+mangoes,2015-12-01,88.8,report a year later (year ago column)
+mangoes,2016-01-01,87.65,report a year later (year ago column)
+mangoes,2016-02-01,87.1,report a year later (year ago column)
+mangoes,2016-03-01,87.27,next report (last month column)
+mangoes,2016-04-01,93.06,own report
+mangoes,2016-05-01,96.97,own report
+mangoes,2016-06-01,95.93,next report (last month column)
+mangoes,2016-07-01,102.62,own report
+mangoes,2016-10-01,122.32,next report (last month column)
+mangoes,2016-11-01,119.27,own report
+mangoes,2016-12-01,117.2,own report
+mangoes,2017-01-01,113.57,own report
+mangoes,2017-02-01,112.9,own report
+mangoes,2017-03-01,118.06,report a year later (year ago column)
+mangoes,2017-06-01,150.44,next report (last month column)
+mangoes,2017-07-01,159.28,own report
+mangoes,2017-11-01,120.56,next report (last month column)
+mangoes,2017-12-01,114.75,own report
+mangoes,2018-01-01,93.86,own report
+mangoes,2018-02-01,95.45,next report (last month column)
+mangoes,2018-03-01,98.11,own report
+mangoes,2018-08-01,111.71,report a year later (year ago column)
+mangoes,2018-10-01,115.9,report a year later (year ago column)
+mangoes,2018-12-01,115.4,next report (last month column)
+mangoes,2019-01-01,112.3,own report
+mangoes,2019-02-01,114.69,next report (last month column)
+mangoes,2019-03-01,121.52,own report
+mangoes,2019-07-01,120.68,next report (last month column)
+mangoes,2019-08-01,121.93,own report
+mangoes,2019-09-01,124.85,next report (last month column)
+mangoes,2019-10-01,126.2,own report
+mangoes,2019-11-01,125.92,next report (last month column)
+mangoes,2019-12-01,121.58,own report
+mangoes,2020-01-01,120.06,next report (last month column)
+mangoes,2020-02-01,109.99,own report
+mangoes,2020-03-01,98.98,report a year later (year ago column)
+mangoes,2020-07-01,97.92,next report (last month column)
+mangoes,2020-08-01,102.98,own report
+mangoes,2020-12-01,105.84,next report (last month column)
+mangoes,2021-01-01,102.41,own report
+mangoes,2021-02-01,102.07,own report
+mangoes,2021-03-01,104.08,own report
+mangoes,2021-08-01,107.83,report a year later (year ago column)
+mangoes,2021-10-01,114.78,report a year later (year ago column)
+mangoes,2021-11-01,114.75,next report (last month column)
+mangoes,2021-12-01,114.12,own report
+mangoes,2022-07-01,110.23,next report (last month column)
+mangoes,2022-08-01,114.71,own report
+mangoes,2022-09-01,117.5,next report (last month column)
+mangoes,2022-10-01,123.78,own report
+mangoes,2022-11-01,126.42,next report (last month column)
+mangoes,2022-12-01,121.58,own report
+mangoes,2023-01-01,89.56,report a year later (year ago column)
+mangoes,2023-03-01,88.59,report a year later (year ago column)
+mangoes,2023-06-01,96.17,report a year later (year ago column)
+mangoes,2023-07-01,97.85,report a year later (year ago column)
+mangoes,2023-08-01,103.8,report a year later (year ago column)
+mangoes,2023-10-01,111.05,report a year later (year ago column)
+mangoes,2023-11-01,109.88,next report (last month column)
+mangoes,2023-12-01,103.66,own report
+mangoes,2024-01-01,99.76,own report
+mangoes,2024-02-01,99.4,next report (last month column)
+mangoes,2024-03-01,107.34,own report
+mangoes,2024-05-01,110.07,next report (last month column)
+mangoes,2024-06-01,115.98,own report
+mangoes,2024-07-01,117.9,own report
+mangoes,2024-08-01,121.02,own report
+mangoes,2024-09-01,122.84,next report (last month column)
+mangoes,2024-10-01,134.97,own report
+mangoes,2024-11-01,133.37,next report (last month column)
+mangoes,2024-12-01,125.05,own report
+mangoes,2025-01-01,120.14,own report
+mangoes,2025-02-01,120.26,report a year later (year ago column)
+mangoes,2025-07-01,140.43,report a year later (year ago column)
+mangoes,2025-08-01,142.97,report a year later (year ago column)
+mangoes,2025-09-01,147.19,next report (last month column)
+mangoes,2025-10-01,152.85,own report
+mangoes,2025-11-01,156.48,next report (last month column)
+mangoes,2025-12-01,153.99,own report
+mangoes,2026-01-01,149.09,own report
+mangoes,2026-02-01,144.37,own report
+mangoes,2026-06-01,145.58,next report (last month column)
+mangoes,2026-07-01,150.19,own report
+mangoes,2026-08-01,155.56,own report
+mangoes,2026-10-01,164.46,next report (last month column)
+mangoes,2026-11-01,159.4,own report
+milk_packeted,2012-01-01,33.56,report a year later (year ago column)
+milk_packeted,2012-02-01,34.04,report a year later (year ago column)
+milk_packeted,2012-03-01,37.96,report a year later (year ago column)
+milk_packeted,2012-04-01,40.46,report a year later (year ago column)
+milk_packeted,2012-06-01,37.24,report a year later (year ago column)
+milk_packeted,2012-07-01,37.08,report a year later (year ago column)
+milk_packeted,2012-08-01,35.84,report a year later (year ago column)
+milk_packeted,2012-09-01,41.98,report a year later (year ago column)
+milk_packeted,2012-10-01,41.96,report a year later (year ago column)
+milk_packeted,2012-11-01,42.23,report a year later (year ago column)
+milk_packeted,2012-12-01,35.89,next report (last month column)
+milk_packeted,2013-01-01,38.31,own report
+milk_packeted,2013-02-01,41.19,own report
+milk_packeted,2013-03-01,38.97,own report
+milk_packeted,2013-04-01,38.8,own report
+milk_packeted,2013-05-01,38.01,next report (last month column)
+milk_packeted,2013-06-01,37.29,own report
+milk_packeted,2013-07-01,38.88,own report
+milk_packeted,2013-08-01,39.94,own report
+milk_packeted,2013-09-01,57.43,own report
+milk_packeted,2013-10-01,54.44,own report
+milk_packeted,2013-11-01,53.61,own report
+milk_packeted,2013-12-01,53.83,own report
+milk_packeted,2014-02-01,53.78,report a year later (year ago column)
+milk_packeted,2014-03-01,516.2,next report (last month column)
+milk_packeted,2014-04-01,513.7,own report
+milk_packeted,2014-05-01,51.74,own report
+milk_packeted,2014-07-01,48.51,next report (last month column)
+milk_packeted,2014-08-01,48.69,own report
+milk_packeted,2014-09-01,48.83,next report (last month column)
+milk_packeted,2014-10-01,48.85,own report
+milk_packeted,2014-11-01,49.18,next report (last month column)
+milk_packeted,2014-12-01,48.87,own report
+milk_packeted,2015-01-01,49.0,next report (last month column)
+milk_packeted,2015-02-01,50.21,own report
+milk_packeted,2015-03-01,51.42,own report
+milk_packeted,2015-04-01,53.46,own report
+milk_packeted,2015-09-01,53.45,report a year later (year ago column)
+milk_packeted,2016-01-01,53.44,report a year later (year ago column)
+milk_packeted,2016-02-01,53.3,next report (last month column)
+milk_packeted,2016-03-01,53.42,own report
+milk_packeted,2016-04-01,53.35,report a year later (year ago column)
+milk_packeted,2016-05-01,53.49,report a year later (year ago column)
+milk_packeted,2016-06-01,53.35,report a year later (year ago column)
+milk_packeted,2016-07-01,53.17,report a year later (year ago column)
+milk_packeted,2016-08-01,53.37,next report (last month column)
+milk_packeted,2016-09-01,53.73,own report
+milk_packeted,2016-12-01,53.94,next report (last month column)
+milk_packeted,2017-01-01,54.27,own report
+milk_packeted,2017-02-01,55.8,own report
+milk_packeted,2017-03-01,56.65,own report
+milk_packeted,2017-04-01,60.21,own report
+milk_packeted,2017-05-01,65.63,own report
+milk_packeted,2017-06-01,61.73,own report
+milk_packeted,2017-07-01,60.35,own report
+milk_packeted,2017-08-01,60.17,own report
+milk_packeted,2017-11-01,60.15,report a year later (year ago column)
+milk_packeted,2017-12-01,60.04,next report (last month column)
+milk_packeted,2018-01-01,60.54,own report
+milk_packeted,2018-02-01,60.69,own report
+milk_packeted,2018-07-01,60.17,next report (last month column)
+milk_packeted,2018-08-01,60.81,own report
+milk_packeted,2018-10-01,60.68,next report (last month column)
+milk_packeted,2018-11-01,60.58,own report
+milk_packeted,2018-12-01,60.74,next report (last month column)
+milk_packeted,2019-01-01,61.12,own report
+milk_packeted,2019-06-01,57.53,next report (last month column)
+milk_packeted,2019-07-01,57.19,own report
+milk_packeted,2019-11-01,49.0,report a year later (year ago column)
+milk_packeted,2020-10-01,48.0,next report (last month column)
+milk_packeted,2020-11-01,49.0,own report
+milk_packeted,2021-10-01,50.02,next report (last month column)
+milk_packeted,2021-11-01,50.18,own report
+milk_packeted,2023-02-01,57.61,report a year later (year ago column)
+milk_packeted,2023-09-01,57.47,report a year later (year ago column)
+milk_packeted,2023-11-01,56.53,report a year later (year ago column)
+milk_packeted,2024-01-01,57.42,next report (last month column)
+milk_packeted,2024-02-01,57.31,own report
+milk_packeted,2024-05-01,57.42,report a year later (year ago column)
+milk_packeted,2024-07-01,57.27,report a year later (year ago column)
+milk_packeted,2024-08-01,57.37,next report (last month column)
+milk_packeted,2024-09-01,57.04,own report
+milk_packeted,2024-10-01,56.78,next report (last month column)
+milk_packeted,2024-11-01,56.64,own report
+milk_packeted,2024-12-01,56.74,report a year later (year ago column)
+milk_packeted,2025-01-01,56.73,report a year later (year ago column)
+milk_packeted,2025-02-01,56.79,report a year later (year ago column)
+milk_packeted,2025-04-01,56.72,next report (last month column)
+milk_packeted,2025-05-01,56.4,own report
+milk_packeted,2025-06-01,56.38,next report (last month column)
+milk_packeted,2025-07-01,56.26,own report
+milk_packeted,2025-08-01,56.29,report a year later (year ago column)
+milk_packeted,2025-09-01,55.97,report a year later (year ago column)
+milk_packeted,2025-10-01,56.05,report a year later (year ago column)
+milk_packeted,2025-11-01,56.13,next report (last month column)
+milk_packeted,2025-12-01,55.98,own report
+milk_packeted,2026-01-01,56.5,own report
+milk_packeted,2026-02-01,56.8,own report
+milk_packeted,2026-05-01,57.09,next report (last month column)
+milk_packeted,2026-06-01,57.33,own report
+milk_packeted,2026-07-01,57.55,own report
+milk_packeted,2026-08-01,57.74,own report
+milk_packeted,2026-09-01,61.23,own report
+milk_packeted,2026-10-01,64.13,own report
+milk_packeted,2026-11-01,69.0,own report
+milk_unpacketed,2012-02-01,49.3,report a year later (year ago column)
+milk_unpacketed,2012-09-01,48.3,report a year later (year ago column)
+milk_unpacketed,2013-01-01,57.08,next report (last month column)
+milk_unpacketed,2013-02-01,59.0,own report
+milk_unpacketed,2013-08-01,52.68,next report (last month column)
+milk_unpacketed,2013-09-01,56.43,own report
+milk_unpacketed,2013-12-01,56.48,report a year later (year ago column)
+milk_unpacketed,2014-02-01,55.94,report a year later (year ago column)
+milk_unpacketed,2014-04-01,55.87,report a year later (year ago column)
+milk_unpacketed,2014-05-01,55.53,report a year later (year ago column)
+milk_unpacketed,2014-07-01,52.31,next report (last month column)
+milk_unpacketed,2014-08-01,52.99,own report
+milk_unpacketed,2014-11-01,54.61,next report (last month column)
+milk_unpacketed,2014-12-01,54.51,own report
+milk_unpacketed,2015-01-01,54.75,next report (last month column)
+milk_unpacketed,2015-02-01,55.63,own report
+milk_unpacketed,2015-03-01,57.04,next report (last month column)
+milk_unpacketed,2015-04-01,58.83,own report
+milk_unpacketed,2015-05-01,57.47,own report
+milk_unpacketed,2015-08-01,56.44,report a year later (year ago column)
+milk_unpacketed,2015-10-01,55.88,report a year later (year ago column)
+milk_unpacketed,2016-02-01,54.08,next report (last month column)
+milk_unpacketed,2016-03-01,54.25,own report
+milk_unpacketed,2016-04-01,54.26,own report
+milk_unpacketed,2016-05-01,54.26,report a year later (year ago column)
+milk_unpacketed,2016-07-01,54.36,next report (last month column)
+milk_unpacketed,2016-08-01,54.48,own report
+milk_unpacketed,2016-09-01,54.65,next report (last month column)
+milk_unpacketed,2016-10-01,55.18,own report
+milk_unpacketed,2017-01-01,55.5,next report (last month column)
+milk_unpacketed,2017-02-01,57.8,own report
+milk_unpacketed,2017-03-01,58.64,own report
+milk_unpacketed,2017-04-01,60.83,next report (last month column)
+milk_unpacketed,2017-05-01,63.62,own report
+milk_unpacketed,2017-07-01,62.0,next report (last month column)
+milk_unpacketed,2017-08-01,61.65,own report
+milk_unpacketed,2018-02-01,61.49,next report (last month column)
+milk_unpacketed,2018-03-01,61.17,own report
+milk_unpacketed,2018-04-01,60.82,own report
+milk_unpacketed,2018-06-01,60.66,report a year later (year ago column)
+milk_unpacketed,2018-11-01,60.7,report a year later (year ago column)
+milk_unpacketed,2018-12-01,60.96,report a year later (year ago column)
+milk_unpacketed,2019-01-01,61.28,report a year later (year ago column)
+milk_unpacketed,2019-02-01,61.37,next report (last month column)
+milk_unpacketed,2019-03-01,61.85,own report
+milk_unpacketed,2019-05-01,68.95,next report (last month column)
+milk_unpacketed,2019-06-01,68.71,own report
+milk_unpacketed,2019-10-01,67.38,next report (last month column)
+milk_unpacketed,2019-11-01,64.59,own report
+milk_unpacketed,2019-12-01,64.16,own report
+milk_unpacketed,2020-01-01,64.56,own report
+milk_unpacketed,2020-02-01,64.56,own report
+milk_unpacketed,2021-10-01,59.58,report a year later (year ago column)
+milk_unpacketed,2021-11-01,60.19,report a year later (year ago column)
+milk_unpacketed,2022-09-01,68.98,next report (last month column)
+milk_unpacketed,2022-10-01,69.76,own report
+milk_unpacketed,2022-11-01,70.58,own report
+milk_unpacketed,2022-12-01,70.72,report a year later (year ago column)
+milk_unpacketed,2023-01-01,71.27,report a year later (year ago column)
+milk_unpacketed,2023-11-01,73.09,next report (last month column)
+milk_unpacketed,2023-12-01,72.72,own report
+milk_unpacketed,2024-01-01,71.72,own report
+milk_unpacketed,2024-02-01,72.64,report a year later (year ago column)
+milk_unpacketed,2024-06-01,72.86,report a year later (year ago column)
+milk_unpacketed,2025-01-01,72.37,next report (last month column)
+milk_unpacketed,2025-02-01,72.61,own report
+milk_unpacketed,2025-05-01,73.04,next report (last month column)
+milk_unpacketed,2025-06-01,72.77,own report
+milk_unpacketed,2025-09-01,72.0,report a year later (year ago column)
+milk_unpacketed,2025-10-01,72.03,report a year later (year ago column)
+milk_unpacketed,2026-05-01,72.72,next report (last month column)
+milk_unpacketed,2026-06-01,73.19,own report
+milk_unpacketed,2026-08-01,73.3,next report (last month column)
+milk_unpacketed,2026-09-01,77.54,own report
+milk_unpacketed,2026-10-01,80.58,own report
+onions,2012-11-01,99.31,report a year later (year ago column)
+onions,2013-01-01,101.38,report a year later (year ago column)
+onions,2013-04-01,107.22,report a year later (year ago column)
+onions,2013-05-01,104.82,report a year later (year ago column)
+onions,2013-07-01,110.52,report a year later (year ago column)
+onions,2013-09-01,106.82,report a year later (year ago column)
+onions,2013-10-01,105.76,next report (last month column)
+onions,2013-11-01,104.46,own report
+onions,2013-12-01,107.92,next report (last month column)
+onions,2014-01-01,114.53,own report
+onions,2014-03-01,115.0,next report (last month column)
+onions,2014-04-01,117.95,own report
+onions,2014-05-01,122.01,own report
+onions,2014-06-01,121.71,next report (last month column)
+onions,2014-07-01,121.03,own report
+onions,2014-08-01,96.74,next report (last month column)
+onions,2014-09-01,92.87,own report
+onions,2014-10-01,89.96,own report
+onions,2014-11-01,90.54,next report (last month column)
+onions,2014-12-01,91.81,own report
+onions,2015-01-01,94.24,own report
+onions,2015-02-01,95.71,next report (last month column)
+onions,2015-03-01,98.64,own report
+onions,2015-04-01,104.43,own report
+onions,2015-05-01,115.59,own report
+onions,2015-06-01,121.61,report a year later (year ago column)
+onions,2015-07-01,119.65,next report (last month column)
+onions,2015-08-01,117.85,own report
+onions,2015-09-01,119.01,own report
+onions,2015-10-01,121.58,own report
+onions,2015-11-01,124.3,own report
+onions,2015-12-01,134.34,next report (last month column)
+onions,2016-01-01,141.74,own report
+onions,2016-02-01,136.48,own report
+onions,2016-04-01,132.14,report a year later (year ago column)
+onions,2016-05-01,133.7,next report (last month column)
+onions,2016-06-01,143.16,own report
+onions,2016-07-01,144.18,next report (last month column)
+onions,2016-08-01,135.02,own report
+onions,2016-09-01,119.94,report a year later (year ago column)
+onions,2016-10-01,112.47,report a year later (year ago column)
+onions,2016-12-01,111.96,next report (last month column)
+onions,2017-01-01,114.35,own report
+onions,2017-02-01,117.44,report a year later (year ago column)
+onions,2017-03-01,118.78,next report (last month column)
+onions,2017-04-01,125.28,own report
+onions,2017-05-01,133.44,own report
+onions,2017-06-01,133.51,next report (last month column)
+onions,2017-07-01,128.08,own report
+onions,2017-08-01,127.32,next report (last month column)
+onions,2017-09-01,132.53,own report
+onions,2017-10-01,128.38,own report
+onions,2017-11-01,127.52,next report (last month column)
+onions,2017-12-01,130.65,own report
+onions,2018-01-01,132.78,next report (last month column)
+onions,2018-02-01,147.49,own report
+onions,2018-03-01,167.58,own report
+onions,2018-04-01,177.01,own report
+onions,2018-05-01,180.74,own report
+onions,2018-06-01,147.84,own report
+onions,2018-07-01,125.0,report a year later (year ago column)
+onions,2018-09-01,102.3,report a year later (year ago column)
+onions,2018-10-01,84.06,next report (last month column)
+onions,2018-11-01,83.66,own report
+onions,2018-12-01,85.66,own report
+onions,2019-01-01,87.27,report a year later (year ago column)
+onions,2019-02-01,89.41,report a year later (year ago column)
+onions,2019-03-01,93.58,report a year later (year ago column)
+onions,2019-04-01,95.18,report a year later (year ago column)
+onions,2019-05-01,95.55,next report (last month column)
+onions,2019-06-01,101.93,own report
+onions,2019-07-01,103.14,own report
+onions,2019-08-01,97.74,next report (last month column)
+onions,2019-09-01,93.93,own report
+onions,2019-11-01,92.92,next report (last month column)
+onions,2019-12-01,97.67,own report
+onions,2020-01-01,102.8,own report
+onions,2020-02-01,110.29,own report
+onions,2020-03-01,110.6,own report
+onions,2020-04-01,118.2,own report
+onions,2020-05-01,123.53,own report
+onions,2020-06-01,127.86,own report
+onions,2020-07-01,123.95,own report
+onions,2020-08-01,103.64,own report
+onions,2020-09-01,103.11,report a year later (year ago column)
+onions,2020-10-01,104.0,next report (last month column)
+onions,2020-11-01,103.0,own report
+onions,2020-12-01,107.19,own report
+onions,2021-02-01,107.21,next report (last month column)
+onions,2021-03-01,104.01,own report
+onions,2021-04-01,107.26,own report
+onions,2021-05-01,112.65,own report
+onions,2021-06-01,110.78,own report
+onions,2021-07-01,111.32,next report (last month column)
+onions,2021-08-01,110.98,own report
+onions,2021-09-01,112.49,own report
+onions,2021-10-01,114.39,own report
+onions,2021-11-01,114.87,own report
+onions,2021-12-01,123.45,own report
+onions,2022-05-01,142.17,report a year later (year ago column)
+onions,2022-06-01,134.58,next report (last month column)
+onions,2022-07-01,127.12,own report
+onions,2022-08-01,124.1,own report
+onions,2022-09-01,119.66,own report
+onions,2022-11-01,100.45,report a year later (year ago column)
+onions,2023-01-01,99.31,report a year later (year ago column)
+onions,2023-03-01,101.1,report a year later (year ago column)
+onions,2023-04-01,123.65,next report (last month column)
+onions,2023-05-01,129.99,own report
+onions,2023-06-01,139.52,own report
+onions,2023-07-01,155.38,own report
+onions,2023-08-01,148.43,report a year later (year ago column)
+onions,2023-09-01,151.17,report a year later (year ago column)
+onions,2023-10-01,152.88,next report (last month column)
+onions,2023-11-01,154.49,own report
+onions,2023-12-01,153.42,next report (last month column)
+onions,2024-01-01,150.4,own report
+onions,2024-02-01,150.63,next report (last month column)
+onions,2024-03-01,167.28,own report
+onions,2024-05-01,182.11,next report (last month column)
+onions,2024-06-01,178.7,own report
+onions,2024-07-01,171.41,own report
+onions,2024-08-01,161.83,own report
+onions,2024-09-01,162.62,own report
+onions,2024-10-01,161.28,next report (last month column)
+onions,2024-11-01,156.97,own report
+onions,2024-12-01,155.25,own report
+onions,2025-01-01,101.37,own report
+onions,2025-02-01,102.37,own report
+onions,2025-03-01,103.37,report a year later (year ago column)
+onions,2025-05-01,105.37,report a year later (year ago column)
+onions,2025-06-01,106.37,next report (last month column)
+onions,2025-07-01,107.37,own report
+onions,2025-08-01,108.37,report a year later (year ago column)
+onions,2025-09-01,109.37,next report (last month column)
+onions,2025-10-01,110.37,own report
+onions,2025-11-01,111.37,own report
+onions,2026-02-01,114.37,next report (last month column)
+onions,2026-03-01,115.37,own report
+onions,2026-04-01,116.37,next report (last month column)
+onions,2026-05-01,117.37,own report
+onions,2026-06-01,118.37,next report (last month column)
+onions,2026-07-01,119.37,own report
+onions,2026-08-01,120.37,own report
+onions,2026-09-01,121.37,next report (last month column)
+onions,2026-10-01,122.37,own report
+onions,2026-11-01,123.37,own report
+oranges,2013-02-01,88.04,report a year later (year ago column)
+oranges,2013-06-01,68.65,report a year later (year ago column)
+oranges,2013-07-01,66.79,report a year later (year ago column)
+oranges,2014-01-01,76.73,next report (last month column)
+oranges,2014-02-01,79.89,own report
+oranges,2014-05-01,79.11,next report (last month column)
+oranges,2014-06-01,77.74,own report
+oranges,2014-07-01,77.2,own report
+oranges,2015-05-01,84.39,next report (last month column)
+oranges,2015-06-01,81.59,own report
+oranges,2015-09-01,84.3,report a year later (year ago column)
+oranges,2015-12-01,90.2,report a year later (year ago column)
+oranges,2016-04-01,100.64,next report (last month column)
+oranges,2016-05-01,104.4,own report
+oranges,2016-08-01,111.13,next report (last month column)
+oranges,2016-09-01,117.12,own report
+oranges,2016-11-01,138.8,next report (last month column)
+oranges,2016-12-01,145.6,own report
+oranges,2017-05-01,97.03,report a year later (year ago column)
+oranges,2017-10-01,89.45,next report (last month column)
+oranges,2017-11-01,86.18,own report
+oranges,2017-12-01,82.27,own report
+oranges,2018-03-01,89.78,report a year later (year ago column)
+oranges,2018-04-01,92.99,next report (last month column)
+oranges,2018-05-01,90.69,own report
+oranges,2018-06-01,89.47,report a year later (year ago column)
+oranges,2018-10-01,96.13,next report (last month column)
+oranges,2018-11-01,97.74,own report
+oranges,2019-02-01,104.78,next report (last month column)
+oranges,2019-03-01,120.56,own report
+oranges,2019-05-01,121.14,next report (last month column)
+oranges,2019-06-01,117.94,own report
+oranges,2019-09-01,65.61,report a year later (year ago column)
+oranges,2019-12-01,69.27,report a year later (year ago column)
+oranges,2020-01-01,66.24,report a year later (year ago column)
+oranges,2020-04-01,63.06,next report (last month column)
+oranges,2020-05-01,64.68,own report
+oranges,2020-06-01,62.09,own report
+oranges,2020-07-01,62.03,report a year later (year ago column)
+oranges,2020-08-01,61.9,next report (last month column)
+oranges,2020-09-01,64.26,own report
+oranges,2020-10-01,64.93,report a year later (year ago column)
+oranges,2020-11-01,65.02,next report (last month column)
+oranges,2020-12-01,69.04,own report
+oranges,2021-01-01,67.75,own report
+oranges,2021-03-01,68.52,next report (last month column)
+oranges,2021-04-01,68.48,own report
+oranges,2021-05-01,65.75,own report
+oranges,2021-06-01,65.55,next report (last month column)
+oranges,2021-07-01,64.37,own report
+oranges,2021-08-01,65.94,own report
+oranges,2021-09-01,67.54,own report
+oranges,2021-10-01,69.65,own report
+oranges,2021-11-01,71.27,own report
+oranges,2022-06-01,71.01,next report (last month column)
+oranges,2022-07-01,69.89,own report
+oranges,2022-09-01,70.61,next report (last month column)
+oranges,2022-10-01,73.46,own report
+oranges,2022-11-01,74.97,report a year later (year ago column)
+oranges,2023-01-01,75.06,report a year later (year ago column)
+oranges,2023-03-01,77.49,report a year later (year ago column)
+oranges,2023-06-01,77.41,next report (last month column)
+oranges,2023-07-01,75.24,own report
+oranges,2023-08-01,76.83,report a year later (year ago column)
+oranges,2023-09-01,79.49,report a year later (year ago column)
+oranges,2023-10-01,81.75,next report (last month column)
+oranges,2023-11-01,84.86,own report
+oranges,2023-12-01,84.28,next report (last month column)
+oranges,2024-01-01,86.87,own report
+oranges,2024-02-01,86.27,next report (last month column)
+oranges,2024-03-01,88.53,own report
+oranges,2024-05-01,92.98,next report (last month column)
+oranges,2024-06-01,90.66,own report
+oranges,2024-07-01,91.05,next report (last month column)
+oranges,2024-08-01,93.94,own report
+oranges,2024-09-01,98.87,own report
+oranges,2024-10-01,103.94,own report
+oranges,2024-11-01,105.45,report a year later (year ago column)
+oranges,2024-12-01,106.6,next report (last month column)
+oranges,2025-01-01,108.61,own report
+oranges,2025-04-01,110.18,next report (last month column)
+oranges,2025-05-01,108.15,own report
+oranges,2025-06-01,108.51,next report (last month column)
+oranges,2025-07-01,105.72,own report
+oranges,2025-08-01,104.95,report a year later (year ago column)
+oranges,2025-09-01,110.84,next report (last month column)
+oranges,2025-10-01,115.54,own report
+oranges,2025-11-01,118.86,own report
+oranges,2026-03-01,123.57,next report (last month column)
+oranges,2026-04-01,121.28,own report
+oranges,2026-05-01,121.08,own report
+oranges,2026-07-01,122.98,next report (last month column)
+oranges,2026-08-01,124.69,own report
+oranges,2026-09-01,127.22,own report
+oranges,2026-10-01,125.81,own report
+oranges,2026-11-01,121.63,own report
+petrol,2011-11-01,122.76,report a year later (year ago column)
+petrol,2012-01-01,113.41,report a year later (year ago column)
+petrol,2012-02-01,112.89,report a year later (year ago column)
+petrol,2012-03-01,112.89,report a year later (year ago column)
+petrol,2012-05-01,120.1,report a year later (year ago column)
+petrol,2012-06-01,117.31,report a year later (year ago column)
+petrol,2012-07-01,110.43,report a year later (year ago column)
+petrol,2012-08-01,108.92,report a year later (year ago column)
+petrol,2012-09-01,110.81,report a year later (year ago column)
+petrol,2012-10-01,115.64,next report (last month column)
+petrol,2012-11-01,114.48,own report
+petrol,2012-12-01,113.64,next report (last month column)
+petrol,2013-01-01,112.86,own report
+petrol,2013-02-01,114.38,own report
+petrol,2013-03-01,117.49,own report
+petrol,2013-04-01,117.53,next report (last month column)
+petrol,2013-05-01,114.17,own report
+petrol,2013-06-01,110.29,own report
+petrol,2013-07-01,111.3,own report
+petrol,2013-08-01,112.0,own report
+petrol,2013-09-01,114.27,own report
+petrol,2013-10-01,113.07,own report
+petrol,2013-11-01,110.48,own report
+petrol,2013-12-01,110.82,own report
+petrol,2014-01-01,111.98,own report
+petrol,2014-02-01,112.73,own report
+petrol,2014-03-01,114.29,own report
+petrol,2014-04-01,114.73,own report
+petrol,2014-05-01,115.17,own report
+petrol,2014-06-01,115.08,own report
+petrol,2014-07-01,116.03,own report
+petrol,2014-08-01,117.3,own report
+petrol,2014-09-01,113.7,own report
+petrol,2014-10-01,111.72,report a year later (year ago column)
+petrol,2014-11-01,108.54,next report (last month column)
+petrol,2014-12-01,102.86,own report
+petrol,2015-01-01,93.75,own report
+petrol,2015-02-01,85.6,own report
+petrol,2015-03-01,90.34,own report
+petrol,2015-04-01,90.22,next report (last month column)
+petrol,2015-05-01,93.76,own report
+petrol,2015-06-01,98.14,own report
+petrol,2015-07-01,99.45,own report
+petrol,2015-08-01,103.5,own report
+petrol,2015-09-01,103.49,own report
+petrol,2015-10-01,94.16,own report
+petrol,2015-11-01,91.34,own report
+petrol,2015-12-01,90.94,own report
+petrol,2016-01-01,89.52,own report
+petrol,2016-02-01,87.38,own report
+petrol,2016-03-01,86.46,own report
+petrol,2016-04-01,81.61,own report
+petrol,2016-05-01,85.14,own report
+petrol,2016-06-01,87.07,next report (last month column)
+petrol,2016-07-01,93.81,own report
+petrol,2016-08-01,96.01,own report
+petrol,2016-09-01,92.28,own report
+petrol,2016-10-01,92.44,own report
+petrol,2016-11-01,92.8,next report (last month column)
+petrol,2016-12-01,95.1,own report
+petrol,2017-01-01,96.88,own report
+petrol,2017-02-01,101.1,own report
+petrol,2017-03-01,101.91,own report
+petrol,2017-04-01,99.01,next report (last month column)
+petrol,2017-05-01,100.48,own report
+petrol,2017-06-01,99.68,own report
+petrol,2017-07-01,98.0,own report
+petrol,2017-08-01,96.98,own report
+petrol,2017-09-01,99.2,own report
+petrol,2017-10-01,102.55,own report
+petrol,2017-11-01,103.58,own report
+petrol,2017-12-01,105.04,own report
+petrol,2018-01-01,107.17,own report
+petrol,2018-02-01,108.79,next report (last month column)
+petrol,2018-03-01,108.33,own report
+petrol,2018-04-01,107.7,own report
+petrol,2018-05-01,108.04,own report
+petrol,2018-06-01,109.67,own report
+petrol,2018-07-01,113.07,own report
+petrol,2018-08-01,114.58,own report
+petrol,2018-09-01,117.54,own report
+petrol,2018-10-01,116.48,own report
+petrol,2018-11-01,117.54,own report
+petrol,2018-12-01,114.96,next report (last month column)
+petrol,2019-01-01,104.99,own report
+petrol,2019-02-01,101.13,own report
+petrol,2019-03-01,102.13,own report
+petrol,2019-04-01,107.57,own report
+petrol,2019-05-01,112.79,own report
+petrol,2019-06-01,115.8,own report
+petrol,2019-07-01,116.14,own report
+petrol,2019-08-01,113.29,own report
+petrol,2019-09-01,113.57,own report
+petrol,2019-10-01,108.83,own report
+petrol,2019-11-01,110.99,own report
+petrol,2019-12-01,109.91,own report
+petrol,2020-01-01,110.61,own report
+petrol,2020-02-01,113.32,own report
+petrol,2020-03-01,111.13,own report
+petrol,2020-04-01,93.78,own report
+petrol,2020-05-01,84.58,own report
+petrol,2020-06-01,90.34,own report
+petrol,2020-07-01,101.37,own report
+petrol,2020-08-01,104.83,own report
+petrol,2020-09-01,106.3,next report (last month column)
+petrol,2020-10-01,108.13,own report
+petrol,2020-11-01,107.0,own report
+petrol,2020-12-01,107.69,own report
+petrol,2021-01-01,107.86,own report
+petrol,2021-02-01,116.03,own report
+petrol,2021-03-01,123.66,own report
+petrol,2021-04-01,123.66,own report
+petrol,2021-05-01,127.21,own report
+petrol,2021-06-01,127.98,own report
+petrol,2021-07-01,127.98,own report
+petrol,2021-08-01,127.98,own report
+petrol,2021-09-01,135.54,own report
+petrol,2021-10-01,130.54,own report
+petrol,2021-11-01,130.54,own report
+petrol,2021-12-01,130.54,own report
+petrol,2022-05-01,150.94,report a year later (year ago column)
+petrol,2022-06-01,159.94,report a year later (year ago column)
+petrol,2022-07-01,159.94,report a year later (year ago column)
+petrol,2022-08-01,159.94,next report (last month column)
+petrol,2022-09-01,180.05,own report
+petrol,2022-10-01,179.06,own report
+petrol,2022-11-01,178.05,own report
+petrol,2022-12-01,178.05,report a year later (year ago column)
+petrol,2023-01-01,178.05,report a year later (year ago column)
+petrol,2023-02-01,178.05,report a year later (year ago column)
+petrol,2023-03-01,180.05,report a year later (year ago column)
+petrol,2023-04-01,180.05,next report (last month column)
+petrol,2023-05-01,183.29,own report
+petrol,2023-06-01,182.63,own report
+petrol,2023-07-01,195.32,own report
+petrol,2023-08-01,195.32,report a year later (year ago column)
+petrol,2023-09-01,212.25,report a year later (year ago column)
+petrol,2023-10-01,217.97,report a year later (year ago column)
+petrol,2023-11-01,217.97,next report (last month column)
+petrol,2023-12-01,212.97,own report
+petrol,2024-01-01,207.97,own report
+petrol,2024-02-01,206.97,own report
+petrol,2024-03-01,199.77,own report
+petrol,2024-04-01,194.46,report a year later (year ago column)
+petrol,2024-05-01,193.46,next report (last month column)
+petrol,2024-06-01,190.46,own report
+petrol,2024-07-01,189.46,own report
+petrol,2024-08-01,189.46,own report
+petrol,2024-09-01,189.46,own report
+petrol,2024-10-01,181.33,own report
+petrol,2024-11-01,181.33,own report
+petrol,2024-12-01,176.96,own report
+petrol,2025-01-01,177.25,own report
+petrol,2025-02-01,177.25,own report
+petrol,2025-03-01,177.25,own report
+petrol,2025-04-01,175.3,own report
+petrol,2025-05-01,175.3,own report
+petrol,2025-06-01,178.19,own report
+petrol,2025-07-01,187.37,own report
+petrol,2025-08-01,186.37,report a year later (year ago column)
+petrol,2025-09-01,185.59,next report (last month column)
+petrol,2025-10-01,185.59,own report
+petrol,2025-11-01,185.59,own report
+petrol,2025-12-01,185.59,own report
+petrol,2026-01-01,183.59,own report
+petrol,2026-02-01,179.35,own report
+petrol,2026-03-01,179.35,own report
+petrol,2026-04-01,198.67,own report
+petrol,2026-05-01,214.25,own report
+petrol,2026-06-01,214.03,own report
+petrol,2026-07-01,214.95,own report
+petrol,2026-08-01,214.95,own report
+petrol,2026-09-01,214.95,own report
+petrol,2026-10-01,227.85,own report
+petrol,2026-11-01,227.85,own report
+potatoes,2012-03-01,60.35,report a year later (year ago column)
+potatoes,2012-04-01,64.71,report a year later (year ago column)
+potatoes,2012-06-01,57.25,report a year later (year ago column)
+potatoes,2012-07-01,50.57,report a year later (year ago column)
+potatoes,2012-09-01,50.08,report a year later (year ago column)
+potatoes,2013-01-01,55.47,report a year later (year ago column)
+potatoes,2013-02-01,55.35,next report (last month column)
+potatoes,2013-03-01,58.56,own report
+potatoes,2013-04-01,60.18,own report
+potatoes,2013-05-01,59.59,next report (last month column)
+potatoes,2013-06-01,60.96,own report
+potatoes,2013-07-01,59.73,own report
+potatoes,2013-08-01,47.12,next report (last month column)
+potatoes,2013-09-01,49.49,own report
+potatoes,2013-10-01,49.82,report a year later (year ago column)
+potatoes,2013-12-01,51.21,next report (last month column)
+potatoes,2014-01-01,52.05,own report
+potatoes,2014-03-01,51.55,next report (last month column)
+potatoes,2014-04-01,54.28,own report
+potatoes,2014-05-01,58.17,own report
+potatoes,2014-06-01,56.27,own report
+potatoes,2014-07-01,55.56,own report
+potatoes,2014-08-01,43.48,next report (last month column)
+potatoes,2014-09-01,44.73,own report
+potatoes,2014-10-01,45.2,own report
+potatoes,2014-11-01,46.46,next report (last month column)
+potatoes,2014-12-01,46.39,own report
+potatoes,2015-01-01,46.32,own report
+potatoes,2015-02-01,46.34,next report (last month column)
+potatoes,2015-03-01,53.16,own report
+potatoes,2015-04-01,63.61,own report
+potatoes,2015-05-01,67.58,own report
+potatoes,2015-06-01,64.03,own report
+potatoes,2015-07-01,63.25,own report
+potatoes,2015-08-01,60.57,own report
+potatoes,2015-09-01,63.33,own report
+potatoes,2015-10-01,73.77,own report
+potatoes,2015-11-01,78.14,own report
+potatoes,2015-12-01,76.4,next report (last month column)
+potatoes,2016-01-01,74.37,own report
+potatoes,2016-02-01,72.32,own report
+potatoes,2016-03-01,73.88,own report
+potatoes,2016-04-01,76.87,own report
+potatoes,2016-05-01,78.28,own report
+potatoes,2016-06-01,78.8,next report (last month column)
+potatoes,2016-07-01,76.9,own report
+potatoes,2016-08-01,73.92,own report
+potatoes,2016-09-01,77.46,own report
+potatoes,2016-10-01,80.24,own report
+potatoes,2016-11-01,80.1,next report (last month column)
+potatoes,2016-12-01,81.4,own report
+potatoes,2017-01-01,82.33,own report
+potatoes,2017-02-01,85.8,own report
+potatoes,2017-03-01,98.42,own report
+potatoes,2017-04-01,100.65,own report
+potatoes,2017-05-01,84.95,own report
+potatoes,2017-06-01,72.15,own report
+potatoes,2017-07-01,56.75,own report
+potatoes,2017-08-01,57.13,own report
+potatoes,2017-09-01,53.13,own report
+potatoes,2017-10-01,53.26,own report
+potatoes,2017-11-01,52.02,own report
+potatoes,2017-12-01,54.4,own report
+potatoes,2018-01-01,56.1,own report
+potatoes,2018-02-01,60.07,own report
+potatoes,2018-03-01,61.49,own report
+potatoes,2018-04-01,67.33,next report (last month column)
+potatoes,2018-05-01,68.67,own report
+potatoes,2018-06-01,58.31,own report
+potatoes,2018-07-01,60.12,own report
+potatoes,2018-08-01,73.62,own report
+potatoes,2018-09-01,77.6,own report
+potatoes,2018-10-01,77.62,report a year later (year ago column)
+potatoes,2018-11-01,77.8,next report (last month column)
+potatoes,2018-12-01,75.17,own report
+potatoes,2019-01-01,75.42,next report (last month column)
+potatoes,2019-02-01,76.42,own report
+potatoes,2019-03-01,82.08,own report
+potatoes,2019-04-01,97.89,own report
+potatoes,2019-05-01,99.42,own report
+potatoes,2019-06-01,82.87,next report (last month column)
+potatoes,2019-07-01,73.14,own report
+potatoes,2019-08-01,67.43,own report
+potatoes,2019-09-01,65.81,own report
+potatoes,2019-10-01,66.64,own report
+potatoes,2019-11-01,71.32,own report
+potatoes,2019-12-01,72.58,own report
+potatoes,2020-01-01,72.46,own report
+potatoes,2020-02-01,72.8,own report
+potatoes,2020-03-01,69.81,own report
+potatoes,2020-04-01,74.29,own report
+potatoes,2020-05-01,71.63,own report
+potatoes,2020-06-01,68.01,own report
+potatoes,2020-07-01,65.23,own report
+potatoes,2020-08-01,62.21,own report
+potatoes,2020-09-01,63.91,own report
+potatoes,2020-10-01,64.6,report a year later (year ago column)
+potatoes,2020-11-01,64.39,next report (last month column)
+potatoes,2020-12-01,67.01,own report
+potatoes,2021-01-01,68.44,own report
+potatoes,2021-03-01,69.57,next report (last month column)
+potatoes,2021-04-01,72.25,own report
+potatoes,2021-05-01,70.77,own report
+potatoes,2021-06-01,69.97,own report
+potatoes,2021-07-01,70.75,next report (last month column)
+potatoes,2021-08-01,70.42,own report
+potatoes,2021-09-01,68.7,next report (last month column)
+potatoes,2021-10-01,68.45,own report
+potatoes,2021-11-01,70.74,own report
+potatoes,2021-12-01,73.32,own report
+potatoes,2022-05-01,89.14,report a year later (year ago column)
+potatoes,2022-06-01,84.85,next report (last month column)
+potatoes,2022-07-01,81.66,own report
+potatoes,2022-08-01,80.91,own report
+potatoes,2022-09-01,80.69,next report (last month column)
+potatoes,2022-10-01,90.78,own report
+potatoes,2022-11-01,97.07,own report
+potatoes,2022-12-01,94.57,report a year later (year ago column)
+potatoes,2023-01-01,91.02,report a year later (year ago column)
+potatoes,2023-02-01,91.63,report a year later (year ago column)
+potatoes,2023-03-01,99.01,report a year later (year ago column)
+potatoes,2023-04-01,106.18,next report (last month column)
+potatoes,2023-05-01,107.98,own report
+potatoes,2023-06-01,101.41,own report
+potatoes,2023-07-01,89.07,own report
+potatoes,2023-08-01,85.95,report a year later (year ago column)
+potatoes,2023-09-01,101.77,report a year later (year ago column)
+potatoes,2023-10-01,111.59,next report (last month column)
+potatoes,2023-11-01,103.62,own report
+potatoes,2023-12-01,98.53,own report
+potatoes,2024-01-01,100.21,own report
+potatoes,2024-02-01,101.86,own report
+potatoes,2024-03-01,109.74,own report
+potatoes,2024-04-01,111.82,report a year later (year ago column)
+potatoes,2024-05-01,118.74,report a year later (year ago column)
+potatoes,2024-06-01,121.81,report a year later (year ago column)
+potatoes,2024-07-01,121.97,next report (last month column)
+potatoes,2024-08-01,130.57,own report
+potatoes,2024-09-01,133.57,own report
+potatoes,2024-10-01,133.04,next report (last month column)
+potatoes,2024-11-01,129.35,own report
+potatoes,2024-12-01,122.94,own report
+potatoes,2025-01-01,123.35,next report (last month column)
+potatoes,2025-02-01,121.09,own report
+potatoes,2025-03-01,126.48,own report
+potatoes,2025-04-01,131.55,own report
+potatoes,2025-05-01,126.67,own report
+potatoes,2025-06-01,126.38,own report
+potatoes,2025-07-01,123.83,own report
+potatoes,2025-08-01,88.96,report a year later (year ago column)
+potatoes,2025-09-01,91.27,next report (last month column)
+potatoes,2025-10-01,92.69,own report
+potatoes,2025-11-01,92.34,own report
+potatoes,2025-12-01,94.99,own report
+potatoes,2026-01-01,98.25,own report
+potatoes,2026-02-01,102.16,own report
+potatoes,2026-03-01,107.16,own report
+potatoes,2026-04-01,110.16,own report
+potatoes,2026-05-01,111.16,own report
+potatoes,2026-06-01,111.1,own report
+potatoes,2026-07-01,113.46,own report
+potatoes,2026-08-01,118.05,own report
+potatoes,2026-09-01,121.98,own report
+potatoes,2026-10-01,125.06,own report
+potatoes,2026-11-01,123.66,own report
+rent_single_room,2014-10-01,3589.05,report a year later (year ago column)
+rent_single_room,2014-11-01,3611.8,report a year later (year ago column)
+rent_single_room,2014-12-01,3627.2,report a year later (year ago column)
+rent_single_room,2015-01-01,3676.43,report a year later (year ago column)
+rent_single_room,2015-02-01,3676.43,report a year later (year ago column)
+rent_single_room,2015-04-01,3676.43,report a year later (year ago column)
+rent_single_room,2015-09-01,3814.15,next report (last month column)
+rent_single_room,2015-10-01,3835.75,own report
+rent_single_room,2015-11-01,3868.95,own report
+rent_single_room,2015-12-01,3934.28,own report
+rent_single_room,2016-01-01,3969.8,own report
+rent_single_room,2016-02-01,3980.0,own report
+rent_single_room,2016-03-01,3980.0,next report (last month column)
+rent_single_room,2016-04-01,3980.0,own report
+rent_single_room,2016-05-01,3980.0,report a year later (year ago column)
+rent_single_room,2016-06-01,3980.0,report a year later (year ago column)
+rent_single_room,2016-07-01,3980.0,report a year later (year ago column)
+rent_single_room,2016-09-01,3980.0,next report (last month column)
+rent_single_room,2016-10-01,4032.83,own report
+rent_single_room,2016-11-01,4070.28,own report
+rent_single_room,2016-12-01,4070.28,next report (last month column)
+rent_single_room,2017-01-01,4092.7,own report
+rent_single_room,2017-02-01,4099.6,own report
+rent_single_room,2017-03-01,4099.63,own report
+rent_single_room,2017-04-01,4108.7,own report
+rent_single_room,2017-05-01,4108.7,own report
+rent_single_room,2017-06-01,4108.7,own report
+rent_single_room,2017-07-01,4108.7,own report
+rent_single_room,2017-08-01,4108.7,next report (last month column)
+rent_single_room,2017-09-01,4177.08,own report
+rent_single_room,2017-10-01,4187.23,own report
+rent_single_room,2017-11-01,4246.53,own report
+rent_single_room,2017-12-01,4253.78,report a year later (year ago column)
+rent_single_room,2018-01-01,4261.53,next report (last month column)
+rent_single_room,2018-02-01,4291.93,own report
+rent_single_room,2018-03-01,4298.98,own report
+rent_single_room,2018-04-01,4307.18,own report
+rent_single_room,2018-05-01,4310.68,own report
+rent_single_room,2018-06-01,4335.75,own report
+rent_single_room,2018-07-01,4344.58,own report
+rent_single_room,2018-08-01,4403.4,own report
+rent_single_room,2018-09-01,4406.45,own report
+rent_single_room,2018-10-01,4415.15,own report
+rent_single_room,2018-11-01,4431.55,own report
+rent_single_room,2018-12-01,4436.45,own report
+rent_single_room,2019-01-01,4456.98,own report
+rent_single_room,2019-02-01,4465.2,own report
+rent_single_room,2019-03-01,4473.65,own report
+rent_single_room,2019-04-01,4486.83,own report
+rent_single_room,2019-05-01,4496.38,own report
+rent_single_room,2019-06-01,21623.94,own report
+rent_single_room,2019-07-01,4496.38,own report
+rent_single_room,2019-08-01,4496.38,next report (last month column)
+rent_single_room,2019-09-01,4515.98,own report
+rent_single_room,2019-10-01,4518.53,own report
+rent_single_room,2019-11-01,4526.75,own report
+rent_single_room,2019-12-01,4526.75,own report
+rent_single_room,2020-01-01,4634.73,own report
+rent_single_room,2020-02-01,4642.25,own report
+rent_single_room,2020-04-01,3615.89,next report (last month column)
+rent_single_room,2020-05-01,3614.2,own report
+rent_single_room,2020-06-01,17158.65,own report
+rent_single_room,2020-08-01,3610.09,report a year later (year ago column)
+rent_single_room,2020-09-01,3616.8,next report (last month column)
+rent_single_room,2020-10-01,3610.91,own report
+rent_single_room,2020-11-01,3626.86,report a year later (year ago column)
+rent_single_room,2020-12-01,3638.14,next report (last month column)
+rent_single_room,2021-01-01,3639.92,own report
+rent_single_room,2021-02-01,3677.68,own report
+rent_single_room,2021-04-01,3679.26,next report (last month column)
+rent_single_room,2021-05-01,3694.71,own report
+rent_single_room,2021-06-01,3719.99,own report
+rent_single_room,2021-07-01,3728.67,next report (last month column)
+rent_single_room,2021-08-01,3742.31,own report
+rent_single_room,2021-09-01,3739.7,own report
+rent_single_room,2021-10-01,3749.47,own report
+rent_single_room,2021-11-01,3769.29,own report
+rent_single_room,2021-12-01,3778.37,own report
+rent_single_room,2022-05-01,3823.63,report a year later (year ago column)
+rent_single_room,2022-06-01,3832.4,next report (last month column)
+rent_single_room,2022-07-01,3853.97,own report
+rent_single_room,2022-08-01,3857.24,own report
+rent_single_room,2022-10-01,3871.97,next report (last month column)
+rent_single_room,2022-11-01,3888.8,own report
+rent_single_room,2022-12-01,3896.59,own report
+rent_single_room,2023-01-01,3908.15,report a year later (year ago column)
+rent_single_room,2023-02-01,3920.64,report a year later (year ago column)
+rent_single_room,2023-03-01,3935.39,report a year later (year ago column)
+rent_single_room,2023-04-01,3927.62,next report (last month column)
+rent_single_room,2023-05-01,3948.68,own report
+rent_single_room,2023-06-01,3948.33,report a year later (year ago column)
+rent_single_room,2023-10-01,4014.0,report a year later (year ago column)
+rent_single_room,2023-11-01,4015.58,next report (last month column)
+rent_single_room,2023-12-01,4059.06,own report
+rent_single_room,2024-01-01,4065.09,own report
+rent_single_room,2024-02-01,4069.91,own report
+rent_single_room,2024-03-01,4087.36,own report
+rent_single_room,2024-05-01,4101.46,next report (last month column)
+rent_single_room,2024-06-01,4102.95,own report
+rent_single_room,2024-07-01,4108.91,report a year later (year ago column)
+rent_single_room,2024-09-01,4115.83,next report (last month column)
+rent_single_room,2024-10-01,4115.83,own report
+rent_single_room,2024-11-01,4116.09,next report (last month column)
+rent_single_room,2024-12-01,4133.25,own report
+rent_single_room,2025-01-01,4162.61,own report
+rent_single_room,2025-03-01,4169.57,report a year later (year ago column)
+rent_single_room,2025-04-01,4169.57,next report (last month column)
+rent_single_room,2025-05-01,4169.57,own report
+rent_single_room,2025-06-01,4176.85,own report
+rent_single_room,2025-07-01,4179.89,own report
+rent_single_room,2025-08-01,4184.76,report a year later (year ago column)
+rent_single_room,2025-09-01,4192.66,next report (last month column)
+rent_single_room,2025-10-01,4192.66,own report
+rent_single_room,2025-11-01,4192.66,own report
+rent_single_room,2025-12-01,4210.04,own report
+rent_single_room,2026-02-01,4209.75,next report (last month column)
+rent_single_room,2026-03-01,4209.75,own report
+rent_single_room,2026-04-01,4201.41,own report
+rent_single_room,2026-05-01,4212.89,own report
+rent_single_room,2026-06-01,4218.03,own report
+rent_single_room,2026-07-01,4225.93,own report
+rent_single_room,2026-08-01,4233.85,own report
+rent_single_room,2026-10-01,4238.37,next report (last month column)
+rent_single_room,2026-11-01,4242.11,own report
+spinach,2012-10-01,34.33,report a year later (year ago column)
+spinach,2012-11-01,35.37,report a year later (year ago column)
+spinach,2013-07-01,49.47,report a year later (year ago column)
+spinach,2013-09-01,48.13,next report (last month column)
+spinach,2013-10-01,44.69,own report
+spinach,2013-11-01,43.95,own report
+spinach,2014-05-01,51.07,report a year later (year ago column)
+spinach,2014-06-01,51.9,next report (last month column)
+spinach,2014-07-01,54.38,own report
+spinach,2014-08-01,40.25,report a year later (year ago column)
+spinach,2014-09-01,40.34,next report (last month column)
+spinach,2014-10-01,40.24,own report
+spinach,2015-02-01,44.24,report a year later (year ago column)
+spinach,2015-04-01,47.73,next report (last month column)
+spinach,2015-05-01,45.7,own report
+spinach,2015-07-01,46.51,next report (last month column)
+spinach,2015-08-01,44.87,own report
+spinach,2015-09-01,45.09,own report
+spinach,2015-10-01,46.36,own report
+spinach,2016-01-01,44.73,next report (last month column)
+spinach,2016-02-01,45.96,own report
+spinach,2016-03-01,46.2,next report (last month column)
+spinach,2016-04-01,46.92,own report
+spinach,2016-05-01,46.09,own report
+spinach,2016-07-01,48.45,report a year later (year ago column)
+spinach,2016-08-01,47.6,next report (last month column)
+spinach,2016-09-01,46.5,own report
+spinach,2016-11-01,45.08,report a year later (year ago column)
+spinach,2016-12-01,46.58,next report (last month column)
+spinach,2017-01-01,49.52,own report
+spinach,2017-02-01,53.0,own report
+spinach,2017-03-01,58.7,own report
+spinach,2017-04-01,59.67,next report (last month column)
+spinach,2017-05-01,51.53,own report
+spinach,2017-06-01,51.62,next report (last month column)
+spinach,2017-07-01,48.3,own report
+spinach,2017-08-01,50.86,own report
+spinach,2017-09-01,52.48,own report
+spinach,2017-10-01,51.81,next report (last month column)
+spinach,2017-11-01,49.04,own report
+spinach,2018-01-01,57.97,next report (last month column)
+spinach,2018-02-01,62.73,own report
+spinach,2018-04-01,65.51,next report (last month column)
+spinach,2018-05-01,69.12,own report
+spinach,2018-06-01,74.53,report a year later (year ago column)
+spinach,2018-10-01,47.27,report a year later (year ago column)
+spinach,2018-12-01,44.5,report a year later (year ago column)
+spinach,2019-01-01,46.41,next report (last month column)
+spinach,2019-02-01,49.77,own report
+spinach,2019-03-01,57.58,next report (last month column)
+spinach,2019-04-01,70.54,own report
+spinach,2019-05-01,63.0,own report
+spinach,2019-06-01,61.48,own report
+spinach,2019-07-01,62.74,report a year later (year ago column)
+spinach,2019-08-01,60.31,report a year later (year ago column)
+spinach,2019-09-01,42.35,next report (last month column)
+spinach,2019-10-01,40.4,own report
+spinach,2019-11-01,39.81,next report (last month column)
+spinach,2019-12-01,43.43,own report
+spinach,2020-01-01,45.34,own report
+spinach,2020-02-01,46.76,own report
+spinach,2020-03-01,55.28,own report
+spinach,2020-04-01,57.34,next report (last month column)
+spinach,2020-05-01,58.63,own report
+spinach,2020-06-01,60.16,own report
+spinach,2020-07-01,58.21,own report
+spinach,2020-08-01,53.84,own report
+spinach,2020-09-01,54.13,next report (last month column)
+spinach,2020-10-01,53.64,own report
+spinach,2020-11-01,54.0,own report
+spinach,2020-12-01,58.04,own report
+spinach,2021-01-01,55.77,next report (last month column)
+spinach,2021-02-01,58.22,own report
+spinach,2021-05-01,62.17,next report (last month column)
+spinach,2021-06-01,63.73,own report
+spinach,2021-07-01,64.07,next report (last month column)
+spinach,2021-08-01,66.03,own report
+spinach,2021-09-01,65.49,own report
+spinach,2021-10-01,63.7,own report
+spinach,2021-12-01,64.36,report a year later (year ago column)
+spinach,2022-07-01,70.02,report a year later (year ago column)
+spinach,2022-08-01,69.44,next report (last month column)
+spinach,2022-09-01,66.46,own report
+spinach,2022-11-01,70.03,next report (last month column)
+spinach,2022-12-01,66.12,own report
+spinach,2023-02-01,73.88,report a year later (year ago column)
+spinach,2023-06-01,66.45,next report (last month column)
+spinach,2023-07-01,65.36,own report
+spinach,2023-08-01,64.83,report a year later (year ago column)
+spinach,2024-01-01,70.86,next report (last month column)
+spinach,2024-02-01,73.65,own report
+spinach,2024-05-01,88.37,next report (last month column)
+spinach,2024-06-01,98.4,own report
+spinach,2024-07-01,98.16,next report (last month column)
+spinach,2024-08-01,91.55,own report
+spinach,2024-10-01,91.77,report a year later (year ago column)
+spinach,2025-03-01,99.92,report a year later (year ago column)
+spinach,2025-04-01,97.12,report a year later (year ago column)
+spinach,2025-05-01,102.15,next report (last month column)
+spinach,2025-06-01,104.52,own report
+spinach,2025-09-01,103.43,next report (last month column)
+spinach,2025-10-01,102.7,own report
+spinach,2026-02-01,113.11,next report (last month column)
+spinach,2026-03-01,111.58,own report
+spinach,2026-04-01,115.16,own report
+spinach,2026-05-01,121.11,own report
+spinach,2026-06-01,124.81,own report
+spinach,2026-08-01,129.99,next report (last month column)
+spinach,2026-09-01,127.32,own report
+sugar,2011-11-01,173.4,report a year later (year ago column)
+sugar,2012-01-01,145.34,report a year later (year ago column)
+sugar,2012-04-01,115.84,report a year later (year ago column)
+sugar,2012-05-01,116.16,report a year later (year ago column)
+sugar,2012-06-01,115.74,report a year later (year ago column)
+sugar,2012-07-01,115.4,report a year later (year ago column)
+sugar,2012-08-01,113.34,report a year later (year ago column)
+sugar,2012-10-01,119.0,next report (last month column)
+sugar,2012-11-01,119.73,own report
+sugar,2012-12-01,122.07,next report (last month column)
+sugar,2013-01-01,122.16,own report
+sugar,2013-02-01,120.68,report a year later (year ago column)
+sugar,2013-03-01,120.98,next report (last month column)
+sugar,2013-04-01,121.88,own report
+sugar,2013-05-01,125.61,own report
+sugar,2013-06-01,123.03,own report
+sugar,2013-07-01,121.22,own report
+sugar,2013-08-01,119.51,own report
+sugar,2014-01-01,114.71,next report (last month column)
+sugar,2014-02-01,112.12,own report
+sugar,2014-03-01,109.89,own report
+sugar,2014-04-01,107.88,own report
+sugar,2014-05-01,106.82,own report
+sugar,2014-06-01,107.03,next report (last month column)
+sugar,2014-07-01,106.64,own report
+sugar,2015-02-01,109.31,next report (last month column)
+sugar,2015-03-01,105.57,own report
+sugar,2015-04-01,104.29,own report
+sugar,2015-06-01,107.78,next report (last month column)
+sugar,2015-07-01,109.0,own report
+sugar,2015-09-01,108.52,report a year later (year ago column)
+sugar,2015-10-01,110.81,report a year later (year ago column)
+sugar,2015-11-01,111.56,report a year later (year ago column)
+sugar,2015-12-01,115.3,report a year later (year ago column)
+sugar,2016-03-01,112.86,report a year later (year ago column)
+sugar,2016-04-01,112.2,report a year later (year ago column)
+sugar,2016-05-01,112.6,report a year later (year ago column)
+sugar,2016-06-01,113.7,next report (last month column)
+sugar,2016-07-01,115.42,own report
+sugar,2016-08-01,116.52,next report (last month column)
+sugar,2016-09-01,120.74,own report
+sugar,2016-10-01,125.71,own report
+sugar,2016-11-01,128.18,own report
+sugar,2016-12-01,131.2,own report
+sugar,2017-01-01,133.28,report a year later (year ago column)
+sugar,2017-02-01,131.16,next report (last month column)
+sugar,2017-03-01,132.86,own report
+sugar,2017-04-01,136.45,own report
+sugar,2017-05-01,168.18,own report
+sugar,2017-06-01,156.28,own report
+sugar,2017-07-01,150.16,own report
+sugar,2017-08-01,145.1,next report (last month column)
+sugar,2017-09-01,142.42,own report
+sugar,2017-10-01,140.03,own report
+sugar,2017-11-01,137.77,own report
+sugar,2017-12-01,134.0,own report
+sugar,2018-01-01,132.16,own report
+sugar,2018-02-01,131.02,own report
+sugar,2018-03-01,131.19,own report
+sugar,2018-04-01,131.22,next report (last month column)
+sugar,2018-05-01,129.5,own report
+sugar,2018-06-01,128.55,next report (last month column)
+sugar,2018-07-01,137.11,own report
+sugar,2018-08-01,147.33,own report
+sugar,2018-09-01,152.29,own report
+sugar,2018-10-01,130.29,own report
+sugar,2018-11-01,127.38,own report
+sugar,2018-12-01,125.2,next report (last month column)
+sugar,2019-01-01,122.0,own report
+sugar,2019-02-01,119.86,own report
+sugar,2019-03-01,117.33,own report
+sugar,2019-04-01,102.55,own report
+sugar,2019-05-01,108.87,own report
+sugar,2019-06-01,109.12,own report
+sugar,2019-07-01,107.93,own report
+sugar,2019-08-01,107.22,own report
+sugar,2019-09-01,106.15,own report
+sugar,2019-10-01,104.72,own report
+sugar,2019-11-01,104.19,own report
+sugar,2019-12-01,108.48,own report
+sugar,2020-01-01,108.79,own report
+sugar,2020-02-01,114.98,next report (last month column)
+sugar,2020-03-01,114.22,own report
+sugar,2020-04-01,113.98,report a year later (year ago column)
+sugar,2020-05-01,113.68,next report (last month column)
+sugar,2020-06-01,112.56,own report
+sugar,2020-07-01,116.67,own report
+sugar,2020-08-01,113.58,own report
+sugar,2020-09-01,112.84,report a year later (year ago column)
+sugar,2020-10-01,112.47,report a year later (year ago column)
+sugar,2020-11-01,112.36,report a year later (year ago column)
+sugar,2021-03-01,114.18,next report (last month column)
+sugar,2021-04-01,113.55,own report
+sugar,2021-05-01,112.14,own report
+sugar,2021-06-01,111.78,next report (last month column)
+sugar,2021-07-01,110.31,own report
+sugar,2021-08-01,110.07,own report
+sugar,2021-09-01,110.93,own report
+sugar,2021-10-01,113.7,own report
+sugar,2021-11-01,127.27,own report
+sugar,2022-05-01,130.27,report a year later (year ago column)
+sugar,2022-06-01,129.55,report a year later (year ago column)
+sugar,2022-07-01,129.3,next report (last month column)
+sugar,2022-08-01,135.18,own report
+sugar,2022-09-01,138.35,own report
+sugar,2022-10-01,154.95,own report
+sugar,2022-11-01,156.78,own report
+sugar,2022-12-01,158.14,report a year later (year ago column)
+sugar,2023-01-01,158.66,report a year later (year ago column)
+sugar,2023-02-01,153.62,report a year later (year ago column)
+sugar,2023-03-01,156.18,report a year later (year ago column)
+sugar,2023-04-01,159.1,next report (last month column)
+sugar,2023-05-01,194.29,own report
+sugar,2023-06-01,204.76,own report
+sugar,2023-07-01,211.57,report a year later (year ago column)
+sugar,2023-08-01,218.25,report a year later (year ago column)
+sugar,2023-09-01,218.78,report a year later (year ago column)
+sugar,2023-10-01,218.66,report a year later (year ago column)
+sugar,2023-11-01,217.96,next report (last month column)
+sugar,2023-12-01,214.2,own report
+sugar,2024-01-01,209.55,own report
+sugar,2024-02-01,200.01,own report
+sugar,2024-03-01,189.45,own report
+sugar,2024-04-01,173.7,report a year later (year ago column)
+sugar,2024-05-01,172.72,next report (last month column)
+sugar,2024-06-01,168.59,own report
+sugar,2024-07-01,164.42,own report
+sugar,2024-08-01,158.19,own report
+sugar,2024-09-01,153.8,own report
+sugar,2024-10-01,150.33,own report
+sugar,2024-11-01,158.23,own report
+sugar,2024-12-01,159.69,own report
+sugar,2025-01-01,161.34,own report
+sugar,2025-02-01,166.45,own report
+sugar,2025-03-01,166.08,own report
+sugar,2025-04-01,167.25,own report
+sugar,2025-05-01,174.47,own report
+sugar,2025-06-01,184.13,own report
+sugar,2025-07-01,186.78,own report
+sugar,2025-08-01,186.53,report a year later (year ago column)
+sugar,2025-09-01,185.21,next report (last month column)
+sugar,2025-10-01,184.35,own report
+sugar,2025-11-01,182.37,own report
+sugar,2025-12-01,179.6,own report
+sugar,2026-01-01,174.17,own report
+sugar,2026-02-01,166.56,own report
+sugar,2026-03-01,164.37,own report
+sugar,2026-04-01,164.35,next report (last month column)
+sugar,2026-05-01,165.66,own report
+sugar,2026-06-01,166.62,own report
+sugar,2026-07-01,167.41,own report
+sugar,2026-08-01,166.45,own report
+sugar,2026-09-01,165.79,own report
+sugar,2026-10-01,163.84,own report
+sugar,2026-11-01,162.74,own report
+tomatoes,2011-11-01,69.06,report a year later (year ago column)
+tomatoes,2012-02-01,80.69,report a year later (year ago column)
+tomatoes,2012-04-01,74.48,report a year later (year ago column)
+tomatoes,2012-05-01,73.33,report a year later (year ago column)
+tomatoes,2012-06-01,71.03,report a year later (year ago column)
+tomatoes,2012-07-01,65.87,report a year later (year ago column)
+tomatoes,2012-10-01,58.52,next report (last month column)
+tomatoes,2012-11-01,66.85,own report
+tomatoes,2013-01-01,72.78,next report (last month column)
+tomatoes,2013-02-01,74.4,own report
+tomatoes,2013-03-01,82.95,next report (last month column)
+tomatoes,2013-04-01,103.93,own report
+tomatoes,2013-05-01,108.33,own report
+tomatoes,2013-06-01,98.13,own report
+tomatoes,2013-07-01,91.17,own report
+tomatoes,2013-09-01,63.6,next report (last month column)
+tomatoes,2013-10-01,62.38,own report
+tomatoes,2013-12-01,67.05,next report (last month column)
+tomatoes,2014-01-01,81.28,own report
+tomatoes,2014-02-01,87.49,own report
+tomatoes,2014-03-01,88.36,next report (last month column)
+tomatoes,2014-04-01,104.73,own report
+tomatoes,2014-05-01,103.0,next report (last month column)
+tomatoes,2014-06-01,93.8,own report
+tomatoes,2014-07-01,97.43,own report
+tomatoes,2014-08-01,101.45,report a year later (year ago column)
+tomatoes,2014-09-01,99.73,report a year later (year ago column)
+tomatoes,2014-10-01,93.33,report a year later (year ago column)
+tomatoes,2014-11-01,83.3,next report (last month column)
+tomatoes,2014-12-01,83.89,own report
+tomatoes,2015-01-01,90.06,own report
+tomatoes,2015-02-01,95.28,own report
+tomatoes,2015-03-01,99.47,own report
+tomatoes,2015-04-01,112.91,own report
+tomatoes,2015-05-01,114.7,report a year later (year ago column)
+tomatoes,2015-06-01,115.98,report a year later (year ago column)
+tomatoes,2015-07-01,111.34,next report (last month column)
+tomatoes,2015-08-01,107.53,own report
+tomatoes,2015-09-01,106.58,own report
+tomatoes,2015-10-01,100.72,own report
+tomatoes,2015-11-01,107.56,own report
+tomatoes,2015-12-01,125.6,own report
+tomatoes,2016-01-01,131.19,own report
+tomatoes,2016-02-01,129.08,own report
+tomatoes,2016-04-01,149.67,next report (last month column)
+tomatoes,2016-05-01,155.34,own report
+tomatoes,2016-06-01,171.19,own report
+tomatoes,2016-07-01,175.84,own report
+tomatoes,2016-08-01,74.0,report a year later (year ago column)
+tomatoes,2016-09-01,69.69,report a year later (year ago column)
+tomatoes,2016-10-01,69.86,next report (last month column)
+tomatoes,2016-11-01,73.93,own report
+tomatoes,2016-12-01,74.71,report a year later (year ago column)
+tomatoes,2017-01-01,76.41,report a year later (year ago column)
+tomatoes,2017-02-01,84.5,report a year later (year ago column)
+tomatoes,2017-03-01,91.01,report a year later (year ago column)
+tomatoes,2017-05-01,99.23,report a year later (year ago column)
+tomatoes,2017-06-01,90.31,next report (last month column)
+tomatoes,2017-07-01,86.83,own report
+tomatoes,2017-08-01,98.72,own report
+tomatoes,2017-09-01,103.45,own report
+tomatoes,2017-10-01,105.11,next report (last month column)
+tomatoes,2017-11-01,98.85,own report
+tomatoes,2017-12-01,94.52,own report
+tomatoes,2018-01-01,95.89,own report
+tomatoes,2018-02-01,98.82,own report
+tomatoes,2018-03-01,101.16,own report
+tomatoes,2018-04-01,104.26,next report (last month column)
+tomatoes,2018-05-01,120.39,own report
+tomatoes,2018-06-01,122.04,next report (last month column)
+tomatoes,2018-07-01,95.6,own report
+tomatoes,2018-08-01,72.88,own report
+tomatoes,2018-09-01,70.55,own report
+tomatoes,2018-10-01,67.07,own report
+tomatoes,2018-11-01,66.93,next report (last month column)
+tomatoes,2018-12-01,75.74,own report
+tomatoes,2019-01-01,76.69,next report (last month column)
+tomatoes,2019-02-01,82.39,own report
+tomatoes,2019-03-01,90.23,own report
+tomatoes,2019-04-01,104.05,own report
+tomatoes,2019-05-01,97.0,own report
+tomatoes,2019-06-01,96.65,own report
+tomatoes,2019-07-01,94.81,own report
+tomatoes,2019-08-01,90.17,own report
+tomatoes,2019-09-01,86.44,own report
+tomatoes,2019-10-01,90.28,own report
+tomatoes,2019-11-01,95.78,own report
+tomatoes,2019-12-01,103.22,own report
+tomatoes,2020-01-01,103.24,next report (last month column)
+tomatoes,2020-02-01,133.8,own report
+tomatoes,2020-03-01,120.6,own report
+tomatoes,2020-04-01,119.47,next report (last month column)
+tomatoes,2020-05-01,115.89,own report
+tomatoes,2020-06-01,101.79,own report
+tomatoes,2020-07-01,96.19,own report
+tomatoes,2020-08-01,84.6,own report
+tomatoes,2020-09-01,85.53,next report (last month column)
+tomatoes,2020-10-01,84.93,own report
+tomatoes,2020-11-01,86.0,own report
+tomatoes,2020-12-01,96.89,next report (last month column)
+tomatoes,2021-01-01,95.4,own report
+tomatoes,2021-02-01,97.41,own report
+tomatoes,2021-03-01,98.95,own report
+tomatoes,2021-04-01,107.37,own report
+tomatoes,2021-05-01,110.15,own report
+tomatoes,2021-06-01,106.18,own report
+tomatoes,2021-07-01,101.8,own report
+tomatoes,2021-08-01,101.84,next report (last month column)
+tomatoes,2021-09-01,99.5,own report
+tomatoes,2021-10-01,103.01,own report
+tomatoes,2021-11-01,98.89,own report
+tomatoes,2021-12-01,103.4,own report
+tomatoes,2022-05-01,112.35,report a year later (year ago column)
+tomatoes,2022-06-01,112.27,report a year later (year ago column)
+tomatoes,2022-07-01,111.38,report a year later (year ago column)
+tomatoes,2022-08-01,104.22,next report (last month column)
+tomatoes,2022-09-01,93.64,own report
+tomatoes,2022-10-01,91.41,own report
+tomatoes,2022-11-01,89.43,own report
+tomatoes,2022-12-01,97.4,own report
+tomatoes,2023-01-01,80.37,report a year later (year ago column)
+tomatoes,2023-02-01,86.64,report a year later (year ago column)
+tomatoes,2023-03-01,86.38,report a year later (year ago column)
+tomatoes,2023-04-01,107.82,next report (last month column)
+tomatoes,2023-05-01,104.98,own report
+tomatoes,2023-06-01,111.66,own report
+tomatoes,2023-07-01,100.43,own report
+tomatoes,2023-08-01,74.18,report a year later (year ago column)
+tomatoes,2023-10-01,81.46,next report (last month column)
+tomatoes,2023-11-01,95.87,own report
+tomatoes,2023-12-01,94.59,own report
+tomatoes,2024-01-01,91.17,own report
+tomatoes,2024-02-01,86.01,own report
+tomatoes,2024-03-01,87.52,own report
+tomatoes,2024-04-01,65.23,report a year later (year ago column)
+tomatoes,2024-05-01,74.35,report a year later (year ago column)
+tomatoes,2024-06-01,104.48,next report (last month column)
+tomatoes,2024-07-01,98.68,own report
+tomatoes,2024-08-01,86.84,own report
+tomatoes,2024-09-01,86.81,next report (last month column)
+tomatoes,2024-10-01,89.53,own report
+tomatoes,2024-11-01,91.9,own report
+tomatoes,2024-12-01,93.56,own report
+tomatoes,2025-01-01,78.88,own report
+tomatoes,2025-02-01,79.88,own report
+tomatoes,2025-03-01,80.88,own report
+tomatoes,2025-04-01,81.88,own report
+tomatoes,2025-05-01,82.88,own report
+tomatoes,2025-06-01,83.88,own report
+tomatoes,2025-07-01,84.88,own report
+tomatoes,2025-08-01,85.88,report a year later (year ago column)
+tomatoes,2025-09-01,86.88,next report (last month column)
+tomatoes,2025-10-01,87.88,own report
+tomatoes,2025-11-01,86.04,own report
+tomatoes,2025-12-01,87.18,own report
+tomatoes,2026-01-01,87.98,next report (last month column)
+tomatoes,2026-02-01,87.9,own report
+tomatoes,2026-03-01,99.6,own report
+tomatoes,2026-04-01,108.6,own report
+tomatoes,2026-05-01,120.75,own report
+tomatoes,2026-06-01,117.87,own report
+tomatoes,2026-07-01,113.47,own report
+tomatoes,2026-08-01,111.03,own report
+tomatoes,2026-09-01,106.44,own report
+tomatoes,2026-10-01,106.4,next report (last month column)
+tomatoes,2026-11-01,110.58,own report
+wheat_flour,2011-11-01,149.91,report a year later (year ago column)
+wheat_flour,2012-01-01,144.24,report a year later (year ago column)
+wheat_flour,2012-05-01,135.41,report a year later (year ago column)
+wheat_flour,2012-10-01,133.62,next report (last month column)
+wheat_flour,2012-11-01,134.91,own report
+wheat_flour,2012-12-01,138.34,next report (last month column)
+wheat_flour,2013-01-01,139.6,own report
+wheat_flour,2013-03-01,128.69,report a year later (year ago column)
+wheat_flour,2013-04-01,138.04,next report (last month column)
+wheat_flour,2013-05-01,141.48,own report
+wheat_flour,2013-06-01,138.91,report a year later (year ago column)
+wheat_flour,2013-10-01,134.37,report a year later (year ago column)
+wheat_flour,2014-02-01,137.51,next report (last month column)
+wheat_flour,2014-03-01,136.5,own report
+wheat_flour,2014-04-01,137.65,next report (last month column)
+wheat_flour,2014-05-01,141.17,own report
+wheat_flour,2014-06-01,144.06,own report
+wheat_flour,2014-08-01,135.02,report a year later (year ago column)
+wheat_flour,2014-09-01,133.13,next report (last month column)
+wheat_flour,2014-10-01,130.3,own report
+wheat_flour,2015-01-01,134.02,next report (last month column)
+wheat_flour,2015-02-01,128.66,own report
+wheat_flour,2015-07-01,126.67,next report (last month column)
+wheat_flour,2015-08-01,130.93,own report
+wheat_flour,2016-01-01,130.81,report a year later (year ago column)
+wheat_flour,2016-06-01,122.57,next report (last month column)
+wheat_flour,2016-07-01,121.54,own report
+wheat_flour,2016-08-01,120.62,own report
+wheat_flour,2016-10-01,122.95,report a year later (year ago column)
+wheat_flour,2016-12-01,130.24,next report (last month column)
+wheat_flour,2017-01-01,131.86,own report
+wheat_flour,2017-03-01,125.85,report a year later (year ago column)
+wheat_flour,2017-05-01,127.77,next report (last month column)
+wheat_flour,2017-06-01,129.62,own report
+wheat_flour,2017-07-01,132.21,own report
+wheat_flour,2017-08-01,133.8,own report
+wheat_flour,2017-09-01,135.16,next report (last month column)
+wheat_flour,2017-10-01,133.99,own report
+wheat_flour,2017-11-01,134.25,report a year later (year ago column)
+wheat_flour,2017-12-01,135.32,report a year later (year ago column)
+wheat_flour,2018-01-01,135.6,report a year later (year ago column)
+wheat_flour,2018-02-01,125.03,next report (last month column)
+wheat_flour,2018-03-01,123.67,own report
+wheat_flour,2018-08-01,119.04,next report (last month column)
+wheat_flour,2018-09-01,120.83,own report
+wheat_flour,2018-10-01,120.9,next report (last month column)
+wheat_flour,2018-11-01,122.45,own report
+wheat_flour,2018-12-01,123.86,own report
+wheat_flour,2019-01-01,123.64,own report
+wheat_flour,2019-02-01,122.82,own report
+wheat_flour,2019-06-01,123.91,report a year later (year ago column)
+wheat_flour,2019-09-01,126.56,next report (last month column)
+wheat_flour,2019-10-01,126.31,own report
+wheat_flour,2019-11-01,125.56,own report
+wheat_flour,2019-12-01,121.83,report a year later (year ago column)
+wheat_flour,2020-01-01,125.81,next report (last month column)
+wheat_flour,2020-02-01,124.13,own report
+wheat_flour,2020-05-01,121.53,next report (last month column)
+wheat_flour,2020-06-01,118.21,own report
+wheat_flour,2020-09-01,116.83,next report (last month column)
+wheat_flour,2020-10-01,117.76,own report
+wheat_flour,2020-11-01,119.0,own report
+wheat_flour,2020-12-01,124.51,own report
+wheat_flour,2021-01-01,125.64,next report (last month column)
+wheat_flour,2021-02-01,128.24,own report
+wheat_flour,2022-05-01,165.89,report a year later (year ago column)
+wheat_flour,2022-07-01,189.06,report a year later (year ago column)
+wheat_flour,2022-11-01,201.05,report a year later (year ago column)
+wheat_flour,2022-12-01,203.72,report a year later (year ago column)
+wheat_flour,2023-02-01,197.78,report a year later (year ago column)
+wheat_flour,2023-03-01,196.04,report a year later (year ago column)
+wheat_flour,2023-04-01,185.49,next report (last month column)
+wheat_flour,2023-05-01,189.78,own report
+wheat_flour,2023-06-01,190.67,next report (last month column)
+wheat_flour,2023-07-01,188.44,own report
+wheat_flour,2023-08-01,198.13,report a year later (year ago column)
+wheat_flour,2023-09-01,191.0,report a year later (year ago column)
+wheat_flour,2023-10-01,189.55,next report (last month column)
+wheat_flour,2023-11-01,195.87,own report
+wheat_flour,2023-12-01,194.49,own report
+wheat_flour,2024-01-01,195.41,next report (last month column)
+wheat_flour,2024-02-01,200.41,own report
+wheat_flour,2024-03-01,190.72,own report
+wheat_flour,2024-04-01,186.03,report a year later (year ago column)
+wheat_flour,2024-05-01,183.69,next report (last month column)
+wheat_flour,2024-06-01,180.95,own report
+wheat_flour,2024-07-01,177.07,own report
+wheat_flour,2024-08-01,173.85,own report
+wheat_flour,2024-09-01,170.24,own report
+wheat_flour,2024-10-01,167.42,own report
+wheat_flour,2024-11-01,169.75,own report
+wheat_flour,2025-01-01,169.35,next report (last month column)
+wheat_flour,2025-02-01,165.29,own report
+wheat_flour,2025-03-01,167.39,next report (last month column)
+wheat_flour,2025-04-01,165.96,own report
+wheat_flour,2025-08-01,170.09,report a year later (year ago column)
+wheat_flour,2025-09-01,169.43,report a year later (year ago column)
+wheat_flour,2025-10-01,169.46,next report (last month column)
+wheat_flour,2025-11-01,171.3,own report
+wheat_flour,2026-01-01,172.15,next report (last month column)
+wheat_flour,2026-02-01,170.78,own report
+wheat_flour,2026-03-01,170.33,own report
+wheat_flour,2026-07-01,172.98,next report (last month column)
+wheat_flour,2026-08-01,173.35,own report
+wheat_flour,2026-09-01,181.11,own report
+wheat_flour,2026-10-01,184.88,own report
+wheat_flour,2026-11-01,187.22,own report
